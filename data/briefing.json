@@ -3,7 +3,7 @@
  "updated_label": "So, 29.11.2026, 07:40 Uhr",
  "kind": "Wochenrückblick",
  "mood": "Nach der besten US-Börsenwoche seit April 2025 (S&P 500 +5,6 %) startet eine Woche mit vielen wichtigen Daten: Inflation in Europa, US-Arbeitsmarkt am Freitag – und am 9.12. erwartet der Markt fast sicher eine Zinserhöhung der Fed. Am Wochenende gab es kaum Firmennachrichten.",
- "check_note": "Indexstände und 12 von 13 Depot-Kursen (Fr-Schluss) mit mindestens 2 übereinstimmenden Quellen bestätigt; beim Uranium-ETF passen London und Xetra nicht zusammen, Kurs nicht angezeigt. Öl nur als Spanne (Quellen uneinig), OPEC+-Ergebnis stand noch aus. Faktencheck läuft.",
+ "check_note": "Alle Indexstände und 12 von 13 Depot-Kursen (Fr-Schluss) mit mindestens 2 übereinstimmenden Quellen bestätigt; beim Uranium-ETF passen London und Xetra nicht zusammen, Kurs nicht angezeigt. Der unabhängige Faktencheck bestätigte rund 109 von 125 Angaben; korrigiert wurden u. a. Öl, Gold, ein Arista-Kurs, Lilly-Details und der Rückkauf bei United Rentals, nicht Bestätigtes (China-Erholung, Kroger-Termin) wurde entfernt. Das OPEC+-Ergebnis stand noch aus.",
  "markets": [
   {
    "name": "S&P 500",
@@ -47,17 +47,17 @@
   },
   {
    "name": "Gold",
-   "value": "≈ 3.630–3.650 $",
+   "value": "≈ 3.650 $",
    "change": null,
-   "note": "je Unze, Fr-Nachmittag/Abend; Woche rund +3,5 %, im November trotzdem rund −6,6 %. Belastend: Erwartung steigender US-Zinsen",
+   "note": "je Unze, Fr-Schluss; Woche rund +3 %, im November aber deutlich im Minus. Belastend: Erwartung steigender US-Zinsen",
    "nsrc": 2,
    "verified": true
   },
   {
    "name": "Öl (Brent)",
-   "value": "≈ 95–97 $",
+   "value": "95,44 $",
    "change": null,
-   "note": "Fr-Schluss, Quellen uneinig (95,44 $ bzw. 96,61 $), daher nur Spanne. OPEC+ tagt heute (So); laut Reuters-Insidern sollen die Fördermengen fürs 1. Quartal 2027 unverändert bleiben – Ergebnis stand bei Redaktionsschluss noch aus",
+   "note": "Januar-Kontrakt, Fr-Schluss (−1,13 $); Woche rund +3 %. OPEC+ tagt heute (So); laut Reuters-Insidern sollen die Fördermengen fürs 1. Quartal 2027 unverändert bleiben – Ergebnis stand bei Redaktionsschluss noch aus",
    "nsrc": 2,
    "verified": true
   },
@@ -103,7 +103,7 @@
    "price": "274,96 $",
    "change": 0.68,
    "note": "Fr-Schluss (verkürzter Handel bis 19:00 Uhr dt. Zeit). Woche +3,6 %, blieb aber hinter dem Markt zurück; Sorge um hohe KI-Investitionen. Am Mi kurz auf 52-Wochen-Tief (262,73 $), jetzt 4,7 % darüber; weit unter dem 200-Tage-Schnitt (≈ 336 $). Analysten senkten die Gewinnschätzung in 30 Tagen um 1,7 %.",
-   "next": "Dividende 0,22 $: Ex-Tag 7.12. (voraussichtlich); Zahlen 3.2.2027",
+   "next": "Dividende 0,22 $: Ex-Tag 7.12.; Zahlen 3.2.2027",
    "nsrc": 2,
    "verified": true
   },
@@ -138,7 +138,7 @@
    "signal": "vorsicht",
    "price": "47,70 $",
    "change": 4.43,
-   "note": "Fr-Schluss London (Yahoo); Gegenprobe Xetra in Dollar +4,6 %. Kupfer stieg an der Londoner Metallbörse um gut 3 % (offizieller Schlusskurs Kasse 12.311,50 $ je Tonne) (China stützt seinen Aktienmarkt, KI-Sorgen ließen nach). Woche +5,7 %, aber weiter weit unter dem 200-Tage-Schnitt (≈ 64 $).",
+   "note": "Fr-Schluss London (Yahoo); Gegenprobe Xetra in Dollar +4,6 %. Kupfer stieg an der Londoner Metallbörse um 2,9 % (offizieller Schlusskurs Kasse 12.311,50 $ je Tonne) (China stützt seinen Aktienmarkt, KI-Sorgen ließen nach). Woche +5,7 %, aber weiter weit unter dem 200-Tage-Schnitt (≈ 64 $).",
    "next": "Mi 2.12. Zahlen der Kupferhütte Aurubis; Mo 30.11. China-Einkaufsmanagerindex",
    "nsrc": 2,
    "verified": true
@@ -266,7 +266,7 @@
   },
   {
    "title": "Neue US-Zollpläne",
-   "text": "Die US-Regierung hat vergangene Woche neue Zölle für 14 Handelspartner vorgeschlagen, für China 20 % auf die meisten Waren; für die EU soll laut dpa-AFX die vereinbarte Obergrenze von 15 % bleiben. Frühestens ab Januar. Peking kritisiert die Pläne, droht aber nicht mit Vergeltung.",
+   "text": "Die US-Regierung hat am 25.11. neue Zölle für 14 Handelspartner vorgeschlagen, für China bis zu 20 % auf die meisten Waren; für die EU soll laut dpa-AFX die vereinbarte Obergrenze von 15 % bleiben. Gelten sollen sie frühestens ab Januar 2027.",
    "tags": [
     "Zölle",
     "China",
@@ -274,8 +274,8 @@
    ]
   },
   {
-   "title": "China stützt seinen Aktienmarkt – Montag kommen Industriedaten",
-   "text": "Nach der Ankündigung von mehr staatlicher Unterstützung erholten sich chinesische Aktien am Freitag vom 1-Jahres-Tief, auch Kupfer stieg kräftig. Am Mo (30.11.) erscheint der offizielle Einkaufsmanagerindex der Industrie (Stimmung der Einkaufschefs); Reuters-Umfrage: 49,4 Punkte, unter 50 heißt Schrumpfen.",
+   "title": "China: Montag kommen Industriedaten",
+   "text": "Am Mo (30.11.) erscheint Chinas offizieller Einkaufsmanagerindex der Industrie (Stimmung der Einkaufschefs); laut Reuters-Umfrage werden 49,4 Punkte erwartet – unter 50 heißt Schrumpfen. Kupfer stieg am Freitag in London um 2,9 % auf 12.311,50 $ je Tonne (offizieller Kassa-Schluss). Wichtig für Xiaomi und den Kupferminen-ETF.",
    "tags": [
     "China",
     "Kupfer",
@@ -312,7 +312,7 @@
    {
     "ticker": "NVDA",
     "name": "Nvidia",
-    "why": "Nach dem Chef-Comeback +31 % an einem Tag, danach wieder Abgaben; Ermittlungen des US-Justizministeriums wegen Chip-Schmuggels laufen weiter.",
+    "why": "Nach dem Chef-Comeback +31 % an einem Tag, danach wieder Abgaben; das US-Justizministerium ermittelt wegen Chip-Schmuggels gegen den Nvidia-Kunden Megaspeed.",
     "risk": "Sehr starke Schwankungen in beide Richtungen.",
     "strength": "mittel"
    }
@@ -351,7 +351,7 @@
   },
   {
    "date": "Do 3.12.",
-   "text": "USA: Einkaufsmanagerindex Dienstleistungen (ISM, 16:00 Uhr); Zahlen von Dollar General und Kroger",
+   "text": "USA: Einkaufsmanagerindex Dienstleistungen (ISM, 16:00 Uhr); Zahlen von Dollar General (voraussichtlich)",
    "mine": false
   },
   {
@@ -361,7 +361,7 @@
   },
   {
    "date": "Mo 7.12.",
-   "text": "Alphabet: Ex-Tag Dividende 0,22 $ (voraussichtlich); Eli Lilly Innovation Day (Chance der Woche)",
+   "text": "Alphabet: Ex-Tag Dividende 0,22 $; Eli Lilly Innovation Day (Chance der Woche)",
    "mine": true
   },
   {

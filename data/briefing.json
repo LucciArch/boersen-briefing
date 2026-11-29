@@ -1,9 +1,9 @@
 {
- "updated": "2026-11-28T07:40+01:00",
- "updated_label": "Sa, 28.11.2026, 07:40 Uhr",
+ "updated": "2026-11-29T07:40:00+01:00",
+ "updated_label": "So, 29.11.2026, 07:40 Uhr",
  "kind": "Wochenrückblick",
- "mood": "Starke Erholungswoche: Der S&P 500 schaffte +5,6 % (beste Woche seit April 2025), der Nasdaq +6,7 %, getragen von KI- und Chipwerten nach Jensen Huangs Rückkehr als Nvidia-Chef. Auch der DAX legte 2,6 % zu – vom Rekord über 27.000 Punkten ist er aber noch weit entfernt.",
- "check_note": "Alle Indexstände und 12 von 13 Depot-Kursen mit mindestens 2 übereinstimmenden Quellen bestätigt (US-Aktien: Yahoo + Nasdaq.com; London-ETFs: Yahoo + Gegenprobe Xetra). Beim Uranium-ETF passen London und Xetra nicht genau zusammen, Kurs daher nicht angezeigt; Bitcoin, Gold, Öl und Rendite nur als ungefährer Wert. Der unabhängige Faktencheck bestätigte rund 109 von 118 Angaben; korrigiert wurden Öl, Gold-Wochenplus und Bitcoin, ergänzt die Xiaomi-Quartalszahlen, 2 unbestätigte Details entfernt.",
+ "mood": "Nach der besten US-Börsenwoche seit April 2025 (S&P 500 +5,6 %) startet eine Woche mit vielen wichtigen Daten: Inflation in Europa, US-Arbeitsmarkt am Freitag – und am 9.12. erwartet der Markt fast sicher eine Zinserhöhung der Fed. Am Wochenende gab es kaum Firmennachrichten.",
+ "check_note": "Indexstände und 12 von 13 Depot-Kursen (Fr-Schluss) mit mindestens 2 übereinstimmenden Quellen bestätigt; beim Uranium-ETF passen London und Xetra nicht zusammen, Kurs nicht angezeigt. Öl nur als Spanne (Quellen uneinig), OPEC+-Ergebnis stand noch aus. Faktencheck läuft.",
  "markets": [
   {
    "name": "S&P 500",
@@ -39,10 +39,10 @@
   },
   {
    "name": "Bitcoin",
-   "value": "≈ 59.800 $",
+   "value": "≈ 59.500 $",
    "change": null,
-   "note": "Fr-Abend/Sa früh; am Fr schwankte der Kurs zwischen rund 58.700 und 62.100 $. Weiter rund 30 % unter dem Hoch vom September",
-   "nsrc": 2,
+   "note": "So früh (CoinGecko, Coinbase, Kraken übereinstimmend); 24-h-Spanne rund 58.900–59.800 $. Weiter rund 30 % unter dem Hoch vom September",
+   "nsrc": 3,
    "verified": true
   },
   {
@@ -55,9 +55,9 @@
   },
   {
    "name": "Öl (Brent)",
-   "value": "≈ 95,40 $",
+   "value": "≈ 95–97 $",
    "change": null,
-   "note": "Januar-Kontrakt, Fr-Schluss; im Tagesverlauf über 98 $, dann deutlich zurück. Woche rund +3 %, erstes Wochenplus im November. OPEC+ tagt am So – laut Reuters-Insidern sollen die Fördermengen fürs 1. Quartal 2027 unverändert bleiben",
+   "note": "Fr-Schluss, Quellen uneinig (95,44 $ bzw. 96,61 $), daher nur Spanne. OPEC+ tagt heute (So); laut Reuters-Insidern sollen die Fördermengen fürs 1. Quartal 2027 unverändert bleiben – Ergebnis stand bei Redaktionsschluss noch aus",
    "nsrc": 2,
    "verified": true
   },
@@ -65,7 +65,7 @@
    "name": "US-Rendite 10J",
    "value": "≈ 4,9 %",
    "change": null,
-   "note": "Fr-Schluss; leicht gestiegen. Der Markt rechnet für den 9.12. überwiegend mit einer Zinserhöhung der Fed",
+   "note": "Fr-Schluss; leicht gestiegen. Laut Terminmärkten ist eine Fed-Zinserhöhung um 0,25 Prozentpunkte am 9.12. fast sicher eingepreist",
    "nsrc": 2,
    "verified": true
   }
@@ -79,7 +79,7 @@
    "price": "786,42 $",
    "change": 0.66,
    "note": "Fr-Schluss London (Yahoo); Gegenprobe Xetra (SXR8) in Dollar umgerechnet +0,7 %. Woche +3,2 % (London schließt vor den USA, deshalb weniger als der S&P 500 mit +5,6 %). Weiter knapp unter dem 200-Tage-Schnitt (≈ 793 $); Widerstand bei 800 $.",
-   "next": "Fr 4.12. US-Arbeitsmarktbericht; Mi 9.12. Fed-Zinsentscheid",
+   "next": "Fr 4.12. US-Arbeitsmarktbericht (14:30 Uhr); Mi 9.12. Fed-Zinsentscheid",
    "nsrc": 2,
    "verified": true
   },
@@ -91,7 +91,7 @@
    "price": "424,54 $",
    "change": 4.56,
    "note": "Fr-Schluss (verkürzter Handel bis 19:00 Uhr dt. Zeit). Chip-Erholung; auf Wochensicht praktisch unverändert (+0,04 %). Die Bank Erste Group stufte am Fr auf „Halten“ herab (Grund: hohe Bewertung, Kurs-Gewinn-Verhältnis ≈ 87). Kurs unter dem 200-Tage-Schnitt (≈ 434 $). Positiv: Gewinnschätzung in 30 Tagen +11 %.",
-   "next": "Di 1.12. UBS-Technologiekonferenz; Zahlen 2.2.2027",
+   "next": "Di 1.12. UBS-Technologiekonferenz (laut AMD-Finanzkalender); Zahlen 2.2.2027",
    "nsrc": 2,
    "verified": true
   },
@@ -103,7 +103,7 @@
    "price": "274,96 $",
    "change": 0.68,
    "note": "Fr-Schluss (verkürzter Handel bis 19:00 Uhr dt. Zeit). Woche +3,6 %, blieb aber hinter dem Markt zurück; Sorge um hohe KI-Investitionen. Am Mi kurz auf 52-Wochen-Tief (262,73 $), jetzt 4,7 % darüber; weit unter dem 200-Tage-Schnitt (≈ 336 $). Analysten senkten die Gewinnschätzung in 30 Tagen um 1,7 %.",
-   "next": "Kein Termin in den nächsten 7 Tagen",
+   "next": "Dividende 0,22 $: Ex-Tag 7.12. (voraussichtlich); Zahlen 3.2.2027",
    "nsrc": 2,
    "verified": true
   },
@@ -126,8 +126,8 @@
    "signal": "halten",
    "price": "133,13 $",
    "change": 0.9,
-   "note": "Fr-Schluss (verkürzter Handel bis 19:00 Uhr dt. Zeit). Woche +4,0 %, Kurs nahe Jahreshoch. Adobe meldete für den Black Friday bis zum Abend 9,7 Mrd. $ Online-Umsatz in den USA (+12,8 %) – Walmart-eigene Zahlen gibt es noch nicht. RSI 72 (über 70 gilt als kurzfristig heiß gelaufen); Widerstand ≈ 135 $.",
-   "next": "Di 1.12. Walmart auf Morgan-Stanley-Konferenz; Mi 2.12. bei UBS",
+   "note": "Fr-Schluss (verkürzter Handel bis 19:00 Uhr dt. Zeit). Woche +4,0 %, Kurs nahe Jahreshoch. Laut Adobe gaben US-Kunden am Black Friday online 13,1 Mrd. $ aus (+11 %, Rekord) – Walmart-eigene Zahlen gibt es noch nicht. RSI 72 (über 70 gilt als kurzfristig heiß gelaufen); Widerstand ≈ 135 $.",
+   "next": "Di 1.12. Morgan-Stanley-Konferenz (Chef John Furner); Mi 2.12. UBS-Konferenz; Ex-Dividende 11.12.",
    "nsrc": 2,
    "verified": true
   },
@@ -138,8 +138,8 @@
    "signal": "vorsicht",
    "price": "47,70 $",
    "change": 4.43,
-   "note": "Fr-Schluss London (Yahoo); Gegenprobe Xetra in Dollar +4,6 %. Kupfer stieg an der Londoner Metallbörse um gut 3 % auf rund 12.250 $ je Tonne (China stützt seinen Aktienmarkt, KI-Sorgen ließen nach). Woche +5,7 %, aber weiter weit unter dem 200-Tage-Schnitt (≈ 64 $).",
-   "next": "Kein Termin gefunden",
+   "note": "Fr-Schluss London (Yahoo); Gegenprobe Xetra in Dollar +4,6 %. Kupfer stieg an der Londoner Metallbörse um gut 3 % (offizieller Schlusskurs Kasse 12.311,50 $ je Tonne) (China stützt seinen Aktienmarkt, KI-Sorgen ließen nach). Woche +5,7 %, aber weiter weit unter dem 200-Tage-Schnitt (≈ 64 $).",
+   "next": "Mi 2.12. Zahlen der Kupferhütte Aurubis; Mo 30.11. China-Einkaufsmanagerindex",
    "nsrc": 2,
    "verified": true
   },
@@ -151,7 +151,7 @@
    "price": "291,88 $",
    "change": -0.88,
    "note": "Fr-Schluss (verkürzter Handel bis 19:00 Uhr dt. Zeit). Woche +2,0 %. Am Mo (23.11.) hat die US-Arzneibehörde FDA Rinvoq gegen Weißfleckenkrankheit (Vitiligo) zugelassen – laut AbbVie die erste innerlich wirkende Behandlung (systemische Therapie) dafür in den USA. Kurs über dem 200-Tage-Schnitt, knapp unter dem 52-Wochen-Hoch (≈ 303 $). Gewinnschätzungen stabil.",
-   "next": "Kein Termin in den nächsten 7 Tagen",
+   "next": "Kein Termin in den nächsten 7 Tagen; nächste Dividende 1,82 $ (Stichtag 15.1.2027)",
    "nsrc": 2,
    "verified": true
   },
@@ -174,8 +174,8 @@
    "signal": "beobachten",
    "price": "254,12 $",
    "change": 3.96,
-   "note": "Fr-Schluss (verkürzter Handel bis 19:00 Uhr dt. Zeit). Mit der Tech-Erholung kräftig im Plus, Woche +3,0 %; wieder über dem 200-Tage-Schnitt (≈ 246 $). Black-Friday-Online-Umsatz in den USA laut Adobe stark (+12,8 %), Amazon-eigene Zahlen fehlen noch. Gewinnschätzungen leicht steigend (+1,0 % in 30 Tagen).",
-   "next": "Mo 30.11. Cyber Monday; Mo 30.11.–Fr 4.12. Cloud-Konferenz AWS re:Invent",
+   "note": "Fr-Schluss (verkürzter Handel bis 19:00 Uhr dt. Zeit). Mit der Tech-Erholung kräftig im Plus, Woche +3,0 %; wieder über dem 200-Tage-Schnitt (≈ 246 $). Black-Friday-Online-Umsatz in den USA laut Adobe 13,1 Mrd. $ (+11 %); für Cyber Monday erwartet Adobe 15,1 Mrd. $. Amazon-eigene Zahlen fehlen noch. Gewinnschätzungen leicht steigend (+1,0 % in 30 Tagen).",
+   "next": "Mo 30.11. Cyber Monday; 30.11.–4.12. Cloud-Konferenz AWS re:Invent (Keynote Di 1.12., 17:30 Uhr dt. Zeit); Zahlen 4.2.2027 (voraussichtlich)",
    "nsrc": 2,
    "verified": true
   },
@@ -230,78 +230,81 @@
  ],
  "news": [
   {
-   "title": "Beste US-Börsenwoche seit April 2025",
-   "text": "Der S&P 500 stieg in der verkürzten Thanksgiving-Woche um 5,6 %, der Nasdaq um 6,7 %, der Dow um 5,5 %. Treiber war die Erholung von KI- und Chipwerten. Analysten warnen: Nach so schnellen Korrekturen hält eine erste Erholung nicht immer.",
+   "title": "Black Friday online mit Rekord",
+   "text": "Laut Adobe gaben US-Kunden am Black Friday online 13,1 Mrd. $ aus, 11 % mehr als im Vorjahr und mehr als erwartet. Für Cyber Monday (30.11.) erwartet Adobe 15,1 Mrd. $ (+6,2 %). In die Läden kamen dagegen etwas weniger Kunden. Wichtig für Walmart und Amazon.",
    "tags": [
     "USA",
-    "Markt"
-   ]
-  },
-  {
-   "title": "Jensen Huang zurück an der Nvidia-Spitze",
-   "text": "Nvidias Verwaltungsrat setzte Huang am Mo (23.11.) wieder als Chef ein, die Aktie stieg an dem Tag um 31 %, gab danach aber einen Teil wieder ab. Ermittlungen des US-Justizministeriums wegen Chip-Schmuggels laufen weiter.",
-   "tags": [
-    "USA",
-    "Chips",
-    "AMD"
-   ]
-  },
-  {
-   "title": "Black Friday online stark",
-   "text": "Laut Adobe gaben US-Kunden am Black Friday bis 18:30 Uhr Ortszeit 9,7 Mrd. $ online aus, 12,8 % mehr als im Vorjahr; Adobe erwartet für den Tag nun 13–13,4 Mrd. $. Das stützt Händler wie Walmart und Amazon.",
-   "tags": [
-    "USA",
-    "Konsum",
+    "Handel",
     "WMT",
     "AMZN"
    ]
   },
   {
-   "title": "Kupfer und Gold erholen sich",
-   "text": "Kupfer stieg am Freitag in London um gut 3 % auf rund 12.250 $ je Tonne, nachdem China mehr Unterstützung für seinen Aktienmarkt angekündigt hatte. Gold holte die Wochenverluste auf, bleibt im November aber deutlich im Minus.",
-   "tags": [
-    "Rohstoffe",
-    "COPX"
-   ]
-  },
-  {
-   "title": "OPEC+ entscheidet am Sonntag",
-   "text": "Brent schloss am Freitag bei rund 95,40 $ (Woche rund +3 %). Laut Reuters-Insidern will OPEC+ am So (29.11.) die Fördermengen für das 1. Quartal 2027 unverändert lassen. Angriffe auf Tanker bei Hormus halten die Sorge um das Angebot hoch.",
+   "title": "OPEC+ tagt heute",
+   "text": "Laut Reuters-Insidern wollen die Ölförderländer ihre Förderziele für das 1. Quartal 2027 unverändert lassen. Streit gibt es um neue Quoten, vor allem mit dem Irak. Ein Ergebnis lag bei Redaktionsschluss noch nicht vor. Die Angriffe auf Tanker bei der Straße von Hormus halten den Ölpreis hoch.",
    "tags": [
     "Öl",
-    "Nahost"
+    "Rohstoffe"
    ]
   },
   {
-   "title": "DAX mit Wochenplus",
-   "text": "Der DAX schloss am Freitag bei 25.441 Punkten (+0,9 %), auf Wochensicht +2,6 %. Gefragt waren Chip- und Rüstungswerte.",
+   "title": "Fed: Zinserhöhung am 9.12. fast sicher eingepreist",
+   "text": "Terminmärkte rechnen nahezu sicher mit einer Erhöhung um 0,25 Prozentpunkte. Bis zum Entscheid gilt für Fed-Mitglieder eine Schweigephase. Wichtigster Test davor ist der US-Arbeitsmarktbericht am Freitag (4.12.).",
    "tags": [
+    "USA",
+    "Zinsen"
+   ]
+  },
+  {
+   "title": "Beste US-Börsenwoche seit April 2025",
+   "text": "Der S&P 500 stieg in der verkürzten Thanksgiving-Woche um 5,6 %, der Nasdaq um 6,7 %, der Dow um 5,5 %. Treiber war die Erholung von KI- und Chipwerten nach Jensen Huangs Rückkehr an die Nvidia-Spitze. Der DAX schaffte +2,6 %.",
+   "tags": [
+    "USA",
     "Europa",
-    "DAX"
+    "Markt"
+   ]
+  },
+  {
+   "title": "Neue US-Zollpläne",
+   "text": "Die US-Regierung hat vergangene Woche neue Zölle für 14 Handelspartner vorgeschlagen, für China 20 % auf die meisten Waren; für die EU soll laut dpa-AFX die vereinbarte Obergrenze von 15 % bleiben. Frühestens ab Januar. Peking kritisiert die Pläne, droht aber nicht mit Vergeltung.",
+   "tags": [
+    "Zölle",
+    "China",
+    "EU"
+   ]
+  },
+  {
+   "title": "China stützt seinen Aktienmarkt – Montag kommen Industriedaten",
+   "text": "Nach der Ankündigung von mehr staatlicher Unterstützung erholten sich chinesische Aktien am Freitag vom 1-Jahres-Tief, auch Kupfer stieg kräftig. Am Mo (30.11.) erscheint der offizielle Einkaufsmanagerindex der Industrie (Stimmung der Einkaufschefs); Reuters-Umfrage: 49,4 Punkte, unter 50 heißt Schrumpfen.",
+   "tags": [
+    "China",
+    "Kupfer",
+    "1810.HK",
+    "COPX"
    ]
   }
  ],
  "radar": {
   "chance": [
    {
-    "ticker": "ITT",
-    "name": "ITT Inc.",
-    "why": "Chance der Woche (Industrie): Gewinnschätzungen +3,7 % in 30 Tagen, Kurs über dem 200-Tage-Schnitt, zwei Insider-Käufe.",
-    "risk": "Widerstand knapp über dem Kurs; Zollpläne belasten Industriewerte.",
+    "ticker": "ANET",
+    "name": "Arista Networks",
+    "why": "Chance der Woche (Technologie): Umsatz +58,5 % im 3. Quartal, Ausblick 2027 rund 18,5 Mrd. $, Gewinnschätzungen +15,6 % in 30 Tagen.",
+    "risk": "Hoch bewertet, schwankt stark mit der KI-Stimmung.",
     "strength": "mittel"
    },
    {
-    "ticker": "EL",
-    "name": "Estée Lauder",
-    "why": "Chance der Woche (Basiskonsum): Gewinnschätzungen +3,1 % in 30 Tagen (19× angehoben, 1× gesenkt).",
-    "risk": "Nur die Hälfte der Analysten rät zum Kauf; Zölle auf China/EU könnten treffen.",
+    "ticker": "NUE",
+    "name": "Nucor",
+    "why": "Chance der Woche (Rohstoffe): Hochstufungen durch UBS und Morgan Stanley, Gewinnschätzungen +13,3 % in 30 Tagen.",
+    "risk": "Stahlzyklus könnte 2027 drehen; Zollsenkungen belasten.",
     "strength": "mittel"
    },
    {
-    "ticker": "REGN",
-    "name": "Regeneron",
-    "why": "Chance der Woche (Gesundheit): Gewinnschätzungen +23 % in 30 Tagen, Kurs nahe Rekord.",
-    "risk": "Kurs liegt etwa auf dem Analysten-Ø-Ziel; nahe überhitzt.",
+    "ticker": "URI",
+    "name": "United Rentals",
+    "why": "Chance der Woche (Industrie): Rekordquartal, angehobene Prognose, Insider-Kauf nach dem Kursrutsch.",
+    "risk": "Konjunktur- und KI-abhängig, starke Widerstände über dem Kurs.",
     "strength": "mittel"
    }
   ],
@@ -323,7 +326,7 @@
   },
   {
    "date": "Mo 30.11.",
-   "text": "Cyber Monday (USA); Deutschland: Inflation November (vorläufig) (voraussichtlich)",
+   "text": "China: Einkaufsmanagerindex Industrie (02:30 Uhr); Deutschland: Inflation November, vorläufig (14:00 Uhr); Cyber Monday (USA); EZB-Chefin Lagarde im EU-Parlament (15:30 Uhr)",
    "mine": false
   },
   {
@@ -333,28 +336,33 @@
   },
   {
    "date": "Di 1.12.",
-   "text": "Eurozone: Inflation November (Schnellschätzung); USA: Einkaufsmanagerindex Industrie (ISM)",
+   "text": "Eurozone: Inflation November, Schnellschätzung (11:00 Uhr); USA: Einkaufsmanagerindex Industrie (ISM, 16:00 Uhr); abends Zahlen von Marvell",
    "mine": false
   },
   {
    "date": "Di 1.12.",
-   "text": "AMD auf der UBS-Technologiekonferenz; Walmart bei Morgan Stanley",
+   "text": "AMD auf der UBS-Technologiekonferenz; Walmart-Chef bei Morgan Stanley; AWS-Keynote von Matt Garman",
    "mine": true
   },
   {
    "date": "Mi 2.12.",
-   "text": "Walmart bei UBS-Konferenz; USA: ADP-Arbeitsmarktdaten (voraussichtlich)",
+   "text": "Walmart auf der UBS-Konferenz; USA: ADP-Arbeitsmarktdaten (14:15 Uhr); Aurubis-Zahlen (Kupfer); abends Salesforce und Snowflake",
    "mine": true
   },
   {
    "date": "Do 3.12.",
-   "text": "USA: Einkaufsmanagerindex Dienstleistungen (ISM)",
+   "text": "USA: Einkaufsmanagerindex Dienstleistungen (ISM, 16:00 Uhr); Zahlen von Dollar General und Kroger",
    "mine": false
   },
   {
    "date": "Fr 4.12.",
-   "text": "US-Arbeitsmarktbericht November (14:30 Uhr)",
+   "text": "US-Arbeitsmarktbericht November (14:30 Uhr); Uni-Michigan-Verbraucherstimmung (16:00 Uhr)",
    "mine": false
+  },
+  {
+   "date": "Mo 7.12.",
+   "text": "Alphabet: Ex-Tag Dividende 0,22 $ (voraussichtlich); Eli Lilly Innovation Day (Chance der Woche)",
+   "mine": true
   },
   {
    "date": "Mi 9.12.",
@@ -363,6 +371,42 @@
   }
  ],
  "sources": [
+  {
+   "title": "Reuters/WHBL: Black Friday online shopping rises to $13.1 billion in the US, Adobe data shows (28.11.2026)",
+   "url": "https://whbl.com/2026/11/28/black-friday-online-shopping-rises-to-13-1-billion-in-the-us-adobe-analytics-data-shows/"
+  },
+  {
+   "title": "Business Recorder (Reuters): OPEC+ set to keep oil production targets steady",
+   "url": "https://www.brecorder.com/news/40451105/opec-set-to-keep-oil-production-targets-steady"
+  },
+  {
+   "title": "Al-Monitor: OPEC+ expected to hold Q1 2027 output steady amid disputes",
+   "url": "https://www.al-monitor.com/originals/2026/11/opec-expected-hold-q1-2027-output-steady-amid-disputes"
+  },
+  {
+   "title": "dpa-AFX/finanznachrichten: Wochenvorschau Termine bis 11. Dezember 2026",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-11/70248751-wochenvorschau-termine-bis-11-dezember-2026-016.htm"
+  },
+  {
+   "title": "Walmart: Leadership to participate in upcoming investor events (24.11.2026)",
+   "url": "https://www.financialcontent.com/article/bizwire-2026-11-24-walmart-leadership-to-participate-in-upcoming-investor-events"
+  },
+  {
+   "title": "Reuters/Investing.com: China's factory slump likely extends to November",
+   "url": "https://www.investing.com/news/economic-indicators/chinas-factory-slump-likely-extends-to-november-despite-solid-exports-5053040"
+  },
+  {
+   "title": "SCMP: China slams US tariff proposals",
+   "url": "https://www.scmp.com/economy/china-economy/article/3375960/china-slams-us-tariff-proposals-analysts-say-trade-talks-remain-track"
+  },
+  {
+   "title": "Atlanta Fed: Blackout periods",
+   "url": "https://www.atlantafed.org/news-and-events/press-room/blackout-periods"
+  },
+  {
+   "title": "Westmetall: LME Kupfer Kasse",
+   "url": "https://www.westmetall.com/en/markdaten.php?action=table&field=LME_Cu_cash"
+  },
   {
    "title": "AP via KRMG: How major US stock indexes fared Friday 11/27/2026",
    "url": "https://krmg.com/2026/11/27/how-major-us-stock-indexes-fared-friday-11-27-2026/"

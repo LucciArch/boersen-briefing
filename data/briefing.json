@@ -3,7 +3,7 @@
  "updated_label": "Mo, 30.11.2026, 07:45 Uhr",
  "kind": "Tagesbriefing",
  "mood": "Freundlicher Wochenstart: US-Terminkontrakte (Futures, Wetten auf den Eröffnungskurs) und Asiens Börsen legen zu, Tech-Werte vorn. Belastend für Lucas Depot: Xiaomi fällt in Hongkong um gut 4 %; wichtig diese Woche sind Nvidia-Chef Huang vor dem US-Kongress und der US-Arbeitsmarktbericht am Freitag.",
- "check_note": "Platzhalter",
+ "check_note": "Alle Indexstände und 12 von 13 Depot-Kursen (Fr-Schluss, Xiaomi Mo im laufenden Handel) mit mindestens 2 übereinstimmenden Quellen bestätigt; beim Uranium-ETF passen London und Xetra nicht zusammen, Kurs nicht angezeigt. Der unabhängige Faktencheck bestätigte 36 von 38 geprüften Angaben ohne Fehler; nachgeschärft wurden der Brent-Satz und Gold (Montagswert wegen abweichender Quellen weggelassen).",
  "markets": [
   {
    "name": "S&P 500",
@@ -49,7 +49,7 @@
    "name": "Gold",
    "value": "≈ 3.650 $",
    "change": null,
-   "note": "je Unze, Fr-Schluss; Mo früh leicht fester (≈ 3.660 $ laut Swissquote-Livekurs, nur 1 Quelle). Belastend: Erwartung steigender US-Zinsen",
+   "note": "je Unze, Fr-Schluss; Mo früh fester, die Quellen weichen aber voneinander ab (Spot ≈ 3.660 $ vs. andere ≈ 3.690 $) – kein Montagswert angezeigt. Belastend: Erwartung steigender US-Zinsen",
    "nsrc": 2,
    "verified": true
   },
@@ -127,7 +127,7 @@
    "price": "133,13 $",
    "change": 0.9,
    "note": "Fr-Schluss (verkürzter Handel). Woche +4,0 %, Kurs nahe Jahreshoch. Laut Adobe Black Friday online 13,1 Mrd. $ (+11 %, Rekord), für heute (Cyber Monday) erwartet Adobe 15,1 Mrd. $ – Walmart-eigene Zahlen gibt es noch nicht. RSI 72 (über 70 gilt als kurzfristig heiß gelaufen); Widerstand ≈ 135 $.",
-   "next": "Di 1.12. Morgan-Stanley-Konferenz (Chef John Furner); Mi 2.12. UBS-Konferenz; Ex-Dividende 11.12.",
+   "next": "Di 1.12. Morgan-Stanley-Konferenz (Chef John Furner); Mi 2.12. UBS-Konferenz (Seth Dallaire); Ex-Dividende 11.12.",
    "nsrc": 2,
    "verified": true
   },
@@ -231,7 +231,7 @@
  "news": [
   {
    "title": "OPEC+ lässt Fördermengen unverändert – Streit mit dem Irak",
-   "text": "Die Ölförderländer behalten ihre Förderziele für das 1. Quartal 2027 bei. Die eigentlich geplanten neuen Quoten für 2027 wurden vertagt: Der Irak hält die Schätzung seiner Förderkapazität (4,9 Mio. Barrel/Tag) für zu niedrig und droht mit Austritt. Neue Ziele sollen spätestens beim Treffen im Juni kommen. Brent (Februar) bewegt sich Mo früh kaum.",
+   "text": "Die Ölförderländer behalten ihre Förderziele für das 1. Quartal 2027 bei. Die eigentlich geplanten neuen Quoten für 2027 wurden vertagt: Der Irak hält die Schätzung seiner Förderkapazität (4,9 Mio. Barrel/Tag) für zu niedrig und droht mit Austritt. Neue Ziele sollen spätestens beim Treffen am 6.6.2027 kommen. Brent (Februar) liegt Mo früh rund 1 % fester bei ≈ 92 $.",
    "tags": [
     "Öl",
     "Rohstoffe"
@@ -366,7 +366,7 @@
   },
   {
    "date": "Mo 7.12.",
-   "text": "Alphabet: Ex-Tag Dividende 0,22 $; Eli Lilly Innovation Day (Chance der Woche)",
+   "text": "Alphabet: Ex-Tag Dividende 0,22 $; Eli Lilly Investor Day (Chance der Woche)",
    "mine": true
   },
   {

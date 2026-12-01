@@ -1,72 +1,72 @@
 {
- "updated": "2026-11-30T07:45:00+01:00",
- "updated_label": "Mo, 30.11.2026, 07:45 Uhr",
+ "updated": "2026-12-01T07:50:00+01:00",
+ "updated_label": "Di, 01.12.2026, 07:50 Uhr",
  "kind": "Tagesbriefing",
- "mood": "Freundlicher Wochenstart: US-Terminkontrakte (Futures, Wetten auf den Eröffnungskurs) und Asiens Börsen legen zu, Tech-Werte vorn. Belastend für Lucas Depot: Xiaomi fällt in Hongkong um gut 4 %; wichtig diese Woche sind Nvidia-Chef Huang vor dem US-Kongress und der US-Arbeitsmarktbericht am Freitag.",
- "check_note": "Alle Indexstände und 12 von 13 Depot-Kursen (Fr-Schluss, Xiaomi Mo im laufenden Handel) mit mindestens 2 übereinstimmenden Quellen bestätigt; beim Uranium-ETF passen London und Xetra nicht zusammen, Kurs nicht angezeigt. Der unabhängige Faktencheck bestätigte 36 von 38 geprüften Angaben ohne Fehler; nachgeschärft wurden der Brent-Satz und Gold (Montagswert wegen abweichender Quellen weggelassen).",
+ "mood": "Wall Street schloss am Montag fester, angeführt von KI-Werten (Alphabet +7,35 %), der DAX gab leicht nach. Heute im Blick: Nvidia-Chef Huang muss sich hinter verschlossenen Türen Fragen des US-Kongresses stellen; Xiaomi fällt in Hongkong erneut um gut 4 %.",
+ "check_note": "Alle 4 Indexstände und alle 13 Depot-Kurse mit mindestens 2 übereinstimmenden Quellen bestätigt (Xiaomi im laufenden Handel); beim Brent-Ölpreis sind die Quellen zu widersprüchlich, daher kein genauer Wert. Der unabhängige Faktencheck bestätigte rund 55 Angaben ohne wesentlichen Fehler; korrigiert wurden der AWS-Starttermin, eine Hang-Seng-Angabe und der unbestätigte Aurubis-Termin.",
  "markets": [
   {
    "name": "S&P 500",
-   "value": "7.297,49",
-   "change": 1.6,
-   "note": "Fr-Schluss (verkürzter Handel); Woche +5,6 %. Mo früh: S&P-500-Futures rund +0,6 bis +0,8 % (CNBC, Yahoo)",
+   "value": "7.344,73",
+   "change": 0.65,
+   "note": "Mo-Schluss; zweiter Gewinntag in Folge. Im November insgesamt −3,1 % (dritter Verlustmonat in Folge).",
    "nsrc": 3,
    "verified": true
   },
   {
    "name": "Nasdaq Comp.",
-   "value": "24.129,50",
-   "change": 2.31,
-   "note": "Fr-Schluss; Woche +6,7 %. Mo früh: Nasdaq-100-Futures rund +1,1 bis +1,2 %",
+   "value": "24.479,21",
+   "change": 1.45,
+   "note": "Mo-Schluss; Erholung bei KI- und Cybersicherheitswerten (u. a. CrowdStrike +8,3 %, Palo Alto +10 %). November: −3,8 %.",
    "nsrc": 3,
    "verified": true
   },
   {
    "name": "Dow Jones",
-   "value": "50.774,94",
-   "change": 1.18,
-   "note": "Fr-Schluss; Woche +5,5 %, beste Woche seit Oktober 2022. Mo früh: Dow-Futures leicht im Plus (≈ +0,3 %)",
-   "nsrc": 2,
-   "verified": true
-  },
-  {
-   "name": "DAX",
-   "value": "25.441,24",
-   "change": 0.9,
-   "note": "Fr-Schluss (Xetra); Woche +2,6 %. Mo früh: DAX-Future rund 190 Punkte höher bei 25.661 (Dow Jones/finanzen.ch, 06:01 Uhr) – freundlicher Start erwartet",
-   "nsrc": 2,
-   "verified": true
-  },
-  {
-   "name": "Bitcoin",
-   "value": "≈ 60.000 $",
-   "change": null,
-   "note": "Mo früh (CoinGecko, Kraken, Coinbase übereinstimmend, 07:23 Uhr); 24 h ≈ +1 %. Am Wochenende seitwärts knapp unter 60.000 $, weiter rund 30 % unter dem Hoch vom September",
+   "value": "50.823,73",
+   "change": 0.1,
+   "note": "Mo-Schluss; nur knapp im Plus, weil defensive Werte wie Walmart verloren.",
    "nsrc": 3,
    "verified": true
   },
   {
-   "name": "Gold",
-   "value": "≈ 3.650 $",
+   "name": "DAX",
+   "value": "25.373,68",
+   "change": -0.27,
+   "note": "Mo-Schluss (Xetra); frühe Gewinne abgegeben. November rund −1,7 %. MTU Aero nach dem Kapitalmarkttag deutlich schwächer, Infineon und Siemens Energy vorn.",
+   "nsrc": 3,
+   "verified": true
+  },
+  {
+   "name": "Bitcoin",
+   "value": "≈ 60.300 $",
    "change": null,
-   "note": "je Unze, Fr-Schluss; Mo früh fester, die Quellen weichen aber voneinander ab (Spot ≈ 3.660 $ vs. andere ≈ 3.690 $) – kein Montagswert angezeigt. Belastend: Erwartung steigender US-Zinsen",
+   "note": "Di früh (Yahoo, Mitrade übereinstimmend); weiter um die Marke von 60.000 $.",
+   "nsrc": 2,
+   "verified": true
+  },
+  {
+   "name": "Gold",
+   "value": "≈ 3.626 $",
+   "change": -0.74,
+   "note": "je Unze, Spotpreis Mo-Abend; zwischenzeitlich über 3.700 $. Belastend: Der Dollar stieg auf ein 20-Monats-Hoch, weil eine Fed-Zinserhöhung am 9.12. fast sicher erwartet wird.",
    "nsrc": 2,
    "verified": true
   },
   {
    "name": "Öl (Brent)",
-   "value": "95,44 $",
+   "value": "um 90 $",
    "change": null,
-   "note": "Januar-Kontrakt, Fr-Schluss (letzter Handelstag heute). Der jetzt maßgebliche Februar-Kontrakt notiert Mo früh bei rund 90,50–92 $ (AFP, Yahoo) – der Abstand ist vor allem der Kontraktwechsel, kein Absturz. OPEC+ ließ am So die Fördermengen fürs 1. Quartal 2027 unverändert",
-   "nsrc": 2,
-   "verified": true
+   "note": "Februar-Kontrakt; die Quellen nennen für Di früh 88,5 bis 92,1 $ – zu widersprüchlich für einen genauen Wert. Angriffe der Huthi-Miliz auf Ziele in Saudi-Arabien stützen, reichliches Angebot bremst.",
+   "nsrc": 4,
+   "verified": false
   },
   {
    "name": "US-Rendite 10J",
-   "value": "≈ 4,9 %",
+   "value": "4,92–4,96 %",
    "change": null,
-   "note": "Fr-Schluss (10-jährige US-Staatsanleihe); laut Terminmärkten ist eine Fed-Zinserhöhung um 0,25 Prozentpunkte am 9.12. fast sicher eingepreist",
-   "nsrc": 2,
+   "note": "Mo-Schluss (10-jährige US-Staatsanleihe); die Quellen weichen um wenige Hundertstel ab. Nahe 5 %, weil Anleger eine Zinserhöhung der Fed erwarten.",
+   "nsrc": 3,
    "verified": true
   }
  ],
@@ -76,9 +76,9 @@
    "ticker": "CSPX",
    "type": "ETF",
    "signal": "halten",
-   "price": "786,42 $",
-   "change": 0.66,
-   "note": "Fr-Schluss London (Yahoo); Gegenprobe Xetra (SXR8) in Dollar +0,7 %. Woche +3,2 %. US-Futures Mo früh im Plus. Weiter knapp unter dem 200-Tage-Schnitt (≈ 793 $, Linie für den langfristigen Trend); Widerstand bei 800 $.",
+   "price": "791,69 $",
+   "change": 0.67,
+   "note": "Mo-Schluss London (Yahoo, FT übereinstimmend), läuft im Gleichschritt mit dem S&P 500. Kurs knapp unter dem 200-Tage-Schnitt (≈ 793 $, Linie für den langfristigen Trend); Widerstand bei 800 $.",
    "next": "Fr 4.12. US-Arbeitsmarktbericht (14:30 Uhr); Mi 9.12. Fed-Zinsentscheid",
    "nsrc": 2,
    "verified": true
@@ -88,10 +88,10 @@
    "ticker": "AMD",
    "type": "Aktie",
    "signal": "beobachten",
-   "price": "424,54 $",
-   "change": 4.56,
-   "note": "Fr-Schluss (verkürzter Handel). Chip-Erholung; Woche praktisch unverändert. Erste Group stufte am Fr auf „Halten“ herab (hohe Bewertung). Diese Woche wichtig für alle Chipwerte: Nvidia-Chef Jensen Huang muss vor dem US-Kongress zu Exportkontrollen und China aussagen. Kurs unter dem 200-Tage-Schnitt (≈ 434 $). Positiv: Gewinnschätzung in 30 Tagen +11 %.",
-   "next": "Di 1.12. UBS-Technologiekonferenz; Do 3.12. Huang-Anhörung im US-Senat (16:00 Uhr dt. Zeit); Zahlen 2.2.2027",
+   "price": "427,78 $",
+   "change": 0.76,
+   "note": "Mo-Schluss; schwächer als der Nasdaq. Amazons Cloud AWS hat am Wochenende eine Testphase für neue Server-Instanzen mit AMDs neuen EPYC-Prozessoren gestartet (AMD meldete es am Mo). Belastung: Huang-Anhörung im Kongress (Chip-Exporte nach China) betrifft die ganze Branche. Kurs knapp unter dem 200-Tage-Schnitt (≈ 435 $), Momentum (MACD) negativ. Positiv: Analysten hoben die Gewinnschätzung in 30 Tagen um 10 % an.",
+   "next": "Di 1.12. UBS-Technologiekonferenz; Do 3.12. Huang öffentlich im US-Senat; Zahlen 2.2.2027 (voraussichtlich)",
    "nsrc": 2,
    "verified": true
   },
@@ -100,22 +100,22 @@
    "ticker": "GOOGL",
    "type": "Aktie",
    "signal": "beobachten",
-   "price": "274,96 $",
-   "change": 0.68,
-   "note": "Fr-Schluss (verkürzter Handel). Woche +3,6 %, aber hinter dem Markt; Sorge um hohe KI-Investitionen. Am Wochenende keine wichtigen Firmennachrichten gefunden. 4,7 % über dem 52-Wochen-Tief (262,73 $), weit unter dem 200-Tage-Schnitt (≈ 336 $). Analysten senkten die Gewinnschätzung in 30 Tagen um 1,7 %.",
+   "price": "295,16 $",
+   "change": 7.35,
+   "note": "Mo-Schluss; mehr als doppelt so viel Handel wie üblich – Anleger kauften KI-Großwerte zurück. Die Aktie hatte am 25.11. ein 52-Wochen-Tief bei 262,73 $ markiert (Sorge um hohe KI-Ausgaben); seitdem +12,3 %. Weiter deutlich unter dem 200-Tage-Schnitt (≈ 336 $); nächster Widerstand bei 312 $. Gewinnschätzungen in 30 Tagen praktisch unverändert (−0,2 %).",
    "next": "Dividende 0,22 $: Ex-Tag 7.12.; Zahlen 3.2.2027",
-   "nsrc": 2,
+   "nsrc": 3,
    "verified": true
   },
   {
    "name": "Caterpillar",
    "ticker": "CAT",
    "type": "Aktie",
-   "signal": "vorsicht",
-   "price": "561,74 $",
-   "change": 3.32,
-   "note": "Fr-Schluss (verkürzter Handel). Starke Woche (+10,0 %) ohne eigene Firmenmeldung. Trotzdem klarer Abwärtstrend, weit unter dem 200-Tage-Schnitt (≈ 800 $); Gewinnschätzung in 30 Tagen −1,2 %. Kurs knapp über der Unterstützung bei ≈ 557 $, nächster Widerstand ≈ 619 $.",
-   "next": "Q4-Zahlen 2.2.2027",
+   "signal": "beobachten",
+   "price": "572,28 $",
+   "change": 1.88,
+   "note": "Mo-Schluss (Yahoo, FT übereinstimmend; eine Seite nennt 580,55 $, passt nicht zu den anderen). Erholung im allgemeinen Markt, ohne eigene Firmennachricht. Weiter rund 47 % unter dem Rekordhoch vom 30.6. und weit unter dem 200-Tage-Schnitt (≈ 799 $). Unterstützung bei 557 $, Widerstand bei 619 $.",
+   "next": "Zahlen 2.2.2027",
    "nsrc": 2,
    "verified": true
   },
@@ -124,11 +124,11 @@
    "ticker": "WMT",
    "type": "Aktie",
    "signal": "halten",
-   "price": "133,13 $",
-   "change": 0.9,
-   "note": "Fr-Schluss (verkürzter Handel). Woche +4,0 %, Kurs nahe Jahreshoch. Laut Adobe Black Friday online 13,1 Mrd. $ (+11 %, Rekord), für heute (Cyber Monday) erwartet Adobe 15,1 Mrd. $ – Walmart-eigene Zahlen gibt es noch nicht. RSI 72 (über 70 gilt als kurzfristig heiß gelaufen); Widerstand ≈ 135 $.",
-   "next": "Di 1.12. Morgan-Stanley-Konferenz (Chef John Furner); Mi 2.12. UBS-Konferenz (Seth Dallaire); Ex-Dividende 11.12.",
-   "nsrc": 2,
+   "price": "130,03 $",
+   "change": -2.33,
+   "note": "Mo-Schluss; Anleger schichteten aus defensiven Konsumwerten in Technologie um, keine schlechte Firmennachricht. Trend bleibt intakt (Kurs über dem 200-Tage-Schnitt ≈ 119 $), aber der MACD (Momentum-Anzeiger) hat gerade nach unten gedreht. Unterstützung bei 127 $.",
+   "next": "Di 1.12. Konzernchef bei Morgan Stanley; Mi 2.12. UBS-Konferenz; Zahlen 18.2.2027",
+   "nsrc": 3,
    "verified": true
   },
   {
@@ -136,10 +136,10 @@
    "ticker": "COPX",
    "type": "ETF",
    "signal": "vorsicht",
-   "price": "47,70 $",
-   "change": 4.43,
-   "note": "Fr-Schluss London (Yahoo); Gegenprobe Xetra in Dollar +4,6 %. Kupfer stieg am Fr in London um 2,9 %. Chinas Industrie-Stimmung (Einkaufsmanagerindex) lag im November bei 49,4 – wie erwartet, aber weiter unter 50, also schrumpfend. Woche +5,7 %, weiter weit unter dem 200-Tage-Schnitt (≈ 64 $).",
-   "next": "Mi 2.12. Zahlen der Kupferhütte Aurubis",
+   "price": "48,68 $",
+   "change": 2.07,
+   "note": "Mo-Schluss London (Yahoo, FT übereinstimmend). Kupfer selbst fiel am Mo um rund 1 % auf etwa 12.120 $ je Tonne und steuerte auf den größten Monatsverlust seit 15 Jahren zu (steigende Lagerbestände). Kurs weit unter dem 200-Tage-Schnitt (≈ 64 $).",
+   "next": "Aurubis-Zahlen (Kupferhütte) Anfang Dezember (Termin nicht bestätigt)",
    "nsrc": 2,
    "verified": true
   },
@@ -148,10 +148,10 @@
    "ticker": "ABBV",
    "type": "Aktie",
    "signal": "halten",
-   "price": "291,88 $",
-   "change": -0.88,
-   "note": "Fr-Schluss (verkürzter Handel). Woche +2,0 %. Am Mo (23.11.) hat die US-Arzneibehörde FDA Rinvoq gegen Weißfleckenkrankheit (Vitiligo) zugelassen – laut AbbVie die erste innerlich wirkende Behandlung (systemische Therapie) dafür in den USA. Kurs über dem 200-Tage-Schnitt, knapp unter dem 52-Wochen-Hoch (≈ 303 $). Gewinnschätzungen stabil.",
-   "next": "Kein Termin in den nächsten 7 Tagen; nächste Dividende 1,82 $ (Stichtag 15.1.2027)",
+   "price": "291,10 $",
+   "change": -0.27,
+   "note": "Mo-Schluss; keine wichtigen Nachrichten gefunden. Aufwärtstrend intakt (über dem 200-Tage-Schnitt ≈ 244 $), Unterstützung bei 280 $, Widerstand bei 302 $. Gewinnschätzungen stabil.",
+   "next": "Zahlen 3.2.2027",
    "nsrc": 2,
    "verified": true
   },
@@ -160,9 +160,9 @@
    "ticker": "CAKE",
    "type": "Aktie",
    "signal": "halten",
-   "price": "111,20 $",
-   "change": 1.4,
-   "note": "Fr-Schluss (verkürzter Handel). Keine wichtigen Nachrichten gefunden. Woche +3,0 %; Kurs über dem Analysten-Ø-Ziel (≈ 107 $), nur rund 21 % der Analysten raten zum Kauf. Gewinnschätzung in 30 Tagen +3,4 %.",
+   "price": "111,60 $",
+   "change": 0.36,
+   "note": "Mo-Schluss; keine wichtigen Nachrichten gefunden. Kurs liegt über dem Analysten-Ø-Ziel (≈ 107 $) – nur rund 21 % der Analysten raten zum Kauf. Positiv: Gewinnschätzung in 30 Tagen +3,4 %.",
    "next": "Zahlen 17.2.2027",
    "nsrc": 2,
    "verified": true
@@ -171,35 +171,35 @@
    "name": "Amazon",
    "ticker": "AMZN",
    "type": "Aktie",
-   "signal": "beobachten",
-   "price": "254,12 $",
-   "change": 3.96,
-   "note": "Fr-Schluss (verkürzter Handel). Woche +3,0 %; wieder über dem 200-Tage-Schnitt (≈ 246 $). Heute Cyber Monday: Adobe erwartet 15,1 Mrd. $ US-Online-Umsatz (+6,2 %), erstmals über 15 Mrd. $ an einem Tag. Heute startet auch die Cloud-Konferenz AWS re:Invent. Amazon-eigene Verkaufszahlen fehlen noch. Gewinnschätzungen +1,0 % in 30 Tagen.",
-   "next": "Mo 30.11. Cyber Monday; 30.11.–4.12. AWS re:Invent (Keynote Di 1.12., 17:30 Uhr dt. Zeit); Zahlen 4.2.2027 (voraussichtlich)",
-   "nsrc": 2,
+   "signal": "halten",
+   "price": "258,74 $",
+   "change": 1.82,
+   "note": "Mo-Schluss. Die Cloud-Konferenz AWS re:Invent läuft bis 4.12. (u. a. neue KI-Werkzeuge für Büro-Programme). Kurs über dem 200-Tage-Schnitt (≈ 246 $), Widerstand bei 275 $. Gewinnschätzung in 30 Tagen +1 %.",
+   "next": "Di 1.12. Keynote von AWS-Chef Matt Garman; Zahlen 4.2.2027 (voraussichtlich)",
+   "nsrc": 3,
    "verified": true
   },
   {
    "name": "Uranium & Nuclear",
    "ticker": "NUCL",
    "type": "ETF",
-   "signal": "vorsicht",
-   "price": "Kurs widersprüchlich, nicht angezeigt",
-   "change": null,
-   "note": "Fr weiter erholt (London laut Yahoo 37,30 $ / +3,5 %, Xetra in Dollar ≈ +4,1 %) – Abweichung zu groß, Kurs daher nicht angezeigt. Weiter weit unter dem 200-Tage-Schnitt (≈ 54 $). Keine neuen Nachrichten zum Thema Uran gefunden.",
-   "next": "Kein Termin gefunden",
-   "nsrc": 1,
-   "verified": false
+   "signal": "beobachten",
+   "price": "38,18 $",
+   "change": 2.36,
+   "note": "Mo-Schluss London (Yahoo, FT übereinstimmend). Dritter Gewinntag in Folge, aber weiter weit unter dem 200-Tage-Schnitt (≈ 54 $); Widerstand bei 43 $. Keine wichtigen Nachrichten zum Thema Kernkraft gefunden.",
+   "next": "–",
+   "nsrc": 2,
+   "verified": true
   },
   {
    "name": "Xiaomi",
    "ticker": "1810.HK",
    "type": "Aktie",
    "signal": "vorsicht",
-   "price": "26,58 HK$",
-   "change": -4.39,
-   "note": "Laufender Handel Mo (Stand 14:09 Uhr Hongkonger Zeit, Yahoo; Investing.com meldete zuvor 26,44 HK$, fast −5 %, Tagestief 25,96 HK$), schwächster Wert im Hang Seng, der selbst leicht steigt. Grund laut Investing.com: Im Dezember öffnet das Verkaufsfenster für Mitgründer Lin Bin (bis zu 2 Mrd. $, höchstens 500 Mio. $ pro 12 Monate; verkauft hat er noch nichts), dazu die schwachen Q3-Zahlen (bereinigter Gewinn −56,8 %). Kurs unter dem 200-Tage-Schnitt (≈ 28,9 HK$); Gewinnschätzung in 30 Tagen −5,6 %.",
-   "next": "Ab Dezember mögliche Aktienverkäufe von Mitgründer Lin Bin; keine Termine in den nächsten 7 Tagen",
+   "price": "≈ 25,5 HK$",
+   "change": -4.42,
+   "note": "Di im laufenden Handel (Yahoo, FT; Mo-Schluss 26,72 HK$, −3,9 %). Belastung: Ab Dezember darf Mitgründer Lin Bin Aktien verkaufen (bis 500 Mio. $ in 12 Monaten, insgesamt bis 2 Mrd. $; Plan von Ende 2025); ob schon verkauft wurde, ist nicht bestätigt. Analysten senkten die Gewinnschätzung in 30 Tagen um 5,3 %. Unterstützung bei 23,6 HK$.",
+   "next": "Zahlen 23.3.2027 (voraussichtlich)",
    "nsrc": 2,
    "verified": true
   },
@@ -207,11 +207,11 @@
    "name": "Quantum Computing",
    "ticker": "WQTM",
    "type": "ETF",
-   "signal": "vorsicht",
-   "price": "27,41 $",
-   "change": 4.16,
-   "note": "Fr-Schluss London (Yahoo); Gegenprobe Xetra in Dollar +4,4 %. Woche +6,9 %. Tech-Futures Mo früh im Plus. Weiter weit unter dem 200-Tage-Schnitt (≈ 35,6 $); Kurs am Widerstand ≈ 27,20 $, nächster bei ≈ 29,30 $.",
-   "next": "Kein Termin gefunden",
+   "signal": "beobachten",
+   "price": "28,53 $",
+   "change": 4.09,
+   "note": "Mo-Schluss London (Yahoo, FT übereinstimmend); profitierte von der Tech-Erholung. Weiter weit unter dem 200-Tage-Schnitt (≈ 36 $); Widerstand bei 29,30 $. Keine wichtigen Nachrichten gefunden.",
+   "next": "–",
    "nsrc": 2,
    "verified": true
   },
@@ -220,77 +220,67 @@
    "ticker": "TTWO",
    "type": "Aktie",
    "signal": "halten",
-   "price": "230,22 $",
-   "change": 1.27,
-   "note": "Fr-Schluss (verkürzter Handel). Woche +9,6 %. Rückenwind von GTA VI (laut Take-Two 3,79 Mrd. $ Einzelhandelsumsatz am ersten Tag – das ist nicht gleich Take-Twos Umsatz). Kurs über dem 200-Tage-Schnitt (≈ 219 $); Gewinnschätzung in 30 Tagen +24 %.",
-   "next": "Zahlen 9.2.2027",
+   "price": "237,61 $",
+   "change": 3.21,
+   "note": "Mo-Schluss; Rückenwind vom Verkaufsstart von GTA VI (laut Take-Two 3,79 Mrd. $ Umsatz am ersten Tag). Im letzten Monat +22,9 %, RSI 64 (kräftig, aber noch nicht überhitzt). Widerstand bei 266 $.",
+   "next": "Zahlen 9.2.2027 (voraussichtlich)",
    "nsrc": 2,
    "verified": true
   }
  ],
  "news": [
   {
-   "title": "OPEC+ lässt Fördermengen unverändert – Streit mit dem Irak",
-   "text": "Die Ölförderländer behalten ihre Förderziele für das 1. Quartal 2027 bei. Die eigentlich geplanten neuen Quoten für 2027 wurden vertagt: Der Irak hält die Schätzung seiner Förderkapazität (4,9 Mio. Barrel/Tag) für zu niedrig und droht mit Austritt. Neue Ziele sollen spätestens beim Treffen am 6.6.2027 kommen. Brent (Februar) liegt Mo früh rund 1 % fester bei ≈ 92 $.",
-   "tags": [
-    "Öl",
-    "Rohstoffe"
-   ]
-  },
-  {
-   "title": "China: Industrie schrumpft weiter leicht",
-   "text": "Der offizielle Einkaufsmanagerindex der Industrie stieg im November auf 49,4 (Oktober 49,3) – genau wie erwartet, aber unter 50, also weiter schrumpfend. Neue Aufträge stagnieren, Preise fallen. Wichtig für den Kupferminen-ETF und Xiaomi.",
-   "tags": [
-    "China",
-    "Kupfer",
-    "COPX",
-    "1810.HK"
-   ]
-  },
-  {
-   "title": "Xiaomi fällt um gut 4 %",
-   "text": "Xiaomi ist am Montag der schwächste Wert im Hang Seng. Anleger fürchten Verkäufe von Mitgründer Lin Bin, dessen angekündigtes Verkaufsfenster (bis zu 2 Mrd. $) im Dezember öffnet; dazu wirken die schwachen Q3-Zahlen nach.",
-   "tags": [
-    "1810.HK",
-    "China"
-   ]
-  },
-  {
-   "title": "Nvidia-Chef Huang muss vor den US-Kongress",
-   "text": "Am Di (1.12.) wird Jensen Huang von drei Ausschüssen des Repräsentantenhauses hinter verschlossenen Türen befragt, am Do (3.12., 16:00 Uhr dt. Zeit) folgt eine öffentliche Anhörung im Bankenausschuss des Senats zu Exportkontrollen für KI-Chips. Hintergrund: seine Beziehung zu einer mutmaßlichen chinesischen Agentin. Kann Chipwerte wie AMD bewegen.",
+   "title": "KI-Werte erholen sich – Alphabet springt um 7,35 %",
+   "text": "Nach einem schwachen November kauften Anleger am Montag wieder große KI-Werte. Alphabet legte bei sehr hohem Volumen 7,35 % zu, der Chipindex der Börse Philadelphia rund 2,7 %, Broadcom fast 4 %. Defensive Werte wie Walmart wurden dafür verkauft.",
    "tags": [
     "USA",
-    "Chips",
+    "KI",
+    "GOOGL",
     "AMD",
-    "WQTM"
-   ]
-  },
-  {
-   "title": "Freundlicher Start in die Woche",
-   "text": "US-Futures steigen Mo früh, Nasdaq-100 rund +1 %. In Asien legen Tokio und Seoul kräftig zu, angeführt von Tech-Werten; auch der DAX-Future liegt rund 190 Punkte im Plus. Heute um 14:00 Uhr kommen die deutschen Inflationsdaten für November (Oktober: 2,8 %).",
-   "tags": [
-    "Markt",
-    "USA",
-    "Europa",
-    "Asien"
-   ]
-  },
-  {
-   "title": "Cyber Monday: Adobe erwartet Rekord",
-   "text": "Nach 13,1 Mrd. $ US-Online-Umsatz am Black Friday (+11 %) erwartet Adobe für heute 15,1 Mrd. $ – erstmals mehr als 15 Mrd. $ an einem Tag. Wichtig für Amazon und Walmart.",
-   "tags": [
-    "USA",
-    "Handel",
-    "AMZN",
     "WMT"
    ]
   },
   {
-   "title": "Bericht: Tesla und SpaceX nähern sich Fusion",
-   "text": "Laut Wall Street Journal (29.11.) könnten Tesla und SpaceX bis Jahresende oder Anfang 2027 eine Fusion per Aktientausch vereinbaren; strittig ist noch das Umtauschverhältnis. Noch keine Bestätigung der Unternehmen.",
+   "title": "Nvidia-Chef Huang heute vor dem US-Kongress",
+   "text": "Jensen Huang wird heute hinter verschlossenen Türen von Abgeordneten befragt, am Donnerstag folgt eine öffentliche Anhörung im Senat. Es geht um den Vorwurf, KI-Chips seien über die Firma Megaspeed nach China gelangt. Nvidia hat am Montag strengere Exportregeln angekündigt. Wichtig für alle Chipwerte.",
    "tags": [
     "USA",
-    "Tesla"
+    "Chips",
+    "AMD"
+   ]
+  },
+  {
+   "title": "Fed-Zinserhöhung im Dezember fast sicher eingepreist",
+   "text": "Terminmärkte (Wetten auf künftige Zinsen) sehen eine Zinserhöhung um 0,25 Prozentpunkte am 9.12. als fast sicher an. Der Dollar stieg deshalb auf ein 20-Monats-Hoch, Gold gab nach, die 10-jährige US-Rendite liegt knapp unter 5 %.",
+   "tags": [
+    "Fed",
+    "Zinsen",
+    "Gold"
+   ]
+  },
+  {
+   "title": "Inflation in Deutschland sinkt auf 2,6 %",
+   "text": "Die Verbraucherpreise lagen im November laut Statistischem Bundesamt (vorläufig) 2,6 % über dem Vorjahr. Ohne Energie und Lebensmittel (Kerninflation) waren es 2,2 %. Energie war 9,6 % teurer als vor einem Jahr; der Tankrabatt läuft Ende Dezember aus.",
+   "tags": [
+    "Deutschland",
+    "Inflation"
+   ]
+  },
+  {
+   "title": "Kupfer vor größtem Monatsverlust seit 15 Jahren",
+   "text": "Kupfer fiel am Montag in London um rund 1 % auf etwa 12.120 $ je Tonne, rund 18 % unter dem Rekord vom September. Gründe: steigende Lagerbestände und Zweifel an der Nachfrage durch Rechenzentren. Belastet Kupferminen-Aktien.",
+   "tags": [
+    "Rohstoffe",
+    "Kupfer",
+    "COPX"
+   ]
+  },
+  {
+   "title": "Asien gemischt – Korea stark, Hongkong schwach",
+   "text": "Der koreanische Kospi stieg am Dienstag deutlich (Chipwerte SK Hynix und Samsung vorn, Exporte im November auf Rekord), der Nikkei legte leicht zu. Der Hang Seng in Hongkong verlor knapp 1 %, Xiaomi deutlich mehr.",
+   "tags": [
+    "Asien",
+    "1810.HK"
    ]
   }
  ],
@@ -299,21 +289,21 @@
    {
     "ticker": "ANET",
     "name": "Arista Networks",
-    "why": "Chance der Woche (Technologie): Umsatz +58,5 % im 3. Quartal, Ausblick 2027 rund 18,5 Mrd. $, Gewinnschätzungen +15,6 % in 30 Tagen.",
-    "risk": "Hoch bewertet, schwankt stark mit der KI-Stimmung.",
+    "why": "Chance der Woche (Technologie): Umsatz +58,5 % im 3. Quartal, starker Ausblick für 2027; Gewinnschätzungen +14,9 % in 30 Tagen. Am Mo +4,2 %.",
+    "risk": "Hoch bewertet, schwankt stark mit der KI-Stimmung; Momentum (MACD) noch negativ.",
     "strength": "mittel"
    },
    {
     "ticker": "NUE",
     "name": "Nucor",
-    "why": "Chance der Woche (Rohstoffe): Hochstufungen durch UBS und Morgan Stanley, Gewinnschätzungen +13,3 % in 30 Tagen.",
+    "why": "Chance der Woche (Rohstoffe): Hochstufungen durch UBS und Morgan Stanley, Gewinnschätzungen +13,3 % in 30 Tagen; MACD hat gerade nach oben gedreht (technisches Kaufsignal).",
     "risk": "Stahlzyklus könnte 2027 drehen; Zollsenkungen belasten.",
     "strength": "mittel"
    },
    {
     "ticker": "URI",
     "name": "United Rentals",
-    "why": "Chance der Woche (Industrie): Rekordquartal, angehobene Prognose, Insider-Kauf nach dem Kursrutsch.",
+    "why": "Chance der Woche (Industrie): Rekordquartal, angehobene Prognose, Insider-Kauf nach dem Kursrutsch. Am Mo +3,6 %.",
     "risk": "Konjunktur- und KI-abhängig, starke Widerstände über dem Kurs.",
     "strength": "mittel"
    }
@@ -322,243 +312,130 @@
    {
     "ticker": "NVDA",
     "name": "Nvidia",
-    "why": "Nach dem Chef-Comeback +31 % an einem Tag, danach wieder Abgaben; das US-Justizministerium ermittelt wegen Chip-Schmuggels gegen den Nvidia-Kunden Megaspeed.",
-    "risk": "Sehr starke Schwankungen in beide Richtungen.",
+    "why": "Huang-Anhörungen im Kongress heute und Donnerstag wegen möglicher Chip-Lieferungen nach China; im November rund 25 % verloren.",
+    "risk": "Neue Enthüllungen oder Exportauflagen könnten die ganze Chipbranche (auch AMD) belasten.",
     "strength": "mittel"
    }
   ]
  },
  "calendar": [
   {
-   "date": "Mo 30.11.",
-   "text": "Deutschland: Inflation November, vorläufig (14:00 Uhr; Bundesländer ab 10:00 Uhr); Cyber Monday (USA); EZB-Chefin Lagarde im EU-Parlament (15:30 Uhr)",
-   "mine": false
-  },
-  {
-   "date": "Mo 30.11.",
-   "text": "Amazon: Cloud-Konferenz AWS re:Invent (bis 4.12.)",
-   "mine": true
-  },
-  {
    "date": "Di 1.12.",
-   "text": "Eurozone: Inflation November, Schnellschätzung (11:00 Uhr); USA: Einkaufsmanagerindex Industrie (ISM, 16:00 Uhr); abends Zahlen von Marvell",
+   "text": "Eurozone: Inflation November, Schnellschätzung (voraussichtlich 11:00 Uhr); USA: Einkaufsmanagerindex Industrie (ISM, 16:00 Uhr); abends Zahlen von Marvell",
    "mine": false
   },
   {
    "date": "Di 1.12.",
-   "text": "AMD auf der UBS-Technologiekonferenz; Walmart-Chef bei Morgan Stanley; AWS-Keynote von Matt Garman; Nvidia-Chef Huang vor Ausschüssen des Repräsentantenhauses (nicht öffentlich)",
+   "text": "AMD auf der UBS-Technologiekonferenz; Walmart-Chef bei Morgan Stanley; AWS-Keynote von Matt Garman (Amazon); Nvidia-Chef Huang vor Ausschüssen des Repräsentantenhauses (nicht öffentlich)",
    "mine": true
   },
   {
    "date": "Mi 2.12.",
-   "text": "Walmart auf der UBS-Konferenz; USA: ADP-Arbeitsmarktdaten (14:15 Uhr); Aurubis-Zahlen (Kupfer); abends Salesforce und Snowflake",
+   "text": "Walmart auf der UBS-Konferenz; USA: ADP-Arbeitsmarktdaten (14:15 Uhr); abends Salesforce und Snowflake",
    "mine": true
   },
   {
    "date": "Do 3.12.",
-   "text": "Nvidia-Chef Huang öffentlich im US-Senat (16:00 Uhr dt. Zeit, wichtig für Chipwerte); USA: Einkaufsmanagerindex Dienstleistungen (ISM, 16:00 Uhr); Zahlen von Dollar General (voraussichtlich)",
+   "text": "Nvidia-Chef Huang öffentlich im US-Senat (wichtig für Chipwerte); USA: Einkaufsmanagerindex Dienstleistungen (ISM, 16:00 Uhr); Zahlen von Dollar General",
    "mine": true
   },
   {
    "date": "Fr 4.12.",
-   "text": "US-Arbeitsmarktbericht November (14:30 Uhr); Uni-Michigan-Verbraucherstimmung (16:00 Uhr)",
+   "text": "US-Arbeitsmarktbericht November (14:30 Uhr); Uni-Michigan-Verbraucherstimmung (16:00 Uhr); Ende AWS re:Invent",
    "mine": false
   },
   {
    "date": "Mo 7.12.",
-   "text": "Alphabet: Ex-Tag Dividende 0,22 $; Eli Lilly Investor Day (Chance der Woche)",
+   "text": "Alphabet: Ex-Tag Dividende 0,22 $; Eli Lilly „Innovation Day“ (Chance der Woche)",
    "mine": true
   },
   {
    "date": "Mi 9.12.",
    "text": "Fed-Zinsentscheid (20:00 Uhr dt. Zeit)",
    "mine": false
+  },
+  {
+   "date": "Do 10.12.",
+   "text": "Deutschland: endgültige Inflationsdaten November",
+   "mine": false
   }
  ],
  "sources": [
   {
-   "title": "Al-Monitor (Reuters): OPEC+ fails to make progress on key 2027 decisions",
-   "url": "https://www.al-monitor.com/originals/2026/11/opec-fails-make-progress-key-2027-decisions-rifts-emerge"
+   "title": "Motley Fool: Stock Market Today, Nov. 30 – Alphabet jumps 7.35%",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/11/30/stock-market-today-nov-30-alphabet-jumps-7-35-as-investors-rotate-back-into-ai-linked-mega-caps/"
   },
   {
-   "title": "US News (Reuters): OPEC+ set to keep oil output unchanged (29.11.2026)",
-   "url": "https://www.usnews.com/news/world/articles/2026-11-29/opec-set-to-keep-oil-output-unchanged-as-iran-war-capacity-rifts-persist"
+   "title": "Business Today (Reuters): Wall Street ends higher as Alphabet leads AI stock rebound",
+   "url": "https://www.businesstoday.com.my/2026/12/01/wall-street-ends-higher-as-alphabet-leads-ai-stock-rebound/"
   },
   {
-   "title": "FXStreet: OPEC+ fails to make progress on key 2027 decisions",
-   "url": "https://www.fxstreet.com/news/opec-fails-to-make-progress-on-key-2027-decisions-as-iraq-pushback-complicates-negotiations-202611292343"
+   "title": "CNBC: Stock market today (30.11.2026)",
+   "url": "https://www.cnbc.com/2026/11/30/stock-market-today-live-updates.html"
   },
   {
-   "title": "mlq.ai: China's factory PMI edges up to 49.4",
-   "url": "https://mlq.ai/news/chinas-factory-pmi-edges-up-to-494-as-price-gauges-fall-below-50/"
+   "title": "finanzen.at (dpa-AFX): Aktien Frankfurt Schluss – Dax beendet November ohne Schwung",
+   "url": "https://www.finanzen.at/nachrichten/aktien/aktien-frankfurt-schluss-dax-beendet-november-ohne-schwung-1036809674"
   },
   {
-   "title": "IndexBox: China Manufacturing PMI stays in contraction at 49.4",
-   "url": "https://www.indexbox.io/blog/china-factory-activity-remains-in-contraction-as-demand-stays-soft/"
+   "title": "Mitrade: Market News Today 01.12.2026",
+   "url": "https://mitrade.com/au/insights/daily-market-outlook/news-today/market-news-today-australia-2026-12-01"
   },
   {
-   "title": "Investing.com: Why is Xiaomi stock sliding today? (30.11.2026)",
-   "url": "https://uk.investing.com/news/stock-market-news/why-is-xiaomi-stock-sliding-today-93CH-5007772"
+   "title": "FXStreet: Gold retreats from $3,700 as US Dollar hits 20-month high",
+   "url": "https://fxstreet.com/news/gold-retreats-from-3-700-as-us-dollar-hits-20-month-high-202611301831"
   },
   {
-   "title": "Washington Post: Jensen Huang goes before Congress this week (29.11.2026)",
-   "url": "https://www.washingtonpost.com/politics/2026/11/29/jensen-juang-goes-before-congress-this-week-heres-what-lawmakers-want-know/"
-  },
-  {
-   "title": "The Hill: Jensen Huang set to face Congress",
-   "url": "https://thehill.com/policy/technology/6243816-jensen-huang-congress-hearings-nvidia-conference/"
-  },
-  {
-   "title": "CNBC: Nasdaq futures rise as Wall Street tries to build on last week's bounce (30.11.2026)",
-   "url": "https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html"
-  },
-  {
-   "title": "Yahoo Finance/Stocktwits: Dow, S&P 500, Nasdaq futures build on Thanksgiving rally",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/dow-p-500-nasdaq-futures-015113841.html"
-  },
-  {
-   "title": "France 24 (AFP): Asian markets extend gains as tech firms build on recovery (30.11.2026)",
-   "url": "https://france24.com/en/live-news/20261130-asian-markets-extend-gains-as-tech-firms-build-on-recovery"
-  },
-  {
-   "title": "finanzen.ch (Dow Jones): EUREX/DAX-Futures im Frühhandel fester (30.11.2026)",
-   "url": "https://www.finanzen.ch/nachrichten/aktien/eurex-dax-futures-im-fruehhandel-fester-1036807201"
-  },
-  {
-   "title": "Cointelegraph: SpaceX, Tesla step closer to historic merger – WSJ",
-   "url": "https://cointelegraph.com/news/spacex-tesla-merger-could-come-as-early-as-year-end-wsj"
-  },
-  {
-   "title": "Signal (Adobe): Thanksgiving online spending hits record $7.1B; Cyber-Monday-Prognose",
-   "url": "https://signalscv.com/2026/11/adobe-thanksgiving-online-spending-hits-record-7-1b/"
-  },
-  {
-   "title": "CoinGecko: Bitcoin-Kurs",
-   "url": "https://www.coingecko.com/en/coins/bitcoin"
-  },
-  {
-   "title": "aktiencheck.de: Inflation Deutschland – heute 14 Uhr",
-   "url": "https://aktiencheck.de/artikel/inflation-deutschland-heute-um-14-uhr-kommt-die-zahl-auf-die-ezb-und-dax-warten"
-  },
-  {
-   "title": "Reuters/WHBL: Black Friday online shopping rises to $13.1 billion in the US, Adobe data shows (28.11.2026)",
-   "url": "https://whbl.com/2026/11/28/black-friday-online-shopping-rises-to-13-1-billion-in-the-us-adobe-analytics-data-shows/"
-  },
-  {
-   "title": "dpa-AFX/finanznachrichten: Wochenvorschau Termine bis 11. Dezember 2026",
-   "url": "https://www.finanznachrichten.de/nachrichten-2026-11/70248751-wochenvorschau-termine-bis-11-dezember-2026-016.htm"
-  },
-  {
-   "title": "Walmart: Leadership to participate in upcoming investor events (24.11.2026)",
-   "url": "https://www.financialcontent.com/article/bizwire-2026-11-24-walmart-leadership-to-participate-in-upcoming-investor-events"
-  },
-  {
-   "title": "SCMP: China slams US tariff proposals",
-   "url": "https://www.scmp.com/economy/china-economy/article/3375960/china-slams-us-tariff-proposals-analysts-say-trade-talks-remain-track"
-  },
-  {
-   "title": "Atlanta Fed: Blackout periods",
-   "url": "https://www.atlantafed.org/news-and-events/press-room/blackout-periods"
-  },
-  {
-   "title": "Westmetall: LME Kupfer Kasse",
-   "url": "https://www.westmetall.com/en/markdaten.php?action=table&field=LME_Cu_cash"
-  },
-  {
-   "title": "AP via KRMG: How major US stock indexes fared Friday 11/27/2026",
-   "url": "https://krmg.com/2026/11/27/how-major-us-stock-indexes-fared-friday-11-27-2026/"
-  },
-  {
-   "title": "CNBC: Dow rallies nearly 600 points to close out best week since 2022",
-   "url": "https://www.cnbc.com/2026/11/26/stock-market-today-live-updates.html"
-  },
-  {
-   "title": "Nasdaq.com: Kursdaten (Nasdaq Composite, Depot-Aktien)",
-   "url": "https://www.nasdaq.com/market-activity/stocks/amd"
-  },
-  {
-   "title": "Motley Fool: S&P 500 posts best week in 19 months (27.11.2026)",
-   "url": "https://www.fool.com/coverage/stock-market-today/2026/11/27/stock-market-today-nov-27-s-and-p-500-posts-best-week-in-19-months-as-ai-stocks-rebound/"
-  },
-  {
-   "title": "dpa-AFX via ARIVA: Aktien Frankfurt Schluss – KI-Erholung zieht auch Dax weiter nach oben (27.11.2026)",
-   "url": "https://www.ariva.de/news/aktien-frankfurt-schluss-ki-erholung-zieht-auch-dax-weiter-12223126"
-  },
-  {
-   "title": "onvista: Dax steigt dank KI-Erholung – Gold holt Wochenverluste auf",
-   "url": "https://www.onvista.de/news/2026/11-27-dax-steigt-dank-ki-erholung-gold-holt-wochenverluste-auf-41121301-19-26581589"
-  },
-  {
-   "title": "Kitco: Gold climbs above $3,650 (27.11.2026)",
-   "url": "https://www.kitco.com/news/article/2026-11-27/gold-climbs-above-3650-silver-surges-wall-street-rebounds-sharply-kitco-pm"
-  },
-  {
-   "title": "Investing.com: US 10-Year Bond Yield Historical Data",
-   "url": "https://www.investing.com/rates-bonds/u.s.-10-year-bond-yield-historical-data"
-  },
-  {
-   "title": "Trading Economics: US 10-Year Yield",
+   "title": "Trading Economics: US 10-Year Treasury Yield",
    "url": "https://tradingeconomics.com/united-states/government-bond-yield"
   },
   {
-   "title": "Middle East Monitor/Anadolu: Brent trims weekly gains ahead of OPEC+",
-   "url": "https://www.middleeastmonitor.com/20261127-oil-gas-prices-fall-as-brent-trims-weekly-gains-ahead-of-opec-meeting/"
+   "title": "Financial Times Markets Data (Kurse Depot)",
+   "url": "https://markets.ft.com/data/equities/tearsheet/summary?s=GOOGL:NSQ"
   },
   {
-   "title": "MINING.COM: Copper price jumps most since January",
-   "url": "https://www.mining.com/copper-price-jumps-most-since-january-as-short-sellers-retreat/"
+   "title": "Benzinga: Why Is Walmart Stock Falling On Monday?",
+   "url": "https://www.benzinga.com/trading-ideas/movers/26/11/63717022/why-is-walmart-stock-falling-on-monday"
   },
   {
-   "title": "Yahoo Finance/Adobe: Black Friday online sales",
-   "url": "https://finance.yahoo.com/economy/articles/u-black-friday-online-sales-012646652.html"
+   "title": "MarketBeat: Caterpillar shares up (30.11.2026)",
+   "url": "https://www.marketbeat.com/instant-alerts/price-caterpillar-nyse-cat-shares-up-21-still-a-buy-2026-11-30/"
   },
   {
-   "title": "MarketBeat: AMD downgraded by Erste Group to Hold (27.11.2026)",
-   "url": "https://www.marketbeat.com/instant-alerts/analyst-advanced-micro-devices-nasdaq-amd-downgraded-by-erste-group-bank-to-hold-2026-11-27/"
+   "title": "Investing.com: Warum die Xiaomi-Aktie heute unter Druck gerät",
+   "url": "https://de.investing.com/news/stock-market-news/warum-die-xiaomiaktie-heute-unter-druck-gerat-93CH-3789404"
   },
   {
-   "title": "TipRanks: AMD stock rises even as Erste Group downgrades",
-   "url": "https://www.tipranks.com/news/amd-stock-rises-even-as-erste-group-downgrades-to-hold-heres-why"
+   "title": "The Standard HK: Xiaomi shares slide after Lin Bin unveils stake sale plan",
+   "url": "https://www.thestandard.com.hk/finance/article/320325/Xiaomi-shares-slide-after-co-founder-Lin-Bin-unveils-stake-sale-plan"
   },
   {
-   "title": "AbbVie: Rinvoq approved for nonsegmental vitiligo (23.11.2026)",
-   "url": "https://news.abbvie.com/2026-11-23-AbbVies-RINVOQ-R-upadacitinib-Approved-as-the-First-Systemic-Therapy-in-the-U-S-to-Treat-Adult-and-Pediatric-Patients-With-Nonsegmental-Vitiligo"
+   "title": "Take-Two IR: Stock Information",
+   "url": "https://www.take2games.com/ir/stock"
   },
   {
-   "title": "Investing.com: AbbVie wins FDA approval for vitiligo treatment",
-   "url": "https://uk.investing.com/news/stock-market-news/abbvie-wins-fda-approval-for-vitiligo-treatment-rinvoq-93CH-5000097"
+   "title": "About Amazon: AWS re:Invent 2026 News",
+   "url": "https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates"
   },
   {
-   "title": "CNN: Jensen Huang reinstated as CEO of Nvidia",
-   "url": "https://www.cnn.com/2026/11/23/business/live-news/jensen-huang-reinstated-as-ceo-of-nvidia"
+   "title": "MINING.COM (Reuters): Copper heads for largest monthly loss in 15 years",
+   "url": "https://www.mining.com/web/copper-price-heads-for-largest-monthly-loss-in-15-years-inventories-weigh/"
   },
   {
-   "title": "Yahoo Finance: Nvidia stock has best day since 2003",
-   "url": "https://finance.yahoo.com/technology/article/nvidia-reinstates-jensen-huang-as-ceo-stock-rockets-141145439.html"
+   "title": "France 24 (AFP): Nvidia's Huang faces US Congress grilling over spy scandal",
+   "url": "https://www.france24.com/en/live-news/20261201-nvidia-s-huang-faces-us-congress-grilling-over-spy-scandal"
   },
   {
-   "title": "Take-Two: GTA VI $3.79 billion day-one retail sales",
-   "url": "https://www.take2games.com/ir/news/grand-theft-auto-vi-shatters-entertainment-box-office-records"
+   "title": "Destatis: Inflationsrate im November 2026 voraussichtlich +2,6 %",
+   "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_417_611.html"
   },
   {
-   "title": "Yahoo Finance: Kursdaten 1810.HK, LSE- und Xetra-ETFs",
-   "url": "https://finance.yahoo.com/quote/1810.HK/"
+   "title": "AP/WHIO: Asian shares trade mixed after technology stocks led gains",
+   "url": "https://www.whio.com/news/business/asian-shares-trade/RKIHNJJ3E435NKGVZ3DZ75W3SM/"
   },
   {
-   "title": "Reuters via mlq.ai: Xiaomi third-quarter adjusted profit falls 57%",
-   "url": "https://mlq.ai/news/xiaomis-third-quarter-adjusted-profit-falls-57-as-smartphone-shipments-drop-29/"
-  },
-  {
-   "title": "Longbridge: Xiaomi Q3-Ergebnis",
-   "url": "https://longbridge.com/en/news/306612885"
-  },
-  {
-   "title": "Investing.com: Xiaomi Q3 2026 earnings call transcript",
-   "url": "https://www.investing.com/news/transcripts/earnings-call-transcript-xiaomi-q3-2026-revenue-holds-steady-as-stock-falls-93CH-5048015"
-  },
-  {
-   "title": "CNBC: This week's bounce may not hold, history shows",
-   "url": "https://cnbc.com/2026/11/27/this-weeks-bounce-following-a-rapid-correction-may-not-hold-history-shows.html"
+   "title": "Newsbytes: Oil edges to $90.69 after Houthi attacks on Saudi facilities",
+   "url": "https://www.newsbytesapp.com/news/business/oil-edges-to-9069-after-houthi-attacks-on-saudi-facilities/tldr"
   }
  ]
 }

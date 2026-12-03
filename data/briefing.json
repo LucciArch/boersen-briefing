@@ -1,71 +1,63 @@
 {
- "updated": "2026-12-02T07:45:00+01:00",
- "updated_label": "Mi, 02.12.2026, 07:45 Uhr",
+ "updated": "2026-12-03T07:40:00+01:00",
+ "updated_label": "Do, 03.12.2026, 07:40 Uhr",
  "kind": "Tagesbriefing",
- "mood": "Wall Street stieg am Dienstag den dritten Tag in Folge, getragen von einer kräftigen Erholung der Chipwerte (AMD +8,4 %); gleichzeitig kletterte die 10-jährige US-Rendite wieder über 5 %, weil starke Konjunkturdaten eine Fed-Zinserhöhung am 9.12. fast sicher machen. Investorenlegende Warren Buffett ist mit 96 Jahren gestorben.",
- "check_note": "Alle 8 Marktwerte und 12 von 13 Depot-Kursen mit mindestens 2 übereinstimmenden Quellen bestätigt; beim Quantum-ETF (WQTM) fand sich nur Yahoo, daher als unbestätigt markiert. Der unabhängige Faktencheck bestätigte rund 50 Angaben; entfernt bzw. korrigiert wurden eine unbelegte Morgan-Stanley-Angabe zu Alphabet, ein falscher Kupfer-Vergleich und zwei Kleinigkeiten (Bitcoin, Euro-Inflation).",
+ "mood": "Gemischter Mittwoch: Der Dow stieg zum 7. Mal in Folge, Tech-Werte gaben nach der Nvidia-Anhörung nach. Zinssorgen (Fed-Erhöhung am 9.12. erwartet) bremsen.",
+ "check_note": "Alle 7 Marktwerte und alle 13 Depot-Kurse mit mindestens 2 übereinstimmenden Quellen bestätigt; bei den 4 London-ETFs ist der Di-Schluss angegeben, weil der Mi-Kurs nur bei einer Quelle zu finden war. Der unabhängige Faktencheck bestätigte rund 120 Angaben; entfernt bzw. korrigiert wurden eine veraltete Marvell-Meldung, der Goldpreis (widersprüchlich) und einige Formulierungen (Öl, Alphabet, Xiaomi).",
  "markets": [
   {
    "name": "S&P 500",
-   "value": "7.404,20",
-   "change": 0.81,
-   "note": "Di-Schluss; dritter Gewinntag in Folge, angeführt von Chipwerten (Halbleiter-Index SOX +4,7 %).",
-   "nsrc": 3,
+   "value": "7.401,26",
+   "change": -0.04,
+   "note": "Mi-Schluss; kaum verändert. Gesundheit, Versorger und Basiskonsum gefragt, Technologie schwächster Sektor.",
+   "nsrc": 4,
    "verified": true
   },
   {
    "name": "Nasdaq Comp.",
-   "value": "24.800,05",
-   "change": 1.31,
-   "note": "Di-Schluss; KI- und Speicherchip-Werte vorn (Micron, Broadcom, AMD).",
+   "value": "24.689,01",
+   "change": -0.45,
+   "note": "Mi-Schluss; Nvidia −3 % nach Huang-Anhörung im Kongress zu Chip-Lieferungen nach China, Dreitages-Rallye beendet.",
    "nsrc": 3,
    "verified": true
   },
   {
    "name": "Dow Jones",
-   "value": "50.935,33",
-   "change": 0.22,
-   "note": "Di-Schluss; Caterpillar unter den stärksten Werten, Walmart und Microsoft schwächer.",
+   "value": "51.257,32",
+   "change": 0.63,
+   "note": "Mi-Schluss; 7. Plus in Folge, längste Gewinnserie seit Mai 2025.",
    "nsrc": 3,
    "verified": true
   },
   {
    "name": "DAX",
-   "value": "25.558,80",
-   "change": 0.73,
-   "note": "Di-Schluss (Xetra); Siemens Energy, Commerzbank und Bayer vorn, SAP und Airbus schwächer. Inflation im Euroraum fiel im November auf 3,7 % (Okt.: 4,0 %).",
-   "nsrc": 2,
+   "value": "25.801,24",
+   "change": 0.95,
+   "note": "Mi-Schluss; Erholung nach dem November-Ausverkauf geht weiter, Airbus +6,4 %.",
+   "nsrc": 4,
    "verified": true
   },
   {
    "name": "Bitcoin",
-   "value": "≈ 59.850 $",
-   "change": null,
-   "note": "Mi früh (Yahoo, Coinbase, CoinGecko übereinstimmend); knapp unter 60.000 $, rund 1 % weniger als vor 24 Stunden.",
+   "value": "≈ 57.050 $",
+   "change": -4.7,
+   "note": "Stand Do früh, 24-h-Veränderung (CoinGecko; Yahoo −4,4 %). Kurs von 3 Handelsplätzen übereinstimmend.",
    "nsrc": 3,
    "verified": true
   },
   {
-   "name": "Gold",
-   "value": "≈ 3.600 $",
-   "change": null,
-   "note": "je Unze, Spotpreis Mi früh; dritter Verlusttag in Folge. Belastend: höhere Zinsen und starker Dollar – Gold bringt keine Zinsen und verliert dann an Reiz.",
-   "nsrc": 2,
-   "verified": true
-  },
-  {
    "name": "Öl (Brent)",
-   "value": "≈ 95,70 $",
-   "change": 4.81,
-   "note": "Februar-Kontrakt; Veränderung = Di-Schluss (94,79 $). Mi früh weiter leicht fester. Treiber: Angriffe auf Tanker in der Straße von Hormus und Spannungen Saudi-Arabien/Huthi.",
-   "nsrc": 2,
+   "value": "95,33 $",
+   "change": 0.6,
+   "note": "Mi-Schluss (Februar-Kontrakt); laut Iran liefen Tanker in der Straße von Hormus auf Minen (nicht unabhängig bestätigt). WTI 86,99 $ (+0,7 %).",
+   "nsrc": 4,
    "verified": true
   },
   {
-   "name": "US-Rendite 10J",
-   "value": "5,06 %",
-   "change": null,
-   "note": "Di-Schluss (10-jährige US-Staatsanleihe), +0,13 Prozentpunkte; erstmals seit 20.11. wieder über 5 %. Auslöser: mehr offene Stellen (7,7 Mio.) und starke Industriestimmung (ISM 55,4).",
+   "name": "US-Rendite 10 J.",
+   "value": "5,08 %",
+   "change": 0.02,
+   "note": "Veränderung in Prozentpunkten; über 5 %, weil eine Fed-Zinserhöhung am 9.12. fast sicher eingepreist ist (≈ 90 %).",
    "nsrc": 3,
    "verified": true
   }
@@ -78,7 +70,7 @@
    "signal": "halten",
    "price": "799,80 $",
    "change": 1.02,
-   "note": "Di-Schluss London (Yahoo, stockanalysis übereinstimmend); läuft mit dem S&P 500. Kurs wieder knapp über dem 200-Tage-Schnitt (≈ 793 $, Linie für den langfristigen Trend) und direkt am Widerstand bei 800 $.",
+   "note": "Di-Schluss London (Yahoo und stockanalysis übereinstimmend); für Mi fand sich nur eine Quelle (kaum verändert), daher nicht angezeigt. Läuft mit dem S&P 500 (Mi −0,04 %); Kurs knapp über dem 200-Tage-Schnitt (≈ 794 $, Linie für den langfristigen Trend).",
    "next": "Fr 4.12. US-Arbeitsmarktbericht (14:30 Uhr); Mi 9.12. Fed-Zinsentscheid",
    "nsrc": 2,
    "verified": true
@@ -87,12 +79,12 @@
    "name": "AMD",
    "ticker": "AMD",
    "type": "Aktie",
-   "signal": "chance",
-   "price": "463,70 $",
-   "change": 8.4,
-   "note": "Di-Schluss; Waymo (Robotaxi-Tochter von Alphabet) setzt in einem mehrjährigen Vertrag AMD-Prozessoren in seinen Fahrcomputern ein (Wert nicht genannt), dazu Erholung der ganzen Chipbranche. Kurs wieder rund 6 % über dem 200-Tage-Schnitt (≈ 436 $); nächster Widerstand bei 497 $. Analysten haben die Gewinnschätzung in 30 Tagen um 10 % angehoben (35 Anhebungen, 3 Senkungen).",
-   "next": "Mi 9.12. Barclays-Technologiekonferenz; Zahlen 2.2.2027 (voraussichtlich)",
-   "nsrc": 3,
+   "signal": "halten",
+   "price": "457,75 $",
+   "change": -1.28,
+   "note": "Mi-Schluss; keine eigene Meldung, fiel mit den Chipwerten nach der Nvidia-Anhörung. Am Di hatte Finanzchefin Hu auf der UBS-Konferenz über 80 % Umsatzwachstum 2027 bekräftigt (keine neue Prognose). Kurs rund 4,6 % über dem 200-Tage-Schnitt (≈ 438 $), Widerstand bei 497 $. Analysten haben die Gewinnschätzung in 30 Tagen um 10 % angehoben.",
+   "next": "Mi 9.12. Barclays-Technologiekonferenz (18:55 Uhr); Zahlen 2.2.2027 (voraussichtlich)",
+   "nsrc": 2,
    "verified": true
   },
   {
@@ -100,10 +92,10 @@
    "ticker": "GOOGL",
    "type": "Aktie",
    "signal": "beobachten",
-   "price": "299,98 $",
-   "change": 1.63,
-   "note": "Di-Schluss; im Sog der KI-Erholung, keine eigene Firmennachricht. Kurs weiter rund 11 % unter dem 200-Tage-Schnitt (≈ 336 $); Widerstand bei 312 $. Gewinnschätzungen in 30 Tagen praktisch unverändert (−0,2 %).",
-   "next": "Dividende 0,22 $: Ex-Tag Mo 7.12. (Zahlung 14.12.); Zahlen 3.2.2027",
+   "price": "291,63 $",
+   "change": -2.78,
+   "note": "Mi-Schluss; belastet von einer Klage von Eltern aus 8 US-Staaten, die Gemini (Googles KI) aus Schul-Produkten entfernen lassen wollen, Forderungen von rund 40 Abgeordneten nach einer Kartellprüfung und schwachen KI-Werten. Kurs rund 13 % unter dem 200-Tage-Schnitt (≈ 336 $); Gewinnschätzungen in 30 Tagen unverändert (−0,2 %).",
+   "next": "Mo 7.12. Ex-Tag Dividende 0,22 $; Zahlen 3.2.2027",
    "nsrc": 2,
    "verified": true
   },
@@ -112,9 +104,9 @@
    "ticker": "CAT",
    "type": "Aktie",
    "signal": "beobachten",
-   "price": "590,01 $",
-   "change": 3.1,
-   "note": "Di-Schluss; einer der stärksten Dow-Werte, ohne eigene Firmennachricht (Thema Stromversorgung für KI-Rechenzentren). Weiter weit unter dem 200-Tage-Schnitt (≈ 798 $); Widerstand bei 619 $, Unterstützung bei 557 $. Gewinnschätzungen in 30 Tagen unverändert.",
+   "price": "586,16 $",
+   "change": -0.65,
+   "note": "Mi-Schluss; keine wichtigen Nachrichten gefunden. Kurs rund 26 % unter dem 200-Tage-Schnitt (≈ 797 $), nächste Unterstützung bei 557 $. Gewinnschätzungen in 90 Tagen leicht gesenkt (−0,7 %; in 30 Tagen 7 Anhebungen, 12 Senkungen).",
    "next": "Zahlen 2.2.2027",
    "nsrc": 2,
    "verified": true
@@ -124,10 +116,10 @@
    "ticker": "WMT",
    "type": "Aktie",
    "signal": "halten",
-   "price": "127,35 $",
-   "change": -2.06,
-   "note": "Di-Schluss; zweiter Verlusttag – Anleger schichten aus defensiven Konsumwerten in Chipaktien um, keine schlechte Firmennachricht. Trend intakt (Kurs über dem 200-Tage-Schnitt ≈ 119 $), Momentum (MACD) negativ. Nächste Unterstützung bei 122 $.",
-   "next": "Dividende 0,2475 $: Ex-Tag 11.12.; Zahlen 18.2.2027",
+   "price": "126,64 $",
+   "change": -0.56,
+   "note": "Mi-Schluss; keine wichtigen Nachrichten gefunden (Konzernchef bestätigte auf einer Konferenz am Di nur die bekannte Prognose). Kurs über dem 200-Tage-Schnitt (≈ 119 $); Gewinnschätzungen stabil, 86 % der Analysten raten zum Kauf.",
+   "next": "Fr 11.12. Ex-Tag Dividende 0,2475 $; Zahlen 18.2.2027",
    "nsrc": 2,
    "verified": true
   },
@@ -135,11 +127,11 @@
    "name": "Copper Miners",
    "ticker": "COPX",
    "type": "ETF",
-   "signal": "vorsicht",
+   "signal": "beobachten",
    "price": "49,75 $",
    "change": 2.19,
-   "note": "Di-Schluss London (Yahoo, stockanalysis übereinstimmend). Kupfer erholt sich etwas nach einem sehr schwachen November (Kupfer-Future rund −15 %). Kurs noch rund 22 % unter dem 200-Tage-Schnitt (≈ 64 $).",
-   "next": "–",
+   "note": "Di-Schluss London (Yahoo und stockanalysis übereinstimmend); Mi-Kurs nur bei einer Quelle (kaum verändert). Kupfer (London) erholt sich: Mi +0,5 % auf rund 12.325 $/t, gestützt von Nachfrage aus China; vorige Woche noch 11-Monats-Tief. Kurs deutlich unter dem 200-Tage-Schnitt (≈ 64 $).",
+   "next": "Keine Termine",
    "nsrc": 2,
    "verified": true
   },
@@ -148,10 +140,10 @@
    "ticker": "ABBV",
    "type": "Aktie",
    "signal": "halten",
-   "price": "284,83 $",
-   "change": -2.15,
-   "note": "Di-Schluss; Gesundheitswerte insgesamt schwach. AbbVie meldete am Di zwei Studien: Migränemittel Ubrelvy erreichte in Phase 3 (letzte Teststufe vor Zulassung) das Hauptziel; das Depressionsmittel Bretisilocin verfehlte in Phase 2 den Hauptvergleich, soll aber trotzdem in Phase 3. Kurs nahe der Unterstützung bei 280 $, Trend über dem 200-Tage-Schnitt (≈ 244 $).",
-   "next": "Zahlen 3.2.2027",
+   "price": "286,20 $",
+   "change": 0.48,
+   "note": "Mi-Schluss; Gesundheitswerte gefragt. AbbVie bringt sein psychedelisches Depressionsmittel Bretisilocin in die letzte Testphase (Phase 3), obwohl die Phase-2-Daten gemischt waren. Kurs rund 17 % über dem 200-Tage-Schnitt; Gewinnschätzungen stabil (+0,3 % in 30 Tagen).",
+   "next": "Ex-Tag Dividende 15.1.2027 (1,82 $); Zahlen 3.2.2027",
    "nsrc": 2,
    "verified": true
   },
@@ -159,10 +151,10 @@
    "name": "Cheesecake Factory",
    "ticker": "CAKE",
    "type": "Aktie",
-   "signal": "halten",
-   "price": "110,41 $",
-   "change": -1.07,
-   "note": "Di-Schluss; keine wichtigen Nachrichten gefunden. Kurs liegt schon leicht über dem Ø-Kursziel der Analysten (≈ 107 $), nur rund 21 % raten zum Kauf. Widerstand bei 111 $, Unterstützung bei 105 $.",
+   "signal": "beobachten",
+   "price": "107,79 $",
+   "change": -2.37,
+   "note": "Mi-Schluss; kein Auslöser gefunden – Konkurrenten wie Texas Roadhouse stiegen am selben Tag. Kurs liegt schon über dem Ø-Kursziel der Analysten (106,93 $), nur 21 % raten zum Kauf; Gewinnschätzungen in 90 Tagen aber +5,5 %. Unterstützung bei 105 $.",
    "next": "Zahlen 17.2.2027",
    "nsrc": 2,
    "verified": true
@@ -172,11 +164,11 @@
    "ticker": "AMZN",
    "type": "Aktie",
    "signal": "halten",
-   "price": "262,48 $",
-   "change": 1.45,
-   "note": "Di-Schluss; Amazon leiht sich 13 Mrd. $ über Wandelanleihen (Anleihen, die später in Aktien getauscht werden können; Zins 0,75 %, Umtausch ab ≈ 341 $, rund 30 % über dem Kurs) – Geld u. a. für Rechenzentren. Auf der Cloud-Messe re:Invent stellte AWS ein eigenes offenes KI-Modell („Ergo“) und neue Trainium-Chips vor. Kurs über dem 200-Tage-Schnitt (≈ 247 $).",
-   "next": "re:Invent bis Fr 4.12.; Zahlen 4.2.2027 (voraussichtlich)",
-   "nsrc": 3,
+   "price": "262,47 $",
+   "change": 0.0,
+   "note": "Mi-Schluss, unverändert; auf der AWS-Konferenz re:Invent neuer KI-Chip Trainium3SR und eigenes KI-Modell „Ergo“ vorgestellt (Amazon-Mitteilung). Kurs über dem 200-Tage-Schnitt (≈ 247 $), MACD (Trendfolge-Indikator) hat nach oben gedreht; Widerstand bei 275 $.",
+   "next": "bis Fr 4.12. AWS re:Invent; Zahlen 4.2.2027 (voraussichtlich)",
+   "nsrc": 2,
    "verified": true
   },
   {
@@ -186,8 +178,8 @@
    "signal": "beobachten",
    "price": "38,99 $",
    "change": 2.12,
-   "note": "Di-Schluss London (Yahoo, stockanalysis übereinstimmend); Erholung mit der KI-Stimmung, keine eigenen Branchennachrichten gefunden. MACD hat nach oben gedreht (frühes technisches Kaufsignal), aber Kurs noch rund 28 % unter dem 200-Tage-Schnitt (≈ 54 $).",
-   "next": "–",
+   "note": "Di-Schluss London (Yahoo und stockanalysis übereinstimmend); Mi-Kurs nur bei einer Quelle (leicht im Plus). Die US-Atomaufsicht hat die erste kommerzielle Laser-Urananreicherung (Global Laser Enrichment in Kentucky) genehmigt. Kurs deutlich unter dem 200-Tage-Schnitt (≈ 54 $).",
+   "next": "Keine Termine",
    "nsrc": 2,
    "verified": true
   },
@@ -196,10 +188,10 @@
    "ticker": "1810.HK",
    "type": "Aktie",
    "signal": "vorsicht",
-   "price": "≈ 24,88 HK$",
-   "change": -3.04,
-   "note": "Mi im laufenden Handel in Hongkong (Yahoo, TradingEconomics übereinstimmend), dritter Verlusttag in Folge; Hongkonger Tech-Werte allgemein unter Druck. Laut einem Bericht (Investing.com, noch nicht bestätigt) hat Xiaomi Preise für Smartphones und Tablets wegen teurer Speicherchips angehoben. Analysten senkten die Gewinnschätzung in 30 Tagen um 5,3 %. Unterstützung bei 23,6 HK$.",
-   "next": "Zahlen 23.3.2027 (voraussichtlich)",
+   "price": "24,92 HKD",
+   "change": -2.88,
+   "note": "Mi-Schluss Hongkong (Do im laufenden Handel weiter schwächer, ≈ 24,50 HKD). Xiaomi erhöht wegen teurer Speicherchips Preise für Handys, Tablets und ab 1.1. für den E-SUV YU7 GT – Sorge um die Marge. Positiv: über 50.000 E-Autos im November ausgeliefert. Analysten haben die Gewinnschätzung in 30 Tagen um 6,4 % gesenkt; RSI 34 (eher schwach).",
+   "next": "Zahlen März 2027 (voraussichtlich)",
    "nsrc": 2,
    "verified": true
   },
@@ -208,95 +200,88 @@
    "ticker": "WQTM",
    "type": "ETF",
    "signal": "beobachten",
-   "price": "≈ 29,60 $",
-   "change": null,
-   "note": "Di-Schluss London nur bei Yahoo (+3,7 %) gefunden, keine zweite Quelle – Wert nicht bestätigt. Quantenaktien stiegen am Di kräftig (Rigetti +11,3 %, D-Wave +8,4 %, IonQ +6,2 %); Nvidia und AMD beteiligten sich an einer Finanzierungsrunde für die britische Firma Riverlane. Kurs rund 17 % unter dem 200-Tage-Schnitt.",
-   "next": "–",
-   "nsrc": 1,
-   "verified": false
+   "price": "29,60 $",
+   "change": 3.73,
+   "note": "Di-Schluss London (Yahoo und stockanalysis übereinstimmend); Mi-Kurs nur bei einer Quelle (kaum verändert). Quantenwerte wie IonQ stiegen am Di mit der Tech-Erholung; am Mi keine wichtigen Nachrichten gefunden. Kurs deutlich unter dem 200-Tage-Schnitt (≈ 35,6 $).",
+   "next": "Keine Termine",
+   "nsrc": 2,
+   "verified": true
   },
   {
    "name": "Take-Two",
    "ticker": "TTWO",
    "type": "Aktie",
    "signal": "halten",
-   "price": "240,78 $",
-   "change": 1.33,
-   "note": "Di-Schluss; seit dem Start von GTA VI am 19.11. über 12 % im Plus. Oppenheimer hob das Kursziel von 280 auf 300 $ (Einstufung „Outperform“ = Kaufen). Gewinnschätzungen in 30 Tagen +15 %. RSI 66 – nahe am überkauften Bereich (über 70); Widerstand bei 266 $.",
-   "next": "Zahlen 9.2.2027 (voraussichtlich)",
+   "price": "240,29 $",
+   "change": -0.2,
+   "note": "Mi-Schluss; GTA VI läuft stark an. Oppenheimer hob das Kursziel laut zwei Berichten auf 300 $ (Einstufung „Outperform“ bestätigt). Gewinnschätzungen in 30 Tagen +14,9 %; RSI 65 – kräftig, aber nicht überhitzt; Widerstand bei 266 $.",
+   "next": "Zahlen Feb. 2027 (voraussichtlich)",
    "nsrc": 2,
    "verified": true
   }
  ],
  "news": [
   {
-   "title": "Warren Buffett mit 96 Jahren gestorben",
-   "text": "Berkshire Hathaway gab am Dienstag den Tod seines langjährigen Chefs und Ehrenvorsitzenden bekannt. Buffett hatte die Konzernführung Ende 2025 an Greg Abel übergeben; Verwaltungsratschef ist sein Sohn Howard Buffett.",
+   "title": "Nvidia-Chef Huang belastet Chipwerte",
+   "text": "Nach Huangs nichtöffentlicher Anhörung sagten US-Abgeordnete, er habe eingeräumt, dass Nvidia-Chips nach China umgeleitet wurden. Nvidia fiel rund 3 %, der Nasdaq 0,45 %. Heute sagt Huang öffentlich vor dem Bankenausschuss des Senats aus.",
    "tags": [
-    "USA"
+    "USA",
+    "Tech"
    ]
   },
   {
-   "title": "US-Rendite wieder über 5 % – Fed-Zinserhöhung fast sicher",
-   "text": "Mehr offene Stellen als erwartet (7,7 Mio. im Oktober) und eine starke Industriestimmung (ISM 55,4) trieben die 10-jährige Rendite auf 5,06 %. Am Markt gilt eine Zinserhöhung um 0,25 Prozentpunkte am 9.12. als nahezu sicher. Höhere Zinsen belasten tendenziell teure Wachstumsaktien und Gold.",
+   "title": "Salesforce: starkes Quartal, schwacher Ausblick",
+   "text": "Umsatz +13 % auf 11,63 Mrd. $, Jahresprognose angehoben – doch der Ausblick fürs nächste Quartal enttäuschte. Die Aktie fiel nachbörslich um rund 10 %.",
+   "tags": [
+    "USA",
+    "Zahlen"
+   ]
+  },
+  {
+   "title": "Fed-Zinserhöhung am 9.12. fast sicher erwartet",
+   "text": "Terminmärkte preisen zu rund 90 % eine Erhöhung um 0,25 Prozentpunkte ein; die 10-jährige US-Rendite bleibt über 5 %. Am Freitag kommt der Arbeitsmarktbericht.",
    "tags": [
     "USA",
     "Zinsen"
    ]
   },
   {
-   "title": "Chipwerte erholen sich kräftig",
-   "text": "Der Halbleiter-Index SOX stieg am Di um 4,7 %: AMD +8,4 % (Waymo-Auftrag), Broadcom +5,4 %, Intel +5,6 %. Nvidia legte trotz stundenlanger Befragung von Chef Jensen Huang im Kongress zu; am Do folgt eine öffentliche Anhörung im Senat.",
+   "title": "Öl am Mittwoch fester – Spannungen in der Straße von Hormus",
+   "text": "Laut Iran sind Tanker auf Minen gelaufen (nicht unabhängig bestätigt); Brent schloss bei 95,33 $ je Fass (+0,6 %).",
    "tags": [
-    "USA",
-    "Chips",
-    "Depot"
+    "Welt",
+    "Rohstoffe"
    ]
   },
   {
-   "title": "Amazon: 13 Mrd. $ Wandelanleihe und neue KI-Produkte",
-   "text": "Amazon finanziert seine hohen Ausgaben für Rechenzentren auch mit einer Wandelanleihe über 13 Mrd. $. Auf der AWS-Messe re:Invent kündigte die Cloud-Sparte ein eigenes offenes KI-Modell und neue Trainium-Chipsysteme an.",
-   "tags": [
-    "USA",
-    "Depot"
-   ]
-  },
-  {
-   "title": "Inflation im Euroraum sinkt auf 3,7 %",
-   "text": "Laut Eurostat-Schnellschätzung fiel die Teuerung im November von 4,0 % auf 3,7 %, vor allem weil Energie langsamer teurer wurde. Eine weitere EZB-Zinserhöhung am 17.12. gilt trotzdem als wahrscheinlich.",
+   "title": "Euro-Inflation sinkt auf 3,7 %",
+   "text": "Laut Eurostat-Schnellschätzung lag die Teuerung im November bei 3,7 % nach 4,0 %. Eine EZB-Zinserhöhung im Dezember (17.12.) gilt trotzdem als wahrscheinlich.",
    "tags": [
     "Europa",
     "Zinsen"
-   ]
-  },
-  {
-   "title": "Ölpreis springt fast 5 %",
-   "text": "Brent stieg am Di auf rund 95 $ je Fass. Gemeldete Angriffe auf Tanker in der Straße von Hormus und Raketen der Huthi-Miliz auf Saudi-Arabien schüren Angst um Lieferungen – obwohl die Golfstaaten mehr fördern.",
-   "tags": [
-    "Rohstoffe"
    ]
   }
  ],
  "radar": {
   "chance": [
    {
-    "ticker": "ANET",
-    "name": "Arista Networks",
-    "why": "Chance der Woche (Technologie): am Di +7,5 % auf 195,71 $ mit der Chip-Erholung; Gewinnschätzungen +14,9 % in 30 Tagen, MACD hat nach oben gedreht.",
-    "risk": "Hoch bewertet, schwankt stark mit der KI-Stimmung; Widerstand bei 212 $.",
+    "ticker": "TTWO",
+    "name": "Take-Two",
+    "why": "Im Depot: GTA-VI-Start stark, Gewinnschätzungen in 30 Tagen +14,9 %, Trend positiv.",
+    "risk": "Nach +25 % in einem Monat sind Rücksetzer möglich; RSI 65 nahe überhitzt.",
     "strength": "mittel"
    },
    {
-    "ticker": "NUE",
-    "name": "Nucor",
-    "why": "Chance der Woche (Rohstoffe): am Di +3,9 %; Gewinnschätzungen +13,3 % in 30 Tagen, Trend und Momentum positiv.",
-    "risk": "Stahlzyklus könnte 2027 drehen; Widerstand bei 280 $ knapp über dem Kurs.",
+    "ticker": "ANET",
+    "name": "Arista Networks",
+    "why": "Chance der Woche (Technologie): Mi +1,6 % auf 198,88 $ (Yahoo) trotz schwacher Chipwerte; Gewinnschätzungen +14,9 % in 30 Tagen.",
+    "risk": "Hoch bewertet, schwankt mit der KI-Stimmung; Widerstand bei 212 $.",
     "strength": "mittel"
    },
    {
     "ticker": "URI",
     "name": "United Rentals",
-    "why": "Chance der Woche (Industrie): am Di +3,9 % auf 1.121 $; Gewinnschätzungen +7,4 % in 30 Tagen.",
+    "why": "Chance der Woche (Industrie): Gewinnschätzungen +7,4 % in 30 Tagen, MACD hat nach oben gedreht.",
     "risk": "Konjunkturabhängig; höhere Zinsen verteuern die Finanzierung der Mietflotte.",
     "strength": "mittel"
    }
@@ -305,33 +290,28 @@
    {
     "ticker": "1810.HK",
     "name": "Xiaomi",
-    "why": "Dritter Verlusttag, Gewinnschätzungen in 30 Tagen −5,3 %, Hongkonger Tech-Werte unter Druck.",
-    "risk": "Teure Speicherchips drücken auf die Marge; schwache China-Konjunktur.",
+    "why": "Preiserhöhungen wegen teurer Speicherchips, Gewinnschätzungen in 30 Tagen −6,4 %, Kurs auf 1,5-Monats-Tief.",
+    "risk": "Höhere Preise könnten den Absatz bremsen; Marge unter Druck.",
     "strength": "mittel"
    },
    {
     "ticker": "NVDA",
     "name": "Nvidia",
-    "why": "Öffentliche Senatsanhörung von Chef Huang am Do zu möglichen Chip-Lieferungen nach China.",
-    "risk": "Neue Enthüllungen oder Exportauflagen könnten die ganze Chipbranche (auch AMD) belasten.",
+    "why": "Heute öffentliche Senatsanhörung von Chef Huang zu Chip-Lieferungen nach China.",
+    "risk": "Neue Auflagen oder Enthüllungen könnten die ganze Chipbranche (auch AMD) belasten.",
     "strength": "mittel"
    }
   ]
  },
  "calendar": [
   {
-   "date": "Mi 2.12.",
-   "text": "USA: ADP-Arbeitsmarktdaten (14:15 Uhr)",
-   "mine": false
-  },
-  {
    "date": "Do 3.12.",
-   "text": "USA: ISM-Dienstleistungsindex (16:00 Uhr, voraussichtlich); Nvidia-Chef Huang öffentlich im US-Senat",
+   "text": "USA: Erstanträge Arbeitslosenhilfe (14:30 Uhr), ISM-Dienstleistungsindex (16:00 Uhr, voraussichtlich); Nvidia-Chef Huang öffentlich im US-Senat",
    "mine": false
   },
   {
    "date": "Fr 4.12.",
-   "text": "USA: Arbeitsmarktbericht November (14:30 Uhr); Ende der AWS re:Invent",
+   "text": "USA: Arbeitsmarktbericht November (14:30 Uhr); Ende der AWS re:Invent (Amazon)",
    "mine": true
   },
   {
@@ -341,7 +321,7 @@
   },
   {
    "date": "Mi 9.12.",
-   "text": "Fed-Zinsentscheid (Erhöhung erwartet); AMD auf der Barclays-Technologiekonferenz",
+   "text": "Fed-Zinsentscheid (20:00 Uhr, Erhöhung erwartet); AMD auf der Barclays-Technologiekonferenz (18:55 Uhr)",
    "mine": true
   },
   {
@@ -353,120 +333,85 @@
    "date": "Fr 11.12.",
    "text": "Walmart: Ex-Tag Dividende 0,2475 $",
    "mine": true
+  },
+  {
+   "date": "Do 17.12.",
+   "text": "EZB-Zinsentscheid (14:15 Uhr, voraussichtlich)",
+   "mine": false
   }
  ],
  "sources": [
   {
-   "title": "CNBC: 10-year Treasury yield moves back above 5% (1.12.2026)",
-   "url": "https://www.cnbc.com/2026/12/01/treasury-yields-bonds-fed.html"
+   "title": "AP via BNN Bloomberg: US-Börsen 2.12.",
+   "url": "https://bnnbloomberg.ca/markets/2026/12/02/us-futures-mixed-tech-sector-falls-ahead-of-appearance-by-nvidias-general-counsel-before-congress"
   },
   {
-   "title": "CNBC: Markets live 1.12.2026",
-   "url": "https://www.cnbc.com/2026/12/01/stock-market-today-live-updates.html"
+   "title": "CNBC: Stock market today 2.12.",
+   "url": "https://www.cnbc.com/2026/12/02/stock-market-today-live-updates.html"
   },
   {
-   "title": "Trading Economics: US-Aktienmarkt",
-   "url": "https://tradingeconomics.com/united-states/stock-market"
+   "title": "Yahoo Finance Live 2.12.",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-rise-nasdaq-falls-as-nvidia-shares-sink-185835779.html"
   },
   {
-   "title": "Trading Economics: DAX",
-   "url": "https://tradingeconomics.com/germany/stock-market"
+   "title": "dpa-AFX via ariva: DAX-Schluss",
+   "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-dax-setzt-erholung-12228284"
   },
   {
-   "title": "Trading Economics: Brent",
-   "url": "https://tradingeconomics.com/commodity/brent-crude-oil"
+   "title": "CNBC: Huang-Anhörung",
+   "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html"
   },
   {
-   "title": "Trading Economics: Gold",
-   "url": "https://tradingeconomics.com/commodity/gold"
+   "title": "Rigzone/Bloomberg: Öl 2.12.",
+   "url": "https://www.rigzone.com/news/oil_climbs_as_supply_risks_intensify-02-dec-2026-185224-article"
   },
   {
-   "title": "Benzinga: 10-Year Treasury back above 5%, stocks rallied anyway",
-   "url": "https://www.benzinga.com/markets/bonds/26/12/63774130/10-year-treasury-yield-breaks-5-percent-again-stocks-rally-growth"
+   "title": "Salesforce Q3-Zahlen (Pressemitteilung)",
+   "url": "https://www.salesforce.com/news/press-releases/2026/12/02/fy27-q3-earnings/"
   },
   {
-   "title": "Business Wire: Berkshire Hathaway zum Tod von Warren Buffett",
-   "url": "https://www.businesswire.com/news/home/20261201817704/en/Berkshire-Hathaway-Announces-the-Passing-of-Warren-E.-Buffett-its-Chairman-Emeritus"
-  },
-  {
-   "title": "CNBC: Warren Buffett dies at 96",
-   "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html"
-  },
-  {
-   "title": "Eurostat: Euro area annual inflation down to 3.7%",
+   "title": "Eurostat: Inflation November",
    "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01122026-ap"
   },
   {
-   "title": "BLS: JOLTS Oktober 2026",
-   "url": "https://www.bls.gov/news.release/jolts.htm"
+   "title": "stockanalysis: Kurshistorien",
+   "url": "https://stockanalysis.com/stocks/ttwo/history/"
   },
   {
-   "title": "Yahoo Finance: AMD stock climbs on Waymo deal",
-   "url": "https://finance.yahoo.com/technology/article/amd-stock-climbs-on-waymo-self-driving-deal-164401500.html"
+   "title": "Quartz: Eltern verklagen Google",
+   "url": "https://qz.com/parents-sue-google-strip-ai-tools-schools-120126"
   },
   {
-   "title": "Investing.com: AMD shares surge 8% on Waymo",
-   "url": "https://finance.yahoo.com/technology/ai/articles/amd-shares-surge-8-waymo-173312349.html"
+   "title": "AMD IR: Barclays-Konferenz",
+   "url": "https://ir.amd.com/news-events/ir-calendar/detail/20261209-barclays-24th-annual-global-technology-conference"
   },
   {
-   "title": "Business Wire: Amazon Wandelanleihe",
-   "url": "https://www.businesswire.com/news/home/20261130750846/en/"
+   "title": "Bloomberg: AbbVie Bretisilocin",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-01/abbvie-advances-psychedelic-drug-on-promising-depression-results"
   },
   {
-   "title": "Amazon: Pricing der 13-Mrd.-$-Wandelanleihe",
-   "url": "https://finviz.com/news/428934/amazoncom-inc-announces-pricing-of-13-billion-075-convertible-senior-notes"
+   "title": "Amazon: re:Invent 2026",
+   "url": "https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates"
   },
   {
-   "title": "Yahoo Finance: AWS re:Invent Keynote",
-   "url": "https://finance.yahoo.com/technology/article/amazon-stock-pares-losses-during-aws-keynote-as-it-unveils-new-ai-model-and-chip-184856030.html"
-  },
-  {
-   "title": "AbbVie: Ubrelvy Phase-3-Ergebnisse",
-   "url": "https://finviz.com/news/428631/abbvie-announces-positive-phase-3-ubrelvy-ubrogepant-results-addressing-an-important-unmet-need-in-menstrual-migraine"
-  },
-  {
-   "title": "AbbVie: Bretisilocin Phase 2",
-   "url": "https://finviz.com/news/428561/abbvie-plans-to-advance-bretisilocin-to-phase-3-development-in-major-depressive-disorder-following-results-from-phase-2-study"
-  },
-  {
-   "title": "Yahoo/GuruFocus: Take-Two Analysten",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/two-gets-double-analyst-upgrade-115953006.html"
-  },
-  {
-   "title": "Yahoo/Barchart: Analysts on TTWO",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/analysts-send-clear-message-ttwo-160428908.html"
-  },
-  {
-   "title": "Investing.com: Xiaomi fällt nach Preiserhöhungen",
+   "title": "Yahoo/Investing: Xiaomi Preiserhöhung",
    "url": "https://finance.yahoo.com/markets/stocks/articles/xiaomi-shares-fall-hiking-smartphone-055817686.html"
   },
   {
-   "title": "Trading Economics: Hang Seng",
-   "url": "https://tradingeconomics.com/hong-kong/stock-market"
+   "title": "CnEVPost: Auslieferungen November",
+   "url": "https://cnevpost.com/2026/12/01/roundup-nov-2026-deliveries-automakers-china/"
   },
   {
-   "title": "Yahoo/TIKR: Rigetti, D-Wave steigen",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/rigetti-soars-11-d-wave-204319240.html"
+   "title": "World Nuclear News: Laser-Anreicherung",
+   "url": "https://www.world-nuclear-news.org/articles/nrc-issues-licence-for-worlds-first-commercial-laser-enrichment-plant"
   },
   {
-   "title": "NBC: Huang congressional testimony",
-   "url": "https://www.nbcnews.com/business/corporations/nvidia-jensen-huang-congressional-testimony-rcna612061"
+   "title": "Business Recorder/Reuters: Kupfer",
+   "url": "https://www.brecorder.com/news/40451839/copper-prices-extend-recovery"
   },
   {
-   "title": "Fed: FOMC-Kalender",
-   "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
-  },
-  {
-   "title": "BLS: Termin Arbeitsmarktbericht",
-   "url": "https://www.bls.gov/schedule/news_release/empsit.htm"
-  },
-  {
-   "title": "AMD: Konferenztermine",
-   "url": "https://ir.amd.com/news-events/press-releases/detail/1300"
-  },
-  {
-   "title": "stockanalysis.com: Kursverläufe",
-   "url": "https://stockanalysis.com/stocks/amd/history/"
+   "title": "Investing.com: Oppenheimer zu Take-Two",
+   "url": "https://www.investing.com/news/analyst-ratings/taketwo-stock-price-target-raised-to-300-by-oppenheimer-on-gta-vi-strength-93CH-5055537"
   }
  ]
 }

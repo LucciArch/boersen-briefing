@@ -1,71 +1,71 @@
 {
- "updated": "2026-12-04T07:45:00+01:00",
- "updated_label": "Fr, 04.12.2026, 07:45 Uhr",
- "kind": "Tagesbriefing",
- "mood": "Ruhiger Donnerstag an den Börsen, aber Chipwerte zogen kräftig an (AMD +7 %), während Bitcoin wegen Sorgen um Verschlüsselung und KI einbrach. Heute zählt vor allem der US-Arbeitsmarktbericht (14:30 Uhr) – er entscheidet mit, wie stark die Fed am 9.12. die Zinsen erhöht.",
- "check_note": "Alle 13 Depot-Kurse und 8 Marktwerte mit mindestens 2 übereinstimmenden Quellen bestätigt (Ausnahme: Tagesveränderung der US-Rendite uneinheitlich, daher weggelassen). Der unabhängige Faktencheck bestätigte Kurse, Termine und Nachrichten; korrigiert bzw. entfernt wurden: Nvidia-Veränderung, Ölpreis-Begründung, Uran-ETF-Serie, Infineon-Angabe, RBC-Kursziel und Details zum Xiaomi-Rückkauf.",
+ "updated": "2026-12-05T07:55:00+01:00",
+ "updated_label": "Sa, 05.12.2026, 07:55 Uhr",
+ "kind": "Wochenrückblick",
+ "mood": "Die Woche endete mit einem KI-Ausverkauf: Ein Bericht über schwächere OpenAI-Umsätze und ein möglicherweise verspäteter Nvidia-Quartalsbericht drückten Chipwerte (AMD −8 %), der schwache US-Arbeitsmarkt dämpfte zugleich die Zinssorgen. Auf Wochensicht blieb der S&P 500 praktisch unverändert, der DAX gewann fast 2 %.",
+ "check_note": "Alle 13 Depot-Kurse und 8 Marktwerte mit mindestens 2 übereinstimmenden Quellen bestätigt (Gold und US-Rendite ohne einheitliche Tagesveränderung, daher weggelassen). Der unabhängige Faktencheck bestätigte alle Kurse, Prozentzahlen, Termine und Nachrichten; präzisiert wurden AbbVie und AWS. Nicht bestätigt und daher weggelassen: ein gemeldeter Verkauf von Xiaomi-Mitgründer Lin Bin, ein angeblicher Cameco-Einbruch und eine Walmart-Hochstufung.",
  "markets": [
   {
    "name": "S&P 500",
-   "value": "7.405,98",
-   "change": 0.06,
-   "note": "Do-Schluss; kaum verändert vor dem Arbeitsmarktbericht. Chipwerte stark, große Tech-Werte wie Meta und Microsoft schwächer.",
+   "value": "7.297,07",
+   "change": -1.47,
+   "note": "Fr-Schluss; Woche ±0,0 % (praktisch unverändert). Größte Last: Nvidia (−7,8 %) nach Berichten über einen verspäteten Quartalsbericht.",
    "nsrc": 3,
    "verified": true
   },
   {
    "name": "Nasdaq Comp.",
-   "value": "24.773,02",
-   "change": 0.34,
-   "note": "Do-Schluss; Halbleiter-Index (SOX) rund +3,9 %, Quanten- und Cybersicherheitswerte gefragt.",
+   "value": "24.186,78",
+   "change": -2.37,
+   "note": "Fr-Schluss; Woche +0,2 %. Halbleiter-Index (SOX) −6,4 % an einem Tag, Oracle fiel unter 100 $.",
    "nsrc": 3,
    "verified": true
   },
   {
    "name": "Dow Jones",
-   "value": "51.156,87",
-   "change": -0.2,
-   "note": "Do-Schluss; Gewinnserie nach 7 Tagen beendet.",
+   "value": "50.760,79",
+   "change": -0.77,
+   "note": "Fr-Schluss; Woche ±0,0 %.",
    "nsrc": 3,
    "verified": true
   },
   {
    "name": "DAX",
-   "value": "25.812,68",
-   "change": 0.04,
-   "note": "Do-Schluss; Anfangsgewinne schnell abgegeben. Banken und Deutsche Börse schwach (Sorge um KI-Risiken für Finanzsysteme), Cybersicherheitswert Secunet +15 %.",
+   "value": "25.917,05",
+   "change": 0.4,
+   "note": "Fr-Schluss; trotzte den KI-Sorgen, zweite Gewinnwoche in Folge (+1,9 %). Rheinmetall +4,6 % nach einem Auftrag, Hochtief −3,3 %.",
    "nsrc": 3,
    "verified": true
   },
   {
    "name": "Bitcoin",
-   "value": "≈ 51.800 $",
-   "change": -8.2,
-   "note": "Stand Fr früh, Veränderung über 24 h (Yahoo; CoinGecko −9,0 %). Auslöser: US-Behörden (NSA) drängen auf schnelleren Umstieg auf „quantensichere“ Verschlüsselung; Anleger fürchten, dass KI/Quantenrechner Krypto-Schutz knacken könnten – Fachleute halten die Gefahr für Bitcoin aktuell für gering.",
+   "value": "≈ 44.700 $",
+   "change": -14.0,
+   "note": "Stand Sa früh, Veränderung über 24 h (CoinGecko; Yahoo ≈ 44.930 $). Erstmals seit Februar 2024 unter 45.000 $ – Sorge, dass Quantenrechner/KI die Verschlüsselung gefährden, plus Abflüsse aus Bitcoin-Fonds.",
    "nsrc": 3,
    "verified": true
   },
   {
    "name": "Gold",
-   "value": "3.770,90 $",
-   "change": 2.48,
-   "note": "Do-Schluss Terminkontrakt Februar (Yahoo; passt zu Kitco und Business Standard). Fr früh wieder schwächer (Spot ≈ 3.734 $, Gewinnmitnahmen).",
-   "nsrc": 3,
+   "value": "≈ 3.790 $",
+   "change": null,
+   "note": "Fr-Schluss: Spotpreis ≈ 3.793 $ (+1,6 %, Kitco), Terminkontrakt Februar 3.783,30 $ (+0,3 %, Yahoo) – daher keine einheitliche Tagesveränderung. Woche (Terminkontrakt) rund +4 %; schwache Jobdaten stützten.",
+   "nsrc": 2,
    "verified": true
   },
   {
    "name": "Öl (Brent)",
-   "value": "92,94 $",
-   "change": -2.51,
-   "note": "Do-Schluss (Februar-Kontrakt); höhere US-Lagerbestände und Gewinnmitnahmen drückten. WTI 84,36 $ (−3,0 %).",
-   "nsrc": 3,
+   "value": "91,63 $",
+   "change": -1.41,
+   "note": "Fr-Schluss; Woche −4,0 %. WTI 83,15 $ (−1,4 %).",
+   "nsrc": 2,
    "verified": true
   },
   {
    "name": "US-Rendite 10 J.",
-   "value": "≈ 5,07 %",
+   "value": "≈ 5,02 %",
    "change": null,
-   "note": "Do-Schluss etwa 5,06–5,08 % je nach Quelle; Richtung der Tagesveränderung uneinheitlich, daher nicht angezeigt. Märkte rechnen fast sicher mit einer Fed-Zinserhöhung um 0,25 Prozentpunkte am 9.12.",
+   "note": "Fr-Schluss, rund 0,05 Prozentpunkte tiefer nach dem schwachen Arbeitsmarktbericht. Eine Fed-Zinserhöhung um 0,25 Prozentpunkte am 9.12. gilt weiter als wahrscheinlich.",
    "nsrc": 3,
    "verified": true
   }
@@ -76,10 +76,10 @@
    "ticker": "CSPX",
    "type": "ETF",
    "signal": "halten",
-   "price": "799,86 $",
-   "change": -0.02,
-   "note": "Do-Schluss London (Yahoo-Kursabfrage und stockanalysis übereinstimmend; der Chart zeigt noch den Mi-Wert). Läuft mit dem S&P 500 (Do +0,06 %); Kurs knapp über dem 200-Tage-Schnitt (≈ 794 $, Linie für den langfristigen Trend).",
-   "next": "Fr 4.12. US-Arbeitsmarktbericht (14:30 Uhr); Mi 9.12. Fed-Zinsentscheid",
+   "price": "791,26 $",
+   "change": -1.08,
+   "note": "Fr-Schluss London (Yahoo und stockanalysis übereinstimmend; der Chart zeigt noch den Do-Wert). Woche +0,6 %. Folgt dem S&P 500; Kurs knapp unter dem 200-Tage-Schnitt (≈ 794 $, Linie für den langfristigen Trend).",
+   "next": "Mi 9.12. Fed-Zinsentscheid; Do 10.12. US-Inflation",
    "nsrc": 2,
    "verified": true
   },
@@ -87,10 +87,10 @@
    "name": "AMD",
    "ticker": "AMD",
    "type": "Aktie",
-   "signal": "halten",
-   "price": "490,43 $",
-   "change": 7.14,
-   "note": "Do-Schluss; am Do keine eigene Firmenmeldung (am Di erweiterte KI-Partnerschaft mit HPE) – starker Tag der Chipwerte (Halbleiter-Index ≈ +3,9 %), Anleger schichteten wegen der Senatsanhörung von Nvidia-Chef Huang teils in andere Chipwerte um. Kurs knapp unter dem Widerstand bei 495 $ (Marke, an der der Kurs oft drehte). Analysten haben die Gewinnschätzung in 30 Tagen um 10 % angehoben.",
+   "signal": "beobachten",
+   "price": "451,14 $",
+   "change": -8.01,
+   "note": "Fr-Schluss; Woche trotzdem +6,3 %. Laut Wall Street Journal liegt OpenAI – einer der größten KI-Chip-Kunden von AMD – unter den eigenen Umsatzzielen; dazu Berichte über einen verspäteten Nvidia-Quartalsbericht. Kurs noch 2,4 % über dem 200-Tage-Schnitt (≈ 440 $). Analysten haben die Gewinnschätzung in 30 Tagen um 10 % angehoben.",
    "next": "Mi 9.12. Barclays-Technologiekonferenz; Zahlen 2.2.2027 (voraussichtlich)",
    "nsrc": 3,
    "verified": true
@@ -100,9 +100,9 @@
    "ticker": "GOOGL",
    "type": "Aktie",
    "signal": "beobachten",
-   "price": "291,71 $",
-   "change": 0.03,
-   "note": "Do-Schluss; stabilisiert nach dem Minus vom Mi. Laut Bloomberg spricht die Tochter Waymo (Robotaxis) über einen Verkauf von Mitarbeiteraktien, der sie mit rund 140 Mrd. $ bewerten würde (Feb.: 126 Mrd. $) – noch frühe Gespräche. Kurs rund 13 % unter dem 200-Tage-Schnitt (≈ 336 $); Gewinnschätzungen in 30 Tagen unverändert (−0,4 %).",
+   "price": "285,39 $",
+   "change": -2.17,
+   "note": "Fr-Schluss; Woche +3,8 %. Fiel mit dem KI-Ausverkauf, keine eigene wichtige Firmenmeldung. Kurs 15 % unter dem 200-Tage-Schnitt (≈ 336 $), Widerstand bei 296 $; Gewinnschätzungen in 30 Tagen kaum verändert (−0,4 %).",
    "next": "Mo 7.12. Ex-Tag Dividende 0,22 $; Zahlen 3.2.2027",
    "nsrc": 2,
    "verified": true
@@ -112,9 +112,9 @@
    "ticker": "CAT",
    "type": "Aktie",
    "signal": "beobachten",
-   "price": "596,11 $",
-   "change": 1.7,
-   "note": "Do-Schluss; keine wichtigen Nachrichten gefunden (eine Anwaltskanzlei prüft mögliche Anlegerklagen – das ist nur eine Untersuchung, keine Klage). Kurs rund 25 % unter dem 200-Tage-Schnitt (≈ 797 $), nächste Unterstützung bei 557 $. Gewinnschätzungen in 30 Tagen kaum verändert (7 Anhebungen, 12 Senkungen).",
+   "price": "586,44 $",
+   "change": -1.62,
+   "note": "Fr-Schluss; Woche +4,4 %. Keine wichtigen Nachrichten gefunden. Kurs 26 % unter dem 200-Tage-Schnitt (≈ 796 $), nächste Unterstützung bei 557 $ (Marke, an der der Kurs zuletzt drehte). Gewinnschätzungen in 30 Tagen unverändert (7 Anhebungen, 16 Senkungen).",
    "next": "Zahlen 2.2.2027",
    "nsrc": 2,
    "verified": true
@@ -124,9 +124,9 @@
    "ticker": "WMT",
    "type": "Aktie",
    "signal": "halten",
-   "price": "126,04 $",
-   "change": -0.47,
-   "note": "Do-Schluss; keine wichtigen Nachrichten gefunden. Kurs über dem 200-Tage-Schnitt (≈ 119 $), knapp unter dem Widerstand bei 127 $; Gewinnschätzungen stabil, 86 % der Analysten raten zum Kauf.",
+   "price": "126,76 $",
+   "change": 0.57,
+   "note": "Fr-Schluss; Woche −4,8 %. Am Fr profitierten defensive Konsumwerte von Umschichtungen aus Tech (z. B. Kroger zeitweise +4 %). Kurs über dem 200-Tage-Schnitt (≈ 119 $), Unterstützung bei 122 $; Gewinnschätzungen stabil, 86 % der Analysten raten zum Kauf.",
    "next": "Fr 11.12. Ex-Tag Dividende 0,2475 $; Zahlen 18.2.2027",
    "nsrc": 2,
    "verified": true
@@ -136,9 +136,9 @@
    "ticker": "COPX",
    "type": "ETF",
    "signal": "beobachten",
-   "price": "50,57 $",
-   "change": 1.85,
-   "note": "Do-Schluss London (Yahoo-Kursabfrage 50,565 $ und stockanalysis 50,57 $; der Chart zeigt noch den Mi-Wert). Kupfer in London leicht fester (≈ +0,6 %, knapp 12.470 $/t), gestützt von knappem Angebot in China. Kurs aber deutlich unter dem 200-Tage-Schnitt (≈ 63 $).",
+   "price": "49,66 $",
+   "change": -1.79,
+   "note": "Fr-Schluss London (Yahoo und stockanalysis übereinstimmend; der Chart zeigt noch den Do-Wert). Woche +4,1 %. Kurs weiter deutlich unter dem 200-Tage-Schnitt (≈ 63 $).",
    "next": "Keine Termine",
    "nsrc": 2,
    "verified": true
@@ -148,11 +148,11 @@
    "ticker": "ABBV",
    "type": "Aktie",
    "signal": "halten",
-   "price": "285,60 $",
-   "change": -0.21,
-   "note": "Do-Schluss; keine neuen wichtigen Nachrichten (am Di: Depressionsmittel Bretisilocin geht in die letzte Testphase, Phase 3). Kurs rund 17 % über dem 200-Tage-Schnitt; Unterstützung bei 280 $. Gewinnschätzungen stabil (+0,3 % in 30 Tagen).",
+   "price": "289,55 $",
+   "change": 1.38,
+   "note": "Fr-Schluss; Woche −0,8 %. AbbVie und Genmab melden, dass sich die US-Einreichung des Zulassungsantrags für das Lymphom-Mittel Epcoritamab (Kombi-Therapie bei neu erkranktem Lymphom) verzögert – nach Rückmeldung der FDA werden die Studiendaten zusätzlich unabhängig ausgewertet. Die Aktie stieg trotzdem. Gewinnschätzungen stabil (+0,3 % in 30 Tagen).",
    "next": "Ex-Tag Dividende 15.1.2027 (voraussichtlich, 1,82 $); Zahlen 3.2.2027",
-   "nsrc": 2,
+   "nsrc": 3,
    "verified": true
   },
   {
@@ -160,9 +160,9 @@
    "ticker": "CAKE",
    "type": "Aktie",
    "signal": "beobachten",
-   "price": "106,89 $",
-   "change": -0.83,
-   "note": "Do-Schluss; keine wichtigen Nachrichten gefunden, dritter Verlusttag in Folge. Kurs knapp über der Unterstützung bei 105 $ und schon auf Höhe des Ø-Kursziels der Analysten (106,93 $); nur 21 % raten zum Kauf. Gewinnschätzungen in 90 Tagen aber +5,5 %.",
+   "price": "108,53 $",
+   "change": 1.53,
+   "note": "Fr-Schluss; Woche −2,4 %. Keine wichtigen Nachrichten gefunden. Kurs knapp unter dem Widerstand bei 111 $ und schon über dem Ø-Kursziel der Analysten (106,93 $); nur 21 % raten zum Kauf. Gewinnschätzungen in 90 Tagen +5,5 %.",
    "next": "Zahlen 17.2.2027",
    "nsrc": 2,
    "verified": true
@@ -172,10 +172,10 @@
    "ticker": "AMZN",
    "type": "Aktie",
    "signal": "halten",
-   "price": "258,78 $",
-   "change": -1.41,
-   "note": "Do-Schluss; keine eigene Meldung, große Tech-Werte gaben nach. Zur AWS-Konferenz re:Invent bestätigte KeyBanc die Kaufempfehlung (Kursziel 345 $). Kurs über dem 200-Tage-Schnitt (≈ 247 $), Unterstützung bei 252 $.",
-   "next": "Fr 4.12. Ende AWS re:Invent; Zahlen 4.2.2027 (voraussichtlich)",
+   "price": "254,52 $",
+   "change": -1.65,
+   "note": "Fr-Schluss; Woche +0,2 %. Die AWS-Konferenz re:Invent endete mit vielen KI-Neuheiten (u. a. neuer KI-Chip Trainium3SR). Kurs knapp über der Unterstützung bei 252 $ und dem 200-Tage-Schnitt (≈ 247 $); MACD (Trendfolge-Indikator) hat nach unten gedreht.",
+   "next": "Zahlen 4.2.2027 (voraussichtlich)",
    "nsrc": 2,
    "verified": true
   },
@@ -184,9 +184,9 @@
    "ticker": "NUCL",
    "type": "ETF",
    "signal": "beobachten",
-   "price": "40,36 $",
-   "change": 2.04,
-   "note": "Do-Schluss London (Yahoo-Kursabfrage und stockanalysis übereinstimmend; der Chart zeigt noch den Mi-Wert). Fünfter Plustag in Folge; keine neuen wichtigen Nachrichten gefunden. Kurs deutlich unter dem 200-Tage-Schnitt (≈ 54 $), Widerstand bei 43 $.",
+   "price": "39,04 $",
+   "change": -3.27,
+   "note": "Fr-Schluss London (Yahoo und stockanalysis übereinstimmend; der Chart zeigt noch den Do-Wert). Woche +4,7 %, Fünf-Tage-Serie gerissen. Keine fondsspezifischen Nachrichten; Kurs deutlich unter dem 200-Tage-Schnitt (≈ 53 $).",
    "next": "Keine Termine",
    "nsrc": 2,
    "verified": true
@@ -196,9 +196,9 @@
    "ticker": "1810.HK",
    "type": "Aktie",
    "signal": "vorsicht",
-   "price": "24,44 HKD",
-   "change": -1.93,
-   "note": "Do-Schluss Hongkong (Fr im laufenden Handel weiter schwächer, ≈ 24,0 HKD). Xiaomi kauft laufend eigene Aktien zurück, das stoppt den Abwärtstrend bisher nicht. Analysten haben die Gewinnschätzung in 30 Tagen um 6,4 % gesenkt; RSI 32 (nahe „überverkauft“, d. h. stark gefallen).",
+   "price": "24,02 HKD",
+   "change": -1.72,
+   "note": "Fr-Schluss Hongkong; Woche −13,6 %. Xiaomi kauft weiter eigene Aktien zurück (3.12.: 4 Mio. Stück). Mitgründer Lin Bin darf laut früher angekündigtem Plan ab Dezember 2026 Aktien verkaufen (max. 500 Mio. $ pro Jahr) – ein gemeldeter erster Verkauf ist noch nicht bestätigt. Gewinnschätzung in 30 Tagen −6,4 %; RSI 32 (nahe „überverkauft“, d. h. stark gefallen).",
    "next": "Zahlen März 2027 (voraussichtlich)",
    "nsrc": 2,
    "verified": true
@@ -208,9 +208,9 @@
    "ticker": "WQTM",
    "type": "ETF",
    "signal": "beobachten",
-   "price": "32,28 $",
-   "change": 9.24,
-   "note": "Do-Schluss London (Yahoo-Kursabfrage und stockanalysis übereinstimmend; der Chart zeigt noch den Mi-Wert). Quantenwerte sprangen an (IonQ ≈ +20 %), nachdem die NSA mit anderen US-Behörden zu schnellerem Umstieg auf quantensichere Verschlüsselung drängte. Das ist Stimmung, keine neuen Umsätze; Kurs weiter unter dem 200-Tage-Schnitt (≈ 35,6 $).",
+   "price": "31,93 $",
+   "change": -1.1,
+   "note": "Fr-Schluss London (Yahoo 31,925 $ und stockanalysis 31,93 $; der Chart zeigt noch den Do-Wert). Woche +16,5 % dank des Quanten-Schubs nach dem NSA-Aufruf zu quantensicherer Verschlüsselung; am Fr Gewinnmitnahmen. Kurs weiter unter dem 200-Tage-Schnitt (≈ 35,6 $).",
    "next": "Keine Termine",
    "nsrc": 2,
    "verified": true
@@ -220,124 +220,122 @@
    "ticker": "TTWO",
    "type": "Aktie",
    "signal": "halten",
-   "price": "229,20 $",
-   "change": -4.62,
-   "note": "Do-Schluss; größter Tagesverlust seit 16.11., ohne eigene Firmenmeldung – vermutlich Gewinnmitnahmen nach dem GTA-VI-Start (eine Herabstufung ließ sich nicht bestätigen). Kurs knapp über der Unterstützung bei 226 $; Gewinnschätzungen in 30 Tagen +14,9 %, Ø-Kursziel 287,64 $.",
-   "next": "Zahlen Feb. 2027 (voraussichtlich)",
+   "price": "232,38 $",
+   "change": 1.39,
+   "note": "Fr-Schluss; Woche +0,9 %, Erholung nach dem Minus vom Do. Take-Two geht per Löschaufforderung gegen tausende inoffizielle PC-Umsetzungen von GTA VI auf GitHub vor. Kurs über der Unterstützung bei 226 $; Gewinnschätzungen in 30 Tagen +14,7 %, Ø-Kursziel 287,64 $.",
+   "next": "Zahlen 9.2.2027 (voraussichtlich)",
    "nsrc": 2,
    "verified": true
   }
  ],
  "news": [
   {
-   "title": "Bitcoin bricht ein – Quanten- und Cybersicherheitswerte steigen",
-   "text": "Die NSA und weitere US-Behörden drängen Betreiber wichtiger Systeme, schneller auf „quantensichere“ Verschlüsselung umzusteigen. Bitcoin fiel um rund 8–9 % auf etwa 51.800 $, Quantenwerte wie IonQ (+20 %) und Cybersicherheitsfirmen zogen an. Hintergrund sind auch Anthropic-Studien zu von KI gefundenen Schwachstellen in Verschlüsselungsverfahren; die Gefahr für Bitcoin selbst gilt aktuell als gering.",
-   "tags": [
-    "USA",
-    "Krypto",
-    "Tech"
-   ]
-  },
-  {
-   "title": "Chipwerte erholen sich kräftig",
-   "text": "Der Halbleiter-Index stieg am Donnerstag um rund 3,9 % und schloss wieder über 10.000 Punkten. AMD legte 7,1 % zu, Intel gut 4 %. Nvidia gab dagegen leicht nach (−0,8 %).",
+   "title": "KI-Ausverkauf zum Wochenschluss",
+   "text": "Laut Wall Street Journal liegt OpenAI unter den eigenen Umsatzzielen fürs vierte Quartal; zudem berichtete Semafor, Nvidia werde seinen Quartalsbericht (10-Q) verspätet einreichen. Nvidia fiel 7,8 %, der Halbleiter-Index 6,4 %, Oracle rutschte unter 100 $.",
    "tags": [
     "USA",
     "Tech"
    ]
   },
   {
-   "title": "Nvidia-Chef Huang drei Stunden im Senat",
-   "text": "Jensen Huang musste vor dem Bankenausschuss des US-Senats Fragen zu Chip-Lieferungen nach China beantworten. Er räumte ein, dass Nvidia-Chips auf Umwegen nach China gelangt sind, wies aber den Vorwurf zurück, vertrauliche Informationen weitergegeben zu haben. Die Aktie fiel nur leicht (−0,8 %).",
-   "tags": [
-    "USA",
-    "Tech",
-    "Politik"
-   ]
-  },
-  {
-   "title": "Heute US-Arbeitsmarktbericht – Fed-Zinserhöhung fast sicher",
-   "text": "Volkswirte erwarten für November rund 80.000–100.000 neue Stellen (Oktober: 165.000) und eine Arbeitslosenquote von 4,1 %. Eine Fed-Zinserhöhung um 0,25 Prozentpunkte am 9.12. ist an den Märkten fast vollständig eingepreist; sehr starke Daten könnten Sorgen vor mehr auslösen.",
+   "title": "US-Arbeitsmarkt: Stellen gingen zurück",
+   "text": "Im November fielen 6.000 Stellen weg (erwartet: rund +90.000), September und Oktober wurden um zusammen 78.000 nach unten korrigiert. Die Arbeitslosenquote lag bei 4,0 %. Die Renditen sanken; eine Fed-Zinserhöhung um 0,25 Prozentpunkte am Mittwoch gilt dennoch als wahrscheinlich.",
    "tags": [
     "USA",
     "Zinsen"
    ]
   },
   {
-   "title": "Ölpreis fällt um 2,5 %",
-   "text": "Brent fiel auf 92,94 $, WTI auf 84,36 $. Gründe waren steigende US-Lagerbestände und Gewinnmitnahmen; die Spannungen am Golf traten in den Hintergrund.",
+   "title": "Bitcoin fällt unter 45.000 $",
+   "text": "Bitcoin verlor binnen 24 Stunden rund 14 % und fiel erstmals seit Februar 2024 unter 45.000 $. Auslöser bleibt die Sorge, Quantenrechner könnten Krypto-Verschlüsselung knacken, nachdem US-Behörden schnelleren Umstieg auf quantensichere Verfahren forderten; dazu kamen Abflüsse aus Bitcoin-Fonds.",
    "tags": [
-    "Rohstoffe"
+    "Krypto"
    ]
   },
   {
-   "title": "DAX tritt auf der Stelle",
-   "text": "Der DAX schloss mit +0,04 % bei 25.812,68 Punkten. Banken und die Deutsche Börse (−3,5 %) litten unter Sorgen um KI-Risiken für Finanzsysteme; Cybersicherheitsfirma Secunet (SDax) sprang um 15,4 %.",
+   "title": "DAX trotzt den KI-Sorgen",
+   "text": "Der DAX stieg am Freitag um 0,4 % auf 25.917,05 Punkte und schaffte die zweite Gewinnwoche in Folge. Rheinmetall führte mit +4,6 % nach einem Auftrag; Hochtief, Siemens Energy und Infineon gaben nach.",
    "tags": [
     "Europa"
+   ]
+  },
+  {
+   "title": "Anleger flüchten in defensive Werte",
+   "text": "Während Tech fiel, legten Basiskonsum-Aktien zu: Kroger gewann zeitweise über 4 %, der Branchen-ETF für Basiskonsum über 1 %. Auch Walmart und AbbVie aus dem Depot schlossen im Plus.",
+   "tags": [
+    "USA"
+   ]
+  },
+  {
+   "title": "Nächste Woche: Fed und Inflation",
+   "text": "Am Mittwoch (20:00 Uhr MEZ) entscheidet die Fed; erwartet wird eine Zinserhöhung auf 4,00–4,25 %. Am Donnerstag folgen die US-Verbraucherpreise, dazu Zahlen von Broadcom und Adobe (Mi) sowie Costco (Do).",
+   "tags": [
+    "USA",
+    "Zinsen",
+    "Termine"
    ]
   }
  ],
  "radar": {
   "chance": [
    {
-    "ticker": "AMD",
-    "name": "AMD",
-    "why": "Im Depot: +7,1 % am Do, MACD (Trendfolge-Indikator) hat nach oben gedreht, Gewinnschätzungen in 30 Tagen +10 %.",
-    "risk": "Direkt am Widerstand bei 495 $; schwankt stark (≈ 6 % pro Tag üblich) und hängt an der KI-Stimmung.",
+    "ticker": "NUE",
+    "name": "Nucor",
+    "why": "Chance der Woche (Rohstoffe): Fr +4,3 % auf 274,16 $, Gewinnschätzungen +11 % in 30 Tagen, Kurs über dem 200-Tage-Schnitt.",
+    "risk": "RSI 62 – schon kräftig gelaufen; Stahlpreise schwanken mit der Konjunktur.",
     "strength": "mittel"
    },
    {
     "ticker": "URI",
     "name": "United Rentals",
-    "why": "Chance der Woche (Industrie): Do +3,9 % auf 1.169 $, Gewinnschätzungen +7,4 % in 30 Tagen, Trend positiv.",
+    "why": "Chance der Woche (Industrie): Gewinnschätzungen +7,4 % in 30 Tagen, Trend und MACD positiv; seit Aufnahme besser als der S&P 500.",
     "risk": "Konjunkturabhängig; höhere Zinsen verteuern die Finanzierung der Mietflotte.",
     "strength": "mittel"
    },
    {
-    "ticker": "ANET",
-    "name": "Arista Networks",
-    "why": "Chance der Woche (Technologie): Gewinnschätzungen +14,9 % in 30 Tagen, MACD positiv, Kurs über dem 200-Tage-Schnitt.",
-    "risk": "Hoch bewertet, schwankt mit der KI-Stimmung.",
-    "strength": "mittel"
+    "ticker": "WMT",
+    "name": "Walmart",
+    "why": "Im Depot: defensiver Wert, gefragt wenn Tech schwächelt; Kurs über dem 200-Tage-Schnitt, Unterstützung bei 122 $.",
+    "risk": "Woche −4,8 %; MACD noch negativ, hoch bewertet.",
+    "strength": "schwach"
    }
   ],
   "vorsicht": [
    {
-    "ticker": "1810.HK",
-    "name": "Xiaomi",
-    "why": "Abwärtstrend trotz laufender Aktienrückkäufe, Gewinnschätzungen in 30 Tagen −6,4 %, Kurs −23 % in einem Monat.",
-    "risk": "Teure Speicherchips drücken die Marge; Unterstützung bei 23,6 HKD knapp unter dem Kurs.",
+    "ticker": "AMD",
+    "name": "AMD",
+    "why": "Im Depot: −8 % am Fr; OpenAI ist ein wichtiger Kunde, Berichte über dessen Umsatzschwäche treffen AMD direkt.",
+    "risk": "Schwankt stark (≈ 6 % pro Tag üblich); der 200-Tage-Schnitt bei ≈ 440 $ liegt nur 2,4 % unter dem Kurs. Fundamentaldaten (Schätzungen steigen) bleiben gut.",
     "strength": "mittel"
    },
    {
-    "ticker": "TTWO",
-    "name": "Take-Two",
-    "why": "Im Depot: −4,6 % ohne Firmenmeldung, Kurs nur knapp über der Unterstützung bei 226 $.",
-    "risk": "Fällt die Unterstützung, ist laut Chart wenig Halt bis deutlich tiefer; Fundamentaldaten (Schätzungen steigen) bleiben aber gut.",
-    "strength": "schwach"
+    "ticker": "1810.HK",
+    "name": "Xiaomi",
+    "why": "Im Depot: −13,6 % in der Woche, Gewinnschätzungen sinken (−6,4 % in 30 Tagen), mögliche Aktienverkäufe des Mitgründers.",
+    "risk": "Nahe „überverkauft“ – eine Gegenbewegung ist möglich; Unterstützung bei 23,6 HKD knapp unter dem Kurs.",
+    "strength": "mittel"
    }
   ]
  },
  "calendar": [
-  {
-   "date": "Fr 4.12.",
-   "text": "USA: Arbeitsmarktbericht November (14:30 Uhr); Ende der AWS re:Invent (Amazon)",
-   "mine": true
-  },
   {
    "date": "Mo 7.12.",
    "text": "Alphabet: Ex-Tag Dividende 0,22 $",
    "mine": true
   },
   {
+   "date": "Di 8.12.",
+   "text": "Zahlen von AutoZone, lululemon und Synopsys",
+   "mine": false
+  },
+  {
    "date": "Mi 9.12.",
-   "text": "Fed-Zinsentscheid (20:00 Uhr, Erhöhung erwartet); AMD auf der Barclays-Technologiekonferenz; Broadcom und Adobe legen Zahlen vor (nach US-Börsenschluss)",
+   "text": "Fed-Zinsentscheid (20:00 Uhr MEZ, Erhöhung erwartet); AMD auf der Barclays-Technologiekonferenz; Broadcom und Adobe legen Zahlen vor",
    "mine": true
   },
   {
    "date": "Do 10.12.",
-   "text": "USA: Verbraucherpreise November (14:30 Uhr)",
+   "text": "USA: Verbraucherpreise November (14:30 Uhr); Costco legt Zahlen vor",
    "mine": false
   },
   {
@@ -353,108 +351,80 @@
  ],
  "sources": [
   {
-   "title": "Motley Fool: Stock Market Today, Dec. 3 (IonQ)",
-   "url": "https://fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-ionq-jumps-on-u-s-agency-push-for-faster-post-quantum-encryption-upgrades"
+   "title": "AP: How major US stock indexes fared Friday 12/4/2026",
+   "url": "https://wtop.com/national/2026/12/how-major-us-stock-indexes-fared-friday-12-4-2026"
   },
   {
-   "title": "Zacks: Stock Market News for Dec 3, 2026",
-   "url": "https://www.zacks.com/stock/news/3039004/stock-market-news-for-dec-3-2026"
+   "title": "Yahoo Finance: Stock market today, Friday Dec. 4",
+   "url": "https://sg.finance.yahoo.com/news/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html"
   },
   {
-   "title": "NBC Palm Springs (AP): Wall Street closes mixed",
-   "url": "https://www.nbcpalmsprings.com/business-finance-and-tech/2026/12/03/wall-street-closes-mixed-as-dow-falls-100-points-nasdaq-gains"
+   "title": "CNBC: Stocks making the biggest moves Friday",
+   "url": "https://cnbc.com/2026/12/04/stocks-moving-the-most-today-live-updates.html"
   },
   {
-   "title": "finanzen.net (dpa-AFX): Aktien Frankfurt Schluss 03.12.",
-   "url": "https://www.finanzen.net/nachricht/aktien/roundup-aktien-frankfurt-schluss-dax-erholung-stockt-cybersicherheit-im-fokus-16101045"
+   "title": "CNBC: Week ahead Dec 7–11, 2026",
+   "url": "https://www.cnbc.com/2026/12/04/stock-market-next-week-outlook-for-dec-7-11-2026.html"
   },
   {
-   "title": "ariva.de: Aktien Frankfurt Schluss",
-   "url": "https://www.ariva.de/news/aktien-frankfurt-schluss-dax-erholung-stockt-12229812"
+   "title": "BLS: Employment Situation November 2026",
+   "url": "https://www.bls.gov/news.release/empsit.nr0.htm"
   },
   {
-   "title": "stockanalysis.com: Kurshistorien (AMD, GOOGL, CAT, WMT, ABBV, CAKE, AMZN, TTWO, CSPX, COPX, NUCL, WQTM)",
-   "url": "https://stockanalysis.com/stocks/amd/history/"
+   "title": "finanzen.net (dpa-AFX): Dax trotzt KI-Sorgen",
+   "url": "https://www.finanzen.net/nachricht/aktien/roundup-aktien-frankfurt-schluss-dax-trotzt-ki-sorgen-zinsaengste-schwinden-16103256"
   },
   {
-   "title": "WAM: Brent settles at $92.94",
-   "url": "https://www.wam.ae/en/article/17k3in1-oil-prices-fall-brent-settles-9294-per-barrel"
+   "title": "ARIVA (dpa-AFX): Aktien Frankfurt Schluss 04.12.26",
+   "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-dax-trotzt-ki-sorgen-12231192"
   },
   {
-   "title": "Rigzone: Oil Falls as Traders Take Profits",
-   "url": "https://rigzone.com/news/wire/oil_falls_as_traders_take_profits-03-dec-2026-185235-article"
+   "title": "Kitco: Gold climbs toward $3,800",
+   "url": "https://www.kitco.com/news/article/2026-12-04/gold-climbs-toward-3800-silver-gains-weak-us-jobs-data-lifts-metals-kitco"
   },
   {
-   "title": "Business Standard: Gold, silver retreat",
-   "url": "https://business-standard.com/amp/markets/commodities/gold-silver-prices-retreat-from-higher-levels-amid-profit-booking-126120400258_1.html"
+   "title": "Benzinga: AMD sinks as OpenAI misses Q4 targets",
+   "url": "https://benzinga.com/trading-ideas/movers/26/12/63878024/amd-stock-sinks-as-openai-misses-q4-targets"
   },
   {
-   "title": "Invezz: Crypto market crashes below $2 trillion",
-   "url": "https://invezz.com/in/news/2026/12/03/crypto-market-crashes-below-dollar2-trillion-as-anthropic-research-fuels-quantum-fears/"
+   "title": "Motley Fool: Why AMD stock is down today",
+   "url": "https://www.fool.com/investing/2026/12/04/why-advanced-micro-devices-stock-is-down-today/"
   },
   {
-   "title": "CoinMarketCap: Bitcoin falls to 2024 low",
-   "url": "https://coinmarketcap.com/academy/article/anthropic-record-bitcoin-2024-low"
+   "title": "Benzinga: Nvidia tumbles amid 10-Q filing delay reports",
+   "url": "https://www.benzinga.com/trading-ideas/movers/26/12/63881120/nvidia-stock-tumbles-amid-10-q-filing-delay-reports"
   },
   {
-   "title": "CNBC: Jensen Huang Senate testimony recap",
-   "url": "https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html"
+   "title": "PR Newswire: AbbVie and Genmab – Epcoritamab regulatory timeline",
+   "url": "https://prnewswire.com/news-releases/abbvie-and-genmab-provide-update-on-epcoritamab-regulatory-timeline-302958180.html"
   },
   {
-   "title": "Washington Post: Nvidia CEO shifts tone on chip smuggling",
-   "url": "https://www.washingtonpost.com/technology/2026/12/03/jensen-huang-hearing-live-updates-nvidia-ceo-testify-before-senate-committee/"
+   "title": "TipRanks: Genmab, AbbVie expect epcoritamab submission delay",
+   "url": "https://tipranks.com/news/company-announcements/genmab-abbvie-announce-expected-u-s-epcoritamab-submission-delay"
   },
   {
-   "title": "Crypto Briefing: IonQ jumps after US push for post-quantum encryption",
-   "url": "https://cryptobriefing.com/ionq-jumps-post-quantum-encryption-advisory/"
+   "title": "SiliconANGLE: AWS re:Invent 2026",
+   "url": "https://siliconangle.com/2026/12/04/aws-reinvents-the-cloud-for-its-newest-customers-ai-agents/"
   },
   {
-   "title": "Bloomberg: Waymo discusses tender offer at about $140 billion",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-03/waymo-in-talks-for-about-140-billion-value-in-tender-offer"
+   "title": "SCMP: Xiaomi co-founder Lin Bin share sale plan",
+   "url": "https://www.scmp.com/business/china-business/article/3337965/xiaomi-stock-dips-after-co-founders-share-sale-plan-revealed"
   },
   {
-   "title": "Yahoo Finance: Waymo in talks for about $140 billion value",
-   "url": "https://finance.yahoo.com/technology/articles/waymo-talks-140-billion-value-193057877.html"
+   "title": "MarketScreener: Xiaomi co-founder to sell shares from Dec 2026",
+   "url": "https://www.marketscreener.com/news/xiaomi-co-founder-to-begin-selling-shares-from-december-2026-ce7e59dbdb88f62d"
   },
   {
-   "title": "COINOTAG: AMD closes at $490.43",
-   "url": "https://en.coinotag.com/amd-stock-rallies-7-1-percent-close-490-43"
+   "title": "Crypto Briefing: Bitcoin slides below $45,000",
+   "url": "https://cryptobriefing.com/bitcoin-below-45000-ethereum-below-1400/"
   },
   {
-   "title": "MarketBeat: AMD shares up 7.1%",
-   "url": "https://www.marketbeat.com/instant-alerts/price-advanced-micro-devices-nasdaq-amd-shares-up-71-heres-why-2026-12-03/"
+   "title": "stockanalysis.com: Kurshistorien (CSPX, COPX, NUCL, WQTM, US-Aktien, 1810)",
+   "url": "https://stockanalysis.com/quote/lon/CSPX/history/"
   },
   {
-   "title": "GuruFocus: Take-Two down without company news",
-   "url": "https://www.gurufocus.com/news/9237949/taketwo-ttwo-stock-is-down-54-today-without-company-news"
-  },
-  {
-   "title": "Kiplinger: November Jobs Report Preview",
-   "url": "https://www.kiplinger.com/investing/economy/jobs-report-november-2026-what-to-expect"
-  },
-  {
-   "title": "Newsquawk: Preview US November jobs data",
-   "url": "https://www.newsquawk.com/headlines/preview-us-november-2026-jobs-data-is-due-on-4th-december-at-1330gmt0830est"
-  },
-  {
-   "title": "Business Recorder: Copper chugs higher on tight China supply",
-   "url": "https://brecorder.com/news/40451902/copper-chugs-higher-on-tight-china-supply-equity-rebound"
-  },
-  {
-   "title": "SMM: Copper morning comment",
-   "url": "https://news.metal.com/newscontent/SNJDFNLXI4SOW4RGGLE3L4YJTPXOQPEUTNFSLQA-tight-supply-supports-copper-prices-overnight-futures-moved-sideways-smm-copper-morning-comment"
-  },
-  {
-   "title": "Investing.com: Caterpillar – JPMorgan bestätigt Einstufung",
-   "url": "https://www.investing.com/news/analyst-ratings/caterpillar-stock-rating-reaffirmed-by-jpmorgan-at-1000-target-amid-selloff-93CH-5057989"
-  },
-  {
-   "title": "ad-hoc-news: Amazon – KeyBanc bestätigt Overweight",
-   "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/amazon-stock-keybanc-reiterates-overweight-rating-at-re-invent/70604823"
-  },
-  {
-   "title": "AbbVie: Bretisilocin Phase 3 (01.12.2026)",
-   "url": "https://news.abbvie.com/2026-12-01-AbbVie-Plans-to-Advance-Bretisilocin-to-Phase-3-Development-in-Major-Depressive-Disorder-Following-Results-from-Phase-2-Study"
+   "title": "JournalArta: GTA VI / Take-Two",
+   "url": "https://journalarta.com/en/2026/12/05/gta-vis-pc-debut-could-extend-take-twos-3-79-billion-launch-momentum/"
   }
  ]
 }

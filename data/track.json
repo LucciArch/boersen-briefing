@@ -1,6 +1,72 @@
 {
  "picks": [
   {
+   "id": "KW 50 (07.–11.12.2026)|PWR",
+   "week": "KW 50 (07.–11.12.2026)",
+   "created": "2026-12-06",
+   "sector": "Industrie",
+   "ticker": "PWR",
+   "symbol": "PWR",
+   "name": "Quanta Services",
+   "strength": "mittel",
+   "status": "wartet auf ersten Handelstag"
+  },
+  {
+   "id": "KW 50 (07.–11.12.2026)|NUE",
+   "week": "KW 50 (07.–11.12.2026)",
+   "created": "2026-12-06",
+   "sector": "Rohstoffe",
+   "ticker": "NUE",
+   "symbol": "NUE",
+   "name": "Nucor",
+   "strength": "mittel",
+   "status": "wartet auf ersten Handelstag"
+  },
+  {
+   "id": "KW 50 (07.–11.12.2026)|MCK",
+   "week": "KW 50 (07.–11.12.2026)",
+   "created": "2026-12-06",
+   "sector": "Gesundheit & Pharma",
+   "ticker": "MCK",
+   "symbol": "MCK",
+   "name": "McKesson",
+   "strength": "mittel",
+   "status": "wartet auf ersten Handelstag"
+  },
+  {
+   "id": "KW 50 (07.–11.12.2026)|MA",
+   "week": "KW 50 (07.–11.12.2026)",
+   "created": "2026-12-06",
+   "sector": "Finanzen",
+   "ticker": "MA",
+   "symbol": "MA",
+   "name": "Mastercard",
+   "strength": "mittel",
+   "status": "wartet auf ersten Handelstag"
+  },
+  {
+   "id": "KW 50 (07.–11.12.2026)|ANET",
+   "week": "KW 50 (07.–11.12.2026)",
+   "created": "2026-12-06",
+   "sector": "Technologie",
+   "ticker": "ANET",
+   "symbol": "ANET",
+   "name": "Arista Networks",
+   "strength": "mittel",
+   "status": "wartet auf ersten Handelstag"
+  },
+  {
+   "id": "KW 50 (07.–11.12.2026)|ABNB",
+   "week": "KW 50 (07.–11.12.2026)",
+   "created": "2026-12-06",
+   "sector": "Konsum (zyklisch)",
+   "ticker": "ABNB",
+   "symbol": "ABNB",
+   "name": "Airbnb",
+   "strength": "schwach",
+   "status": "wartet auf ersten Handelstag"
+  },
+  {
    "id": "KW 49 (30.11.–04.12.2026)|URI",
    "week": "KW 49 (30.11.–04.12.2026)",
    "created": "2026-11-29",
@@ -133,12 +199,12 @@
    "entry_date": "2026-11-23",
    "entry": 76.5,
    "bench_entry": 724.33,
-   "last_date": "2026-12-03",
-   "last": 78.25,
-   "ret": 0.0229,
+   "last_date": "2026-12-04",
+   "last": 77.81,
+   "ret": 0.0171,
    "bench_ret": 0.0052,
-   "excess": 0.0177,
-   "days": 8
+   "excess": 0.0119,
+   "days": 9
   },
   {
    "id": "KW 48 (23.–27.11.2026)|REGN",
@@ -253,12 +319,12 @@
    "entry_date": "2026-11-19",
    "entry": 81.75,
    "bench_entry": 737.46,
-   "last_date": "2026-12-03",
-   "last": 78.25,
-   "ret": -0.0428,
+   "last_date": "2026-12-04",
+   "last": 77.81,
+   "ret": -0.0482,
    "bench_ret": -0.0127,
-   "excess": -0.0301,
-   "days": 10
+   "excess": -0.0355,
+   "days": 11
   },
   {
    "id": "KW 47 (16.–20.11.2026)|PANW",
@@ -341,7 +407,7 @@
    "status": "läuft"
   }
  ],
- "updated": "2026-12-05T07:22+01:00",
+ "updated": "2026-12-06T07:35+01:00",
  "benchmark": "S&P 500 (SPY)",
  "method": "Einstieg zum Eröffnungskurs des ersten Handelstags ab Veröffentlichung; Vergleich mit dem S&P-500-ETF SPY über denselben Zeitraum; Kursentwicklung in Handelswährung, ohne Dividenden und Gebühren.",
  "stats": {
@@ -350,9 +416,9 @@
    "beat": 15,
    "positive": 14,
    "hit_rate": 0.8824,
-   "avg_ret": 0.078,
+   "avg_ret": 0.0774,
    "avg_bench": -0.0057,
-   "avg_excess": 0.0837
+   "avg_excess": 0.0831
   },
   "4w": {
    "n": 0

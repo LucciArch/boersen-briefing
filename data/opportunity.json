@@ -1,7 +1,7 @@
 {
- "week": "KW 49 (30.11.–04.12.2026)",
- "updated": "2026-11-29",
- "method": "Je Branche eine große, liquide Aktie außerhalb des Depots mit bestätigtem positivem Anlass (starke Zahlen mit angehobener Prognose, Hochstufungen großer Banken) und steigenden Analysten-Gewinnschätzungen; technisch gefiltert nach Kurs über dem 200-Tage-Schnitt, RSI unter 70 und Analysten-Kursziel über Kurs (über 140 Werte geprüft). Wichtig: Bei allen 6 Ideen ist das kurzfristige Momentum (MACD) nach dem November-Rücksetzer noch negativ – deshalb nur mittlere Stärke.",
+ "week": "KW 50 (07.–11.12.2026)",
+ "updated": "2026-12-06",
+ "method": "Je Branche eine große, liquide Aktie außerhalb des Depots mit bestätigtem positivem Anlass (Zahlen mit angehobener Prognose, Dividende/Rückkauf, Gesetz, Analysten-Empfehlungen) und möglichst steigenden Gewinnschätzungen; technisch gefiltert nach Kurs über dem 200-Tage-Schnitt, RSI unter 70, MACD und Analysten-Kursziel über Kurs (rund 150 Werte geprüft). Airbnb nur „schwach“, weil der Anlass schon einen Monat alt ist.",
  "picks": [
   {
    "sector": "Technologie",
@@ -9,177 +9,197 @@
    "symbol": "ANET",
    "name": "Arista Networks",
    "type": "Aktie",
-   "headline": "Arista: Rekordwachstum und kräftiger Ausblick für 2027 – Aktie seit 12.11. rund 15 % zurückgefallen",
+   "headline": "Arista: Rekordquartal und Ausblick 2027 deutlich über den Erwartungen – Analysten heben Schätzungen weiter an",
    "strength": "mittel",
    "why": [
-    "Arista (Netzwerktechnik für Rechenzentren) meldete am 03.11.2026 für das 3. Quartal 3,66 Mrd. $ Umsatz (+58,5 %) und einen bereinigten Gewinn je Aktie von 1,20 $ (Vorjahr 0,77 $).",
-    "Für das 4. Quartal stellt Arista 3,9–4,0 Mrd. $ Umsatz in Aussicht, für 2027 rund 18,5 Mrd. $ (+38 bis 40 %).",
-    "Analysten haben die Gewinnschätzung für 2027 in 30 Tagen um 15,6 % angehoben (18× angehoben, 0× gesenkt); alle 30 erfassten Analysten raten zum Kauf.",
-    "Der Rücksetzer kam ohne eigene Firmenmeldung mit dem KI-Ausverkauf im November (Schlusskurs am 12.11. 206,63 $, am 27.11. 174,73 $); der Kurs liegt noch 3,2 % über dem 200-Tage-Schnitt (Linie für den langfristigen Trend)."
+    "Arista (Netzwerktechnik für KI-Rechenzentren) meldete am 03.11.2026 für das 3. Quartal 3,66 Mrd. $ Umsatz (+58,5 %) und einen bereinigten Gewinn je Aktie von 1,20 $ (Vorjahr 0,77 $); für das 4. Quartal stellt Arista 3,9–4,0 Mrd. $ in Aussicht.",
+    "Für 2027 peilt das Management rund 18,5 Mrd. $ Umsatz an (+38 bis 40 %), davon etwa 7 Mrd. $ mit KI-Netzwerken – deutlich mehr, als Analysten vorher erwartet hatten.",
+    "Analysten haben die Gewinnschätzung für das nächste Geschäftsjahr in 30 Tagen um 14,9 % angehoben (28× angehoben, 0× gesenkt); alle 30 erfassten Analysten raten zum Kauf.",
+    "Technisch: Kurs 196,05 $ liegt 14,9 % über dem 200-Tage-Schnitt (Linie für den langfristigen Trend), MACD (Trendfolge-Indikator) positiv, RSI 55 – nicht überhitzt."
    ],
    "risks": [
-    "Hoch bewertet: rund das 18-Fache des Jahresumsatzes – die Aktie reagiert stark auf jede Stimmungsänderung bei KI-Investitionen (am 05.11. −10,8 % an einem Tag).",
-    "Abhängig von wenigen Großkunden: Microsoft und Meta brachten 2025 zusammen 42 % des Umsatzes.",
-    "Technisch noch nicht gedreht: MACD (Trend-Momentum) negativ, Kurs unter dem 50-Tage-Schnitt (≈ 190 $) und direkt unter dem Widerstand bei ≈ 180 $.",
-    "Insider haben in 90 Tagen 19× Aktien verkauft (zusammen ≈ 423 Mio. $, meist geplante Verkäufe). Nächste Zahlen voraussichtlich am 09.02.2027."
+    "Sehr schwankungsanfällig bei KI-Sorgen: am 20.11. −11,6 % an einem Tag, am 04.12. −2,5 % im KI-Ausverkauf.",
+    "Chefin Jayshree Ullal verkauft laufend Aktien über einen vorab festgelegten Plan (am 02.12. per Form 144 angekündigt: 300.636 Aktien, rund 60 Mio. $) – für sich allein wenig aussagekräftig, aber kein Rückenwind.",
+    "Hohe Abhängigkeit von wenigen Großkunden (Cloud-Konzerne); kürzen sie ihre Investitionen, trifft das Arista direkt.",
+    "Der Ausblick 2027 ist ehrgeizig – jede Enttäuschung bei den Zahlen im Februar dürfte den Kurs stark belasten."
    ],
-   "entry": "Kauf erst, wenn der Kurs über dem Widerstand bei ≈ 179,80 $ (+2,9 %) schließt; alternativ in Tranchen, solange der 200-Tage-Schnitt (≈ 169 $, −3,2 %) hält.",
-   "stop": "Schlusskurs unter ≈ 165 $ (knapp unter dem 200-Tage-Schnitt, ≈ −5,6 %); vorsichtigere Anleger: nächste starke Unterstützung bei ≈ 148,80 $ (−14,9 %).",
-   "targets": "1. Widerstand ≈ 179,80 $ (+2,9 %), 2. Widerstand ≈ 212,10 $ (+21,4 %); Analysten-Ø-Ziel ≈ 248,60 $ (+42,3 %, 29 Analysten).",
-   "horizon": "6–12 Monate",
+   "entry": "Gestaffelt: erste Tranche um 190–196 $, Aufstocken nahe der starken Unterstützung bei 179,80 $ (−8,3 %).",
+   "stop": "Schlusskurs unter 172 $ (unter der Unterstützung 179,80 $ und dem 200-Tage-Schnitt ≈ 170,58 $; −12,3 %).",
+   "targets": "Widerstand 212,08 $ (+8,2 %), 52-Wochen-Hoch 217,41 $ (+10,9 %); Analysten-Ø-Ziel 248,61 $ (+26,8 %).",
+   "horizon": "6–12 Monate (nächste Zahlen voraussichtlich 09.02.2027, Termin noch nicht bestätigt).",
    "sources": [
     {
-     "title": "Arista Networks: Third Quarter 2026 Financial Results (Pressemitteilung, 03.11.2026)",
-     "url": "https://finviz.com/news/414796/arista-networks-inc-reports-third-quarter-2026-financial-results"
+     "title": "SEC 8-K: Arista Q3 2026 Ergebnis",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001596532/000159653226000252/ex991q326-earningsrelease.htm"
     },
     {
-     "title": "Trefis: What Is Behind The Move In Arista Stock? (07.11.2026)",
-     "url": "https://www.trefis.com/stock/anet/articles/623737/what-is-behind-the-move-in-arista-stock/2026-11-07"
+     "title": "24/7 Wall St: Arista says its AI business will double to $7 billion",
+     "url": "https://247wallst.com/investing/2026/11/04/arista-says-its-ai-business-will-double-to-7-billion/"
     },
     {
-     "title": "TIKR: Arista Sinks 14% in a Week Despite an $18.55 Billion 2027 Outlook (09.11.2026)",
-     "url": "https://www.tikr.com/blog/arista-networks-anet-stock-drop-2027-outlook-ai-selloff"
+     "title": "Finviz: Arista shares surge as Q3 lifts 2027 outlook",
+     "url": "https://finviz.com/news/415420/arista-networks-shares-surge-96-as-record-q3-earnings-and-strong-ai-demand-lift-2027-outlook"
     },
     {
-     "title": "Trefis: Why Did Arista Networks Stock Fall 5%? (17.11.2026)",
-     "url": "https://www.trefis.com/stock/anet/articles/625838/why-did-arista-networks-stock-fall-5/2026-11-17"
+     "title": "24/7 Wall St: Arista's CEO is selling another $60 million of stock",
+     "url": "https://247wallst.com/investing/2026/12/03/aristas-ceo-is-selling-another-60-million-of-stock/"
+    },
+    {
+     "title": "stockanalysis.com: ANET Kurshistorie",
+     "url": "https://stockanalysis.com/stocks/anet/history/"
     }
    ]
   },
   {
    "sector": "Gesundheit & Pharma",
-   "ticker": "LLY",
-   "symbol": "LLY",
-   "name": "Eli Lilly",
+   "ticker": "MCK",
+   "symbol": "MCK",
+   "name": "McKesson",
    "type": "Aktie",
-   "headline": "Eli Lilly: Abnehm-Mittel treiben Umsatz um 39 % – Jefferies setzt höchstes Kursziel der Wall Street",
+   "headline": "McKesson: Gewinnprognose erhöht, Großbanken heben Kursziele – Pharmagroßhändler profitiert von Krebs- und Abnehmmitteln",
    "strength": "mittel",
    "why": [
-    "Lilly meldete am 29.10.2026 für das 3. Quartal 24,4 Mrd. $ Umsatz (+39 %, über den Erwartungen); Mounjaro brachte 10,7 Mrd. $ (+65 %), Zepbound 5,35 Mrd. $ (+49 %).",
-    "Die Umsatzprognose 2026 stieg auf 91–92 Mrd. $; die Aktie legte nach den Zahlen in 2 Handelstagen um 10 % zu.",
-    "Jefferies hob das Kursziel am 09.11. von 1.610 auf 1.700 $ (Kaufempfehlung) – das höchste Ziel an der Wall Street. Auf der ObesityWeek (14.–17.11.) stellte Lilly erneut Studiendaten zu einer neuen Wirkstoff-Kombination vor (bis −23,3 % Körpergewicht nach 48 Wochen; erstmals im September gezeigt).",
-    "Analysten haben die Gewinnschätzung für 2027 in 30 Tagen um 7,8 % angehoben (22× angehoben, 1× gesenkt); Kurs 23,8 % über dem 200-Tage-Schnitt."
+    "McKesson (größter US-Pharmagroßhändler) meldete am 04.11.2026 für das Quartal 111,0 Mrd. $ Umsatz (+8 %) und einen bereinigten Gewinn je Aktie von 11,68 $ (+18 %); die Jahresprognose wurde auf 45,60–46,40 $ je Aktie angehoben (vorher 44,20–45,00 $).",
+    "Wachstumstreiber sind Krebs- und Spezialmedikamente (Umsatz der Sparte +24 %) und die Verteilung von Abnehmspritzen (GLP-1); dazu kauft McKesson eigene Aktien zurück (3,4 Mrd. $ im ersten Halbjahr).",
+    "Mehrere Großbanken haben ihre Kursziele nach den Zahlen erhöht, z. B. Barclays auf 1.235 $ und UBS auf 1.250 $; die Gewinnschätzungen stiegen in 30 Tagen um 3,8 % (16× angehoben, 0× gesenkt).",
+    "Technisch: Kurs 1.073,80 $ liegt deutlich über dem 200-Tage-Schnitt (≈ 885 $), RSI 57; das kurzfristige Momentum (MACD) ist allerdings noch negativ."
    ],
    "risks": [
-    "Preisdruck: Im 3. Quartal sanken die erzielten Preise um 15 %, nur die Menge (+53 %) trieb das Wachstum.",
-    "Die Gewinnprognose je Aktie 2026 wurde wegen einer Sonderbelastung für zugekaufte Forschung auf 35,00–36,00 $ gesenkt (vorher 35,50–36,50 $).",
-    "Seit 09.11. verlangt die US-Arzneibehörde FDA für alle GLP-1-Mittel (auch Mounjaro/Zepbound) einen Warnhinweis auf eine seltene Augenerkrankung (NAION); dazu laufen Klagen.",
-    "Wenig Luft zum Analysten-Ø-Ziel (+6,2 %), MACD negativ. Termine: Innovation Day am 07.12.2026, nächste Zahlen voraussichtlich Anfang Februar 2027."
+    "Am 01.12. fiel die ganze Branche mit dem Konkurrenten Cardinal Health (−5,5 %, ohne klare Ursache); McKesson −2,9 % – die Stimmung im Großhandel kann schnell kippen.",
+    "Sehr geringe Gewinnmargen; politische Eingriffe bei Medikamentenpreisen in den USA könnten das Geschäft treffen.",
+    "Die Sparte Medizinbedarf schwächelt (Betriebsgewinn −10 %) und soll abgespalten werden – Umbau birgt Unsicherheit.",
+    "Analysten-Ø-Ziel 1.174,29 $ liegt nur 9,4 % über dem Kurs, der Kurs ist nahe am 52-Wochen-Hoch (1.121,50 $)."
    ],
-   "entry": "Rücksetzer in die Zone ≈ 1.337 $ (−4,0 %, Unterstützung) abwarten; Kauf über dem 52-Wochen-Hoch ≈ 1.475 $ (+6,0 %) nur bei klarem Schlusskurs darüber.",
-   "stop": "Schlusskurs unter ≈ 1.300 $ (unter der Unterstützung bei ≈ 1.337 $, ≈ −6,6 %); weitere Unterstützung bei ≈ 1.232 $ (−11,5 %).",
-   "targets": "52-Wochen-Hoch ≈ 1.475 $ (+6,0 %); Analysten-Ø-Ziel ≈ 1.479 $ (+6,2 %, 29 Analysten), höchstes Ziel 1.700 $ (+22,1 %, Jefferies).",
-   "horizon": "6–12 Monate",
+   "entry": "Rücksetzer abwarten: Zone 1.036–1.050 $ (Unterstützung 1.036,57 $, −3,5 %); über 1.120 $ (Ausbruch über das Hoch) nur mit kleiner Position.",
+   "stop": "Schlusskurs unter 1.000 $ (−6,9 %; zwischen den Unterstützungen 1.036,57 $ und 965,94 $).",
+   "targets": "Widerstand/52-Wochen-Hoch 1.119,76–1.121,50 $ (+4,3 bis +4,4 %); Analysten-Ø-Ziel 1.174,29 $ (+9,4 %).",
+   "horizon": "6–12 Monate (nächste Zahlen voraussichtlich Anfang Februar 2027, Termin noch nicht bestätigt).",
    "sources": [
     {
-     "title": "Finviz: Eli Lilly Shares Rise 4% as Q3 Earnings Exceed Estimates and Revenue Outlook Increases (29.10.2026)",
-     "url": "https://finviz.com/news/411746/eli-lilly-shares-rise-4-as-q3-earnings-exceed-estimates-and-revenue-outlook-increases"
+     "title": "McKesson: Fiscal 2027 Q2 results, raises guidance",
+     "url": "https://www.mckesson.com/about-us/newsroom/press-releases/2026/mckesson-reports-fiscal-2027-second-quarter-results-and-raises-full-year-adjusted-eps-guidance/"
     },
     {
-     "title": "TIKR: Eli Lilly Soars 11% in a Week on a $5.5 Billion Guidance Raise (31.10.2026)",
-     "url": "https://www.tikr.com/blog/eli-lilly-soars-11-in-a-week-on-a-5-5-billion-guidance-raise-beating-on-the-up"
+     "title": "HME News: McKesson reports increase, raises guidance",
+     "url": "https://www.hmenews.com/article/mckesson-reports-increase-raises-guidance"
     },
     {
-     "title": "Finviz: Eli Lilly shares rise after Jefferies raises price target to $1,700 (09.11.2026)",
-     "url": "https://finviz.com/news/419079/eli-lilly-shares-rise-235-after-jefferies-raises-price-target-to-1700"
+     "title": "MarketBeat: McKesson Q2 earnings call highlights",
+     "url": "https://www.marketbeat.com/instant-alerts/transcript-mckesson-q2-earnings-call-highlights-2026-11-07/"
     },
     {
-     "title": "Tradingpedia: Eli Lilly advances after Jefferies sets Street-high target (09.11.2026)",
-     "url": "https://www.tradingpedia.com/2026/11/09/eli-lilly-advances-after-jefferies-sets-street-high-target/"
+     "title": "GuruFocus: Barclays raises MCK target to $1,235",
+     "url": "https://www.gurufocus.com/news/9207695/mck-maintained-by-barclays-price-target-raised-to-1235"
     },
     {
-     "title": "Lilly: Neue Daten auf der ObesityWeek 2026 (Pressemitteilung, 14.11.2026)",
-     "url": "https://investor.lilly.com/node/55306"
+     "title": "Yahoo/Insider Monkey: UBS raises McKesson target",
+     "url": "https://ca.finance.yahoo.com/news/two-deals-higher-target-ubs-223331229.html"
     },
     {
-     "title": "BioSpace: FDA orders class-wide GLP-1 label update for rare eye disease",
-     "url": "https://www.biospace.com/fda/fda-orders-class-wide-glp-1-label-update-to-include-potential-risk-for-rare-eye-disease"
+     "title": "Trefis: Cardinal Health Kurssturz 01.12.",
+     "url": "https://www.trefis.com/stock/cah/articles/630699/what-is-driving-cardinal-health-stock/2026-12-02"
     }
    ]
   },
   {
    "sector": "Finanzen",
-   "ticker": "BLK",
-   "symbol": "BLK",
-   "name": "BlackRock",
+   "ticker": "MA",
+   "symbol": "MA",
+   "name": "Mastercard",
    "type": "Aktie",
-   "headline": "BlackRock: Rekord-Zuflüsse und neue Kaufempfehlung von Mizuho – Aktie hat den Rücksetzer zur Hälfte aufgeholt",
+   "headline": "Mastercard: Dividende +15 % und neues Rückkaufprogramm über 16 Mrd. $ – Kurs nahe Rekordhoch",
    "strength": "mittel",
    "why": [
-    "Der weltgrößte Vermögensverwalter (Anbieter der iShares-ETFs) meldete am 14.10.2026 für das 3. Quartal 15,93 $ bereinigten Gewinn je Aktie (erwartet 14,13 $, +38 %) und 205 Mrd. $ Netto-Zuflüsse.",
-    "Das verwaltete Vermögen stieg auf 15,49 Bio. $ (Vorjahr 13,46 Bio. $).",
-    "Mizuho startete am 16.11. die Bewertung mit „Outperform“ (besser als der Markt) und Kursziel 1.450 $ – Gründe: ETF-Marktanteile, Wachstum bei Privatmarkt-Anlagen und der Software Aladdin.",
-    "Nach −9,9 % in der Woche bis 20.11. holte die Aktie in der Woche bis 27.11. +5,9 % auf; 95 % der 19 erfassten Analysten raten zum Kauf, Kurs 9 % über dem 200-Tage-Schnitt."
+    "Mastercard hat am 01.12.2026 die Quartalsdividende von 0,87 $ auf 1,00 $ erhöht (+15 %) und ein neues Aktienrückkaufprogramm über bis zu 16 Mrd. $ beschlossen.",
+    "Im 3. Quartal (29.10.) stieg der Nettoumsatz um 14 % auf 9,8 Mrd. $, der bereinigte Gewinn je Aktie um 21 % auf 5,31 $; Zusatzdienste (z. B. Betrugserkennung) wuchsen um 19 %.",
+    "Am 03.12. hoben KBW (auf 780 $) und Seaport Global (auf 724 $) ihre Kursziele an; 88 % der 43 erfassten Analysten raten zum Kauf.",
+    "Technisch: Kurs 668,06 $ liegt 21 % über dem 200-Tage-Schnitt, MACD positiv, RSI 61 – Aufwärtstrend intakt; die Aktie schwankte im KI-Ausverkauf kaum."
    ],
    "risks": [
-    "Die Gebühren hängen am Vermögen: fallen die Märkte weiter, sinken die Erträge.",
-    "Kreditfonds (Private Credit): BlackRocks HPS-Fonds musste 2026 Rücknahmen begrenzen – das Thema kann wieder hochkommen.",
-    "Gewinnschätzungen steigen kaum (+0,3 % in 30 Tagen); Rekord-Abflüsse beim Bitcoin-ETF IBIT im November belasten die Stimmung.",
-    "Kurs direkt unter dem Widerstand bei ≈ 1.187 $, MACD negativ. Nächste Zahlen laut Yahoo am 14.01.2027 (von BlackRock noch nicht bestätigt)."
+    "Die britische Zahlungsaufsicht verlangt von Visa und Mastercard geprüfte Gewinnrechnungen ihres UK-Geschäfts (Gebührenprüfung) – mögliche Gebührensenkungen später.",
+    "Der US-Vergleich über Kartengebühren (38 Mrd. $) ist noch nicht endgültig genehmigt (vorläufige Genehmigung Juni 2026); mehr als 1.000 Einwände, u. a. von Walmart.",
+    "Gewinnschätzungen steigen kaum (+0,2 % in 30 Tagen) – der Kurs hängt vom stetigen Wachstum ab.",
+    "Kurs kurz unter dem Rekordhoch (681,99 $); dort könnte er zunächst abprallen."
    ],
-   "entry": "Kauf bei Schlusskurs über ≈ 1.187 $ (+1,7 %) oder bei Rücksetzer in Richtung ≈ 1.085 $ (−7,0 %, starke Unterstützung).",
-   "stop": "Schlusskurs unter ≈ 1.065 $ (unter Unterstützung und 200-Tage-Schnitt ≈ 1.070 $, ≈ −8,7 %).",
-   "targets": "1. Widerstand ≈ 1.187 $ (+1,7 %), 52-Wochen-Hoch ≈ 1.242 $ (+6,4 %); Analysten-Ø-Ziel ≈ 1.366 $ (+17,1 %, 18 Analysten), Mizuho 1.450 $ (+24,3 %).",
-   "horizon": "6–12 Monate",
+   "entry": "Um 650–668 $ in Tranchen; ein Schlusskurs über 682 $ (Rekordhoch) wäre ein Ausbruchssignal. Größere Rücksetzer bis zur Unterstützung 603,12 $ (−9,7 %) zum Aufstocken.",
+   "stop": "Schlusskurs unter 595 $ (unter der Unterstützung 603,12 $; −10,9 %).",
+   "targets": "Rekordhoch 681,99 $ (+2,1 %); Analysten-Ø-Ziel 729,71 $ (+9,2 %).",
+   "horizon": "12 Monate oder länger (Qualitätswert; nächste Zahlen voraussichtlich Ende Januar 2027).",
    "sources": [
     {
-     "title": "CNBC: BlackRock draws $205 billion in client funds as quarterly profit beats estimates (14.10.2026)",
-     "url": "https://www.cnbc.com/2026/10/14/blackrock-profit-jumps-as-resilient-markets-boost-fees.html"
+     "title": "Mastercard: Quarterly dividend and $16 billion share repurchase program",
+     "url": "https://s25.q4cdn.com/479285134/files/doc_news/Mastercard-Board-of-Directors-Announces-Quarterly-Dividend-and-16-Billion-Share-Repurchase-Program-2026.pdf"
     },
     {
-     "title": "Investing.com: Mizuho initiates BlackRock stock coverage with outperform rating (16.11.2026)",
-     "url": "https://www.investing.com/news/analyst-ratings/mizuho-initiates-blackrock-stock-coverage-with-outperform-rating-93CH-5030923"
+     "title": "FX News Group: Mastercard dividend and buyback",
+     "url": "https://fxnewsgroup.com/?p=53897"
     },
     {
-     "title": "MarketBeat: Mizuho Begins Coverage on BlackRock (17.11.2026)",
-     "url": "https://www.marketbeat.com/instant-alerts/analyst-mizuho-begins-coverage-on-blackrock-nyse-blk-2026-11-17/"
+     "title": "SEC 8-K: Mastercard Q3 2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001141391/000114139126000122/ma09302026-exx991xearnings.htm"
     },
     {
-     "title": "Reuters via TradingView: BlackRock private credit fund redemptions fall in third quarter",
-     "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N4530X1:0-blackrock-private-credit-fund-redemptions-fall-in-third-quarter/"
+     "title": "TIKR: KBW raises Mastercard target to $780",
+     "url": "https://www.tikr.com/blog/kbw-raises-its-mastercard-target-to-780-is-it-still-too-low"
+    },
+    {
+     "title": "Quiver Quant: Seaport $724 target",
+     "url": "https://www.quiverquant.com/news/New+Analyst+Forecast%3A+%24MA+Given+%24724+Price+Target"
+    },
+    {
+     "title": "PYMNTS: UK orders Visa and Mastercard to open their books",
+     "url": "https://pymnts.com/legal/2026/uk-orders-visa-and-mastercard-to-open-their-books-amid-card-fee-probe"
     }
    ]
   },
   {
    "sector": "Industrie",
-   "ticker": "URI",
-   "symbol": "URI",
-   "name": "United Rentals",
+   "ticker": "PWR",
+   "symbol": "PWR",
+   "name": "Quanta Services",
    "type": "Aktie",
-   "headline": "United Rentals: Rekordquartal, angehobene Prognose und Insider-Kauf nach dem Kursrutsch",
+   "headline": "Quanta Services: neues US-Gesetz beschleunigt Stromnetz-Ausbau, Rekord-Auftragsbestand und angehobene Prognose",
    "strength": "mittel",
    "why": [
-    "Der größte Maschinenvermieter Nordamerikas meldete am 21.10.2026 für das 3. Quartal 4,893 Mrd. $ Umsatz (+15,7 %) und 15,55 $ bereinigten Gewinn je Aktie (erwartet ≈ 13,94 $).",
-    "Die Umsatzprognose 2026 stieg auf 18,0–18,2 Mrd. $ (vorher 17,5–17,8 Mrd. $); dazu läuft ein im Januar angekündigtes Aktienrückkaufprogramm über 5 Mrd. $.",
-    "Direktor Alexander Taussig kaufte am 20.11. 149 Aktien zu 1.007,29 $ (≈ 150.000 $, laut SEC-Meldung Form 4) – kleiner Betrag, aber ein Zeichen nach dem Kursrutsch.",
-    "Analysten haben die Gewinnschätzung für 2027 in 30 Tagen um 7,4 % angehoben (17× angehoben, 1× gesenkt); Kurs 5 % über dem 200-Tage-Schnitt."
+    "Quanta baut Stromnetze und Leitungen in den USA. Am 03.12.2026 wurde ein Gesetz unterzeichnet, das Genehmigungen für große überregionale Stromleitungen beschleunigt – genau Quantas Geschäft.",
+    "Im 3. Quartal (29.10.) stieg der Umsatz um 57 % auf 12,01 Mrd. $, der bereinigte Gewinn je Aktie lag mit 6,06 $ rund 20 % über den Erwartungen; der Auftragsbestand erreichte den Rekord von 63,7 Mrd. $, die Jahresprognose wurde angehoben.",
+    "Auf einer UBS-Konferenz Anfang Dezember stellte das Management für 2027 ein Gewinnwachstum je Aktie von 15–20 % in Aussicht.",
+    "Analysten haben die Gewinnschätzung in 30 Tagen um 9,2 % angehoben (25× angehoben, 0× gesenkt); Kurs über dem 200-Tage-Schnitt, MACD positiv, RSI 57."
    ],
    "risks": [
-    "Konjunkturabhängig (Bau, Industrie); ein Teil des Wachstums kommt vom Rechenzentrumsbau, deshalb reagiert die Aktie auf die KI-Stimmung (am 20.11. −8,1 % ohne Firmenmeldung).",
-    "Kurs noch rund 13 % unter dem 52-Wochen-Hoch (≈ 1.202 $) und unter dem 50-Tage-Schnitt (≈ 1.074 $); MACD negativ.",
-    "Direkt über dem Kurs liegt ein starker Widerstand (≈ 1.052 $).",
-    "Nur 73 % der Analysten raten zum Kauf (vor 3 Monaten 77 %). Nächste Zahlen voraussichtlich am 27.01.2027."
+    "Stark abhängig von der Stimmung zu KI-Rechenzentren: am 04.11. −11,7 %, am 04.12. −3,7 % ohne eigene Firmenmeldung.",
+    "Hoch bewertet (rund 36-faches für 2026 erwartetes bereinigtes Ergebnis) – Enttäuschungen werden hart bestraft.",
+    "Das neue Gesetz lässt große Rechenzentren mehr Netzausbaukosten zahlen; das könnte einzelne Projekte bremsen.",
+    "Analysten uneins: Morgan Stanley nur „halten“ mit Ziel 636 $ (unter dem Kurs); Fachkräftemangel bei Monteuren."
    ],
-   "entry": "Kauf bei Schlusskurs über ≈ 1.052 $ (+1,0 %) oder bei Rücksetzer an die starke Unterstützung ≈ 973 $ (−6,6 %).",
-   "stop": "Schlusskurs unter ≈ 960 $ (unter Unterstützung ≈ 973 $ und 200-Tage-Schnitt ≈ 991 $, ≈ −7,9 %).",
-   "targets": "Widerstände ≈ 1.104 $ (+5,9 %) und ≈ 1.177 $ (+12,9 %); Analysten-Ø-Ziel ≈ 1.298 $ (+24,5 %, 21 Analysten).",
-   "horizon": "6–12 Monate",
+   "entry": "Kurs liegt direkt auf der starken Unterstützung 647,99 $ (−1,0 %): kleine erste Tranche um 640–655 $, nur aufstocken, wenn die Zone hält.",
+   "stop": "Schlusskurs unter 630 $ (unter Unterstützung 647,99 $ und 200-Tage-Schnitt ≈ 639,53 $; −3,8 %). Die nächste Unterstützung liegt erst bei 564,05 $ (−13,9 %).",
+   "targets": "Widerstand 721,37 $ (+10,2 %), dann 785,72 $ (+20,0 %); Analysten-Ø-Ziel 769,78 $ (+17,6 %).",
+   "horizon": "6–12 Monate (nächste Zahlen voraussichtlich 18.02.2027, nicht bestätigt).",
    "sources": [
     {
-     "title": "United Rentals: Q3 2026 Ergebnis (SEC 8-K, Anlage 99.1)",
-     "url": "https://www.sec.gov/Archives/edgar/data/0001067701/000106770126000036/uri-9302026xex991.htm"
+     "title": "SEC 8-K: Quanta Services Q3 2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001050915/000119312526436949/d77812dex991.htm"
     },
     {
-     "title": "Yahoo Finance/Zacks: United Rentals Tops Q3 Earnings & Revenue Estimates, Raises 2026 View",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/united-rentals-tops-q3-earnings-144000523.html"
+     "title": "Roll Call: Permitting overhaul package on way to Trump's desk",
+     "url": "https://rollcall.com/2026/12/01/permitting-overhaul-package-on-way-to-trumps-desk"
     },
     {
-     "title": "SEC EDGAR: Form 4 Alexander R. Taussig (eingereicht 23.11.2026)",
-     "url": "https://www.sec.gov/Archives/edgar/data/1067701/000119312526472335/0001193125-26-472335-index.htm"
+     "title": "AJC: Trump signs bill to speed up permitting for energy projects",
+     "url": "https://www.ajc.com/news/2026/12/trump-signs-bill-to-speed-up-permitting-for-energy-projects-promising-15t-in-investment/"
     },
     {
-     "title": "Trefis: What Explains The Move In United Rentals Stock? (23.11.2026)",
-     "url": "https://www.trefis.com/stock/uri/articles/627791/what-explains-the-move-in-united-rentals-stock/2026-11-23"
+     "title": "Quartr: Quanta auf der UBS Industrials Conference 2026",
+     "url": "https://quartr.com/events/quanta-services-inc-pwr-ubs-global-industrials-and-transportation-conference-2026_33dJTimG"
+    },
+    {
+     "title": "Trefis: What sent Quanta stock lower (04.11.)",
+     "url": "https://www.trefis.com/stock/pwr/articles/623009/what-sent-quanta-stock-lower/2026-11-06"
+    },
+    {
+     "title": "stockanalysis.com: PWR Kurshistorie",
+     "url": "https://stockanalysis.com/stocks/pwr/history/"
     }
    ]
   },
@@ -189,40 +209,40 @@
    "symbol": "ABNB",
    "name": "Airbnb",
    "type": "Aktie",
-   "headline": "Airbnb: Buchungen ziehen an, Prognose zum dritten Mal angehoben, 12 Mrd. $ für Aktienrückkäufe",
-   "strength": "mittel",
+   "headline": "Airbnb: starkes Buchungswachstum und angehobener Jahresausblick – Kurs seit den Zahlen leicht zurückgekommen",
+   "strength": "schwach",
    "why": [
-    "Airbnb meldete am 05.11.2026 für das 3. Quartal 4,87 Mrd. $ Umsatz (+19 %, erwartet ≈ 4,75 Mrd. $); die gebuchten Übernachtungen stiegen um 16 % (im 2. Quartal +10 %).",
-    "Das Umsatzwachstum 2026 soll jetzt im „hohen Zehnerbereich“ liegen (vorher mindestens „mittlerer Zehnerbereich“) – die dritte Anhebung in diesem Jahr.",
-    "Neues Aktienrückkaufprogramm über 12 Mrd. $; die Aktie stieg nach den Zahlen um rund 10 %, Canaccord hob das Kursziel am 06.11. auf 225 $.",
-    "Kurs 18 % über dem 200-Tage-Schnitt, in der Woche bis 27.11. +5,2 %; Gewinnschätzung 2027 in 30 Tagen +2,1 %."
+    "Airbnb meldete am 05.11.2026 für das 3. Quartal 4,87 Mrd. $ Umsatz (+19 %) und 3,16 $ Gewinn je Aktie (erwartet ≈ 2,85 $); gebuchte Übernachtungen +16 % (Vorquartal +10 %).",
+    "Der Ausblick für 2026 wurde angehoben (Umsatzwachstum „hohe Zehnerprozente“), dazu ein neues Aktienrückkaufprogramm über 12 Mrd. $.",
+    "Nach den Zahlen hoben mehrere Analysten ihre Kursziele an (z. B. Canaccord auf 225 $); Gewinnschätzungen in 30 Tagen +1,8 %.",
+    "Technisch: Kurs 180,46 $ liegt 18 % über dem 200-Tage-Schnitt, MACD positiv, RSI 54."
    ],
    "risks": [
-    "Neue Konkurrenz durch KI-Reiseplaner: Nach der Übernahme des Reise-Startups Odessia durch OpenAI fiel die Aktie am 10./11.11. um einige Prozent.",
-    "Die Prognose setzt voraus, dass Unruhen in Europa und der Nahost-Konflikt das Reisen nicht dauerhaft bremsen; dazu Regulierung von Ferienwohnungen in vielen Städten.",
-    "Nur 60 % der Analysten raten zum Kauf; MACD negativ, Widerstand bei ≈ 187 $.",
-    "Insider haben in 90 Tagen 12× verkauft (≈ 47 Mio. $). Nächste Zahlen laut Yahoo am 11.02.2027 (von Airbnb noch nicht bestätigt)."
+    "Der Anlass ist schon einen Monat alt; seitdem fiel der Kurs von rund 190 $ auf 180 $.",
+    "Chef Brian Chesky verkaufte am 01.12. rund 242.000 Aktien (≈ 44 Mio. $) über einen vorab festgelegten Plan.",
+    "Neue Konkurrenz durch KI-Reiseassistenten (z. B. OpenAI) und strengere Regeln für Ferienwohnungen in Städten.",
+    "Nur 60 % der Analysten raten zum Kauf; Reisen leidet zuerst, wenn die Konjunktur schwächelt (US-Arbeitsmarkt zuletzt schwach)."
    ],
-   "entry": "Kauf bei Rücksetzer Richtung 50-Tage-Schnitt ≈ 170 $ (−5,0 %) oder bei Schlusskurs über ≈ 187 $ (+4,4 %).",
-   "stop": "Schlusskurs unter ≈ 162 $ (≈ −9,6 %, unter dem 50-Tage-Schnitt und dem Wochentief vom 20.11. bei ≈ 170 $); starke Unterstützung erst bei ≈ 149 $ (−16,8 %).",
-   "targets": "Widerstand ≈ 187 $ (+4,4 %), 52-Wochen-Hoch ≈ 198 $ (+10,4 %); Analysten-Ø-Ziel ≈ 206 $ (+14,9 %, 39 Analysten).",
-   "horizon": "6–12 Monate",
+   "entry": "Abwarten bis Zone 165–172 $ (Unterstützung 165,05 $, −8,5 %) oder Schlusskurs über 187,12 $ (+3,7 %) als Bestätigung.",
+   "stop": "Schlusskurs unter 160 $ (unter der Unterstützung 165,05 $; −11,3 %).",
+   "targets": "Widerstand 187,12 $ (+3,7 %), dann 193,45 $ (+7,2 %); Analysten-Ø-Ziel 207,18 $ (+14,8 %).",
+   "horizon": "6–12 Monate (nächste Zahlen voraussichtlich 11.02.2027, nicht bestätigt).",
    "sources": [
     {
-     "title": "Airbnb: Q3 2026 Shareholder Letter (SEC 8-K, Anlage 99.1, 05.11.2026)",
-     "url": "https://www.sec.gov/Archives/edgar/data/0001559720/000119312526449727/d437988dex991.htm"
+     "title": "24/7 Wall St: Airbnb Q3 2026 earnings",
+     "url": "https://247wallst.com/cards/airbnb-q3-2026-earnings-abnb-01m6preqjfxp9989tfpqgtmzd5"
     },
     {
-     "title": "Finviz: Airbnb shares jump over 10% as third-quarter earnings beat forecasts",
-     "url": "https://finviz.com/news/418216/airbnb-shares-jump-over-10-as-third-quarter-earnings-beat-forecasts-and-travel-bookings-accelerate"
-    },
-    {
-     "title": "Finimize: Airbnb raised its 2026 outlook and added a $12 billion buyback",
-     "url": "https://finimize.com/content/airbnb-raised-its-2026-outlook-and-added-a-12-billion-buyback"
-    },
-    {
-     "title": "Investing.com: Canaccord raises Airbnb stock price target to $225 on Q3 beat (06.11.2026)",
+     "title": "Investing.com: Canaccord raises Airbnb target to $225",
      "url": "https://www.investing.com/news/analyst-ratings/canaccord-raises-airbnb-stock-price-target-to-225-on-q3-beat-93CH-5007040"
+    },
+    {
+     "title": "MarketBeat: Airbnb CEO sells 242,310 shares",
+     "url": "https://www.marketbeat.com/instant-alerts/insider-insider-selling-airbnb-nasdaq-abnb-ceo-sells-242310-shares-of-stock-2026-12-03/"
+    },
+    {
+     "title": "stockanalysis.com: ABNB Kurshistorie",
+     "url": "https://stockanalysis.com/stocks/abnb/history/"
     }
    ]
   },
@@ -232,40 +252,44 @@
    "symbol": "NUE",
    "name": "Nucor",
    "type": "Aktie",
-   "headline": "Nucor: UBS und Morgan Stanley stufen den US-Stahlkonzern hoch – Stahlpreise steigen weiter",
+   "headline": "Nucor: Jefferies nennt den Stahlkonzern Top-Wert, Stahlpreise steigen weiter – Aktie Fr +4,3 %",
    "strength": "mittel",
    "why": [
-    "UBS stufte Nucor (größter US-Stahlhersteller) am 16.11. von „Neutral“ auf „Kaufen“ hoch, Kursziel 307 $; Morgan Stanley folgte am 17.11. mit „Overweight“ (übergewichten), Kursziel 310 $.",
-    "Begründung beider Banken: hohe Stahlpreise und sinkende Investitionen ab 2027, die viel freies Geld (freien Cashflow) für Dividenden und Rückkäufe lassen.",
-    "Im 3. Quartal (Zahlen 26.10.) verdiente Nucor 5,80 $ je Aktie (Vorjahr 2,63 $) bei 11,25 Mrd. $ Umsatz; für das 4. Quartal erwartet Nucor einen ähnlichen oder etwas höheren Gewinn.",
-    "Analysten haben die Gewinnschätzung für 2027 in 30 Tagen um 13,3 % angehoben (10× angehoben, 0× gesenkt); 94 % raten zum Kauf, Kurs 11 % über dem 200-Tage-Schnitt."
+    "Am 04.12.2026 bestätigte Jefferies Nucor als bevorzugten US-Stahlwert und hob die Prognosen für Stahlpreise 2027–29 an; die Aktie stieg um 4,3 % auf 274,16 $, während der S&P 500 1,5 % verlor.",
+    "Im 3. Quartal (26.10.) verdiente Nucor 5,80 $ je Aktie (Vorjahr 2,63 $) bei 11,25 Mrd. $ Umsatz; die Auslieferungen insgesamt stiegen um 12 %, fürs 4. Quartal wird ein ähnliches oder etwas besseres Ergebnis erwartet.",
+    "Analysten haben die Gewinnschätzung in 30 Tagen um 11,1 % angehoben (9× angehoben, 0× gesenkt); 94 % raten zum Kauf (vor 3 Monaten 76 %).",
+    "Technisch: Kurs 17,7 % über dem 200-Tage-Schnitt, MACD positiv, RSI 62 – kräftig, aber noch nicht überhitzt."
    ],
    "risks": [
-    "Stahl ist ein Zyklus-Geschäft: Morgan Stanley erwartet den Höhepunkt der Branchengewinne Anfang 2027, danach eher sinkende Stahlpreise.",
-    "Politik: Senkungen der US-Stahlzölle drücken den Kurs (im August 2026 fast −6 % nach Berichten über einen möglichen Zoll-Deal mit Kanada, der dann nicht zustande kam).",
-    "Die Aktie ist in 12 Monaten schon stark gestiegen; MACD negativ, Kurs knapp über der Unterstützung bei ≈ 253,50 $.",
-    "Ausblick auf das 4. Quartal voraussichtlich Mitte Dezember; Zahlen laut Yahoo am 25.01.2027 (noch nicht von Nucor bestätigt)."
+    "Schon stark gelaufen (rund +69 % in einem Jahr); Rückschläge wie −3,8 % am 02.12. sind üblich.",
+    "Der Gewinn hängt am Stahlpreis; der Preiszyklus kann drehen, mehr Importe würden zusätzlich drücken.",
+    "Mitte Dezember gibt Nucor den Ausblick fürs 4. Quartal – eine Enttäuschung würde den Kurs belasten.",
+    "Kurs direkt unter dem Widerstand 280,11 $; das 52-Wochen-Hoch 287,70 $ liegt nur 4,9 % höher."
    ],
-   "entry": "Zone ≈ 253–257 $ (Unterstützung ≈ 253,50 $, −1,2 %) oder bei Schlusskurs über ≈ 268 $ (+4,5 %).",
-   "stop": "Schlusskurs unter ≈ 237 $ (nächste Unterstützung, −7,7 %).",
-   "targets": "Widerstände ≈ 268,30 $ (+4,5 %) und ≈ 280,10 $ (+9,1 %); Analysten-Ø-Ziel ≈ 304,60 $ (+18,6 %, 16 Analysten).",
-   "horizon": "3–12 Monate",
+   "entry": "Rücksetzer in die Zone 262–270 $ (Unterstützung 268,28 $, −2,1 %) nutzen; nicht dem Fr-Sprung hinterherlaufen.",
+   "stop": "Schlusskurs unter 250 $ (unter der Unterstützung 253,55 $; −8,8 %).",
+   "targets": "Widerstand 280,11 $ (+2,2 %), 52-Wochen-Hoch 287,70 $ (+4,9 %); Analysten-Ø-Ziel 305,50 $ (+11,4 %).",
+   "horizon": "3–9 Monate (Ausblick Mitte Dezember; Zahlen voraussichtlich 25.01.2027, nicht bestätigt).",
    "sources": [
     {
-     "title": "Investing.com: UBS upgrades Nucor stock rating on steel pricing, raises target to $307 (16.11.2026)",
-     "url": "https://www.investing.com/news/analyst-ratings/ubs-upgrades-nucor-stock-rating-on-steel-pricing-raises-target-to-307-93CH-5028495"
+     "title": "Investing.com: Jefferies names top steel stocks",
+     "url": "https://ph.investing.com/news/stock-market-news/jefferies-names-top-steel-stocks-2734248"
     },
     {
-     "title": "Proactive Investors: Nucor upgraded to Buy by UBS as cash flow supports higher shareholder returns",
-     "url": "https://www.proactiveinvestors.com/companies/news/1101868/nucor-upgraded-to-buy-by-ubs-as-cash-flow-supports-higher-shareholder-returns-1101868.html"
+     "title": "aktiencheck.de: Nucor-Aktie S&P-500-Gewinner des Tages",
+     "url": "https://aktiencheck.de/artikel/nucor-aktie-sp-500-gewinner-des-tages-2026-12-04"
     },
     {
-     "title": "Investing.com: Morgan Stanley upgrades Nucor stock rating on capital spending outlook (17.11.2026)",
-     "url": "https://ca.investing.com/news/stock-market-news/morgan-stanley-upgrades-nucor-stock-rating-on-capital-spending-outlook-93CH-4962891"
-    },
-    {
-     "title": "Nucor: Q3 2026 Ergebnis (SEC 8-K, Anlage 99.1)",
+     "title": "SEC 8-K: Nucor Q3 2026",
      "url": "https://www.sec.gov/Archives/edgar/data/0000073309/000119312526432117/d129328dex991.htm"
+    },
+    {
+     "title": "SteelOrbis: Nucor's net income Q3 2026",
+     "url": "https://www.steelorbis.com/steel-news/latest-news/nucors-net-income-up-141-percent-in-q3-2026-1486602.htm"
+    },
+    {
+     "title": "Steel Market Update: Nucor raises spot HR coil",
+     "url": "https://www.steelmarketupdate.com/2026/11/30/nucor-raises-spot-hr-coil-to-1345-ton/"
     }
    ]
   }

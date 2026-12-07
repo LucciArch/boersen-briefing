@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-06T07:44:00+01:00",
- "updated_label": "So, 06.12.2026, 07:44 Uhr",
- "kind": "Wochenrückblick",
- "mood": "Die Börsen sind am Wochenende zu; die Woche endete mit einem KI-Ausverkauf (AMD −8 % am Fr), auf Wochensicht blieb der S&P 500 aber unverändert und der DAX gewann fast 2 %. Bitcoin fiel am Samstag zeitweise bis gut 40.800 $; die neue Woche steht im Zeichen der Fed (Mi) und der US-Inflation (Do).",
- "check_note": "Alle 13 Depot-Kurse und 8 Marktwerte mit mindestens 2 übereinstimmenden Quellen bestätigt (bei Gold, US-Rendite und Bitcoin ohne einheitliche Veränderung, daher weggelassen). Der unabhängige Faktencheck (rund 180 Angaben) bestätigte fast alles; korrigiert wurden u. a. die AMD-Gewinnschätzung, die Einordnung des Xiaomi-Aktienverkaufs und Details bei den Chancen, gestrichen wurde eine nicht belegte Gold-Wochenangabe.",
+ "updated": "2026-12-07T07:50:00+01:00",
+ "updated_label": "Mo, 07.12.2026, 07:50 Uhr",
+ "kind": "Tagesbriefing",
+ "mood": "Nach dem KI-Ausverkauf vom Freitag starten die Märkte vorsichtig in die Fed-Woche: US-Futures (Terminkontrakte, zeigen die Richtung vor Handelsstart) leicht im Minus, DAX-Future schwächer. Etwas Entlastung: Laut US-Justizminister Blanche gibt es keine Hinweise auf Straftaten von Nvidia oder Chef Jensen Huang.",
+ "check_note": "Alle 13 Depot-Kurse (Fr-Schluss, Xiaomi Fr-Schluss Hongkong) und die Marktwerte mit mindestens 2 übereinstimmenden Quellen bestätigt; bei Bitcoin nur eine Spanne, Futures nur gerundet. Der unabhängige Faktencheck bestätigte alle 12 neuen Meldungen und Termine vom Wochenende sowie Stichproben der Fr-Kurse; nur die Futures-Spanne wurde leicht angepasst.",
  "markets": [
   {
    "name": "S&P 500",
    "value": "7.297,07",
    "change": -1.47,
-   "note": "Fr-Schluss; Woche ±0,0 % (praktisch unverändert). Größte Last: Nvidia (−7,8 %) nach Berichten über einen verspäteten Quartalsbericht.",
+   "note": "Fr-Schluss; Woche ±0,0 %. US-Futures am Mo früh rund 0,3 % im Minus (CNBC, Investing.com). Neu: US-Aktien werden seit So 21 Uhr New Yorker Zeit fast rund um die Uhr gehandelt (23 Std. an 5 Tagen).",
    "nsrc": 3,
    "verified": true
   },
@@ -33,15 +33,15 @@
    "name": "DAX",
    "value": "25.917,05",
    "change": 0.4,
-   "note": "Fr-Schluss; trotzte den KI-Sorgen, zweite Gewinnwoche in Folge (+1,9 %). Rheinmetall +4,6 % nach einem Auftrag, Hochtief −3,3 %.",
+   "note": "Fr-Schluss; zweite Gewinnwoche in Folge (+1,9 %). Für Mo wird ein schwächerer Start erwartet, der DAX-Future lag früh deutlich im Minus. Um 8 Uhr kommen die deutschen Auftragseingänge (Oktober).",
    "nsrc": 3,
    "verified": true
   },
   {
    "name": "Bitcoin",
-   "value": "≈ 44.000 $",
+   "value": "≈ 46.000–47.500 $",
    "change": null,
-   "note": "Stand So früh (CoinDesk 43.996 $, CoinCodex 44.008 $); die Quellen nennen unterschiedliche 24-h-Veränderungen, daher keine Angabe. Tief am Sa ≈ 40.811 $, Woche rund −25 %. OpenAI und Anthropic erklärten am Sa, die von ihren Forschern gefundenen Verschlüsselungs-Schwachstellen seien keine unmittelbare Gefahr.",
+   "note": "Stand Mo früh; die Quellen nennen je nach Uhrzeit 46.251 $ (CNBC) bis 47.180 $ (FX Leaders), daher nur eine Spanne und keine Veränderung. Erholung nach dem Tief am Sa bei ≈ 40.900 $ (tiefster Stand seit fast 3 Jahren); auf 7 Tage weiter rund −20 %.",
    "nsrc": 3,
    "verified": true
   },
@@ -55,10 +55,10 @@
   },
   {
    "name": "Öl (Brent)",
-   "value": "91,63 $",
-   "change": -1.41,
-   "note": "Fr-Schluss; Woche −4,0 %. WTI 83,15 $ (−1,4 %).",
-   "nsrc": 2,
+   "value": "≈ 93,0 $",
+   "change": null,
+   "note": "Stand Mo früh, rund 1,5 % über dem Fr-Schluss (CNBC 93,03 $, Investing.com 93,11 $, weitere Quelle 93,05 $). Grund: neuer Angriff auf einen Tanker vor der Küste der Emirate nahe der Straße von Hormus. Fr-Schluss 91,63 $.",
+   "nsrc": 3,
    "verified": true
   },
   {
@@ -78,7 +78,7 @@
    "signal": "halten",
    "price": "791,26 $",
    "change": -1.08,
-   "note": "Fr-Schluss London (Yahoo und stockanalysis übereinstimmend). Woche +0,6 %. Folgt dem S&P 500; Kurs knapp unter dem 200-Tage-Schnitt (≈ 795 $, Linie für den langfristigen Trend).",
+   "note": "Fr-Schluss London (Yahoo und stockanalysis übereinstimmend). Folgt dem S&P 500; US-Futures am Mo früh leicht im Minus. Kurs knapp unter dem 200-Tage-Schnitt (≈ 795 $, Linie für den langfristigen Trend).",
    "next": "Mi 9.12. Fed-Zinsentscheid; Do 10.12. US-Inflation",
    "nsrc": 2,
    "verified": true
@@ -90,7 +90,7 @@
    "signal": "beobachten",
    "price": "451,14 $",
    "change": -8.01,
-   "note": "Fr-Schluss; Woche trotzdem +6,3 %. Laut Wall Street Journal liegt OpenAI – einer der größten KI-Chip-Kunden von AMD – unter den eigenen Umsatzzielen. Nvidia bestätigte am Fr per Pflichtmeldung, dass sein Quartalsbericht wegen Schwächen in internen Kontrollen später kommt (erwartet bis Mi). Kurs noch 2,4 % über dem 200-Tage-Schnitt (≈ 440 $). Gewinnschätzung in 30 Tagen +0,7 %, in 90 Tagen +14,9 % (40× angehoben, 4× gesenkt).",
+   "note": "Fr-Schluss −8 % (KI-Ausverkauf nach WSJ-Bericht, dass OpenAI – großer AMD-Kunde – unter den Umsatzzielen liegt, und Nvidias verspätetem Quartalsbericht). Am So sagte US-Justizminister Blanche, es gebe keine Hinweise auf Straftaten von Nvidia; Ermittlungen zu Chip-Lieferungen nach China laufen aber weiter. Kurs 2,4 % über dem 200-Tage-Schnitt (≈ 440 $). Gewinnschätzung in 90 Tagen +14,9 % (40× angehoben, 4× gesenkt).",
    "next": "Mi 9.12. Barclays-Technologiekonferenz; Nvidia-Quartalsbericht erwartet; Zahlen 2.2.2027 (voraussichtlich)",
    "nsrc": 3,
    "verified": true
@@ -102,7 +102,7 @@
    "signal": "beobachten",
    "price": "285,39 $",
    "change": -2.17,
-   "note": "Fr-Schluss; Woche +3,8 %. Fiel mit dem KI-Ausverkauf, keine eigene wichtige Firmenmeldung. Kurs 15 % unter dem 200-Tage-Schnitt (≈ 336 $), Widerstand bei 296 $; Gewinnschätzungen in 30 Tagen kaum verändert (−0,4 %).",
+   "note": "Fr-Schluss; Woche +3,8 %. Heute ist Ex-Tag der Dividende (0,22 $) – der Kurs wird rechnerisch um diesen Betrag gekürzt, das ist kein Verlust. Kurs 15 % unter dem 200-Tage-Schnitt (≈ 336 $), Widerstand bei 296 $; Gewinnschätzungen in 30 Tagen kaum verändert (−0,4 %).",
    "next": "Mo 7.12. Ex-Tag Dividende 0,22 $ (Aktie muss vor Handelsbeginn Mo im Depot sein); Zahlen 3.2.2027",
    "nsrc": 2,
    "verified": true
@@ -114,7 +114,7 @@
    "signal": "beobachten",
    "price": "586,44 $",
    "change": -1.62,
-   "note": "Fr-Schluss; Woche +4,4 %. Keine wichtigen Nachrichten gefunden. Kurs 26 % unter dem 200-Tage-Schnitt (≈ 796 $), nächste Unterstützung bei 557 $ (Marke, an der der Kurs zuletzt drehte). Gewinnschätzungen in 30 Tagen unverändert (7 Anhebungen, 16 Senkungen).",
+   "note": "Fr-Schluss (Mo vor US-Handelsstart keine neuen Kurse); Woche +4,4 %. Keine wichtigen Nachrichten gefunden. Kurs 26 % unter dem 200-Tage-Schnitt (≈ 796 $), nächste Unterstützung bei 557 $ (Marke, an der der Kurs zuletzt drehte). Gewinnschätzungen in 30 Tagen unverändert (7 Anhebungen, 16 Senkungen).",
    "next": "Zahlen 2.2.2027",
    "nsrc": 2,
    "verified": true
@@ -138,7 +138,7 @@
    "signal": "beobachten",
    "price": "49,66 $",
    "change": -1.79,
-   "note": "Fr-Schluss London (Yahoo und stockanalysis übereinstimmend). Woche +4,1 %. Kurs weiter deutlich unter dem 200-Tage-Schnitt (≈ 63 $). Am Di (8.12.) kommen Chinas Handelsdaten – wichtig für die Kupfer-Nachfrage.",
+   "note": "Fr-Schluss London (Yahoo und stockanalysis übereinstimmend). Kupfer am Mo früh uneinheitlich: Shanghai +0,6 % (knappe Lager in China), London −0,9 %. Kurs deutlich unter dem 200-Tage-Schnitt (≈ 63 $). Di kommen Chinas Handelsdaten.",
    "next": "Di 8.12. China-Handelsdaten; Mi 9.12. China-Inflation",
    "nsrc": 2,
    "verified": true
@@ -198,7 +198,7 @@
    "signal": "vorsicht",
    "price": "24,02 HKD",
    "change": -1.72,
-   "note": "Fr-Schluss Hongkong; Woche −13,6 %. Neu bestätigt (HKEX-Pflichtmitteilung): Mitgründer Lin Bin hat am 04.12. 152 Mio. Aktien zu 24,92 HKD je Aktie verkauft (≈ 3,79 Mrd. HKD, vermutlich Blockverkauf außerhalb der Börse), sein Anteil sinkt von 8,87 % auf 8,15 %. Damit ist sein angekündigter Rahmen (max. 500 Mio. $ pro 12 Monate) laut eigener Umrechnung fast ausgeschöpft. Xiaomi hat ein laufendes Aktienrückkaufprogramm. Gewinnschätzung in 30 Tagen −6,4 %; RSI 32 (nahe „überverkauft“, d. h. stark gefallen).",
+   "note": "Fr-Schluss Hongkong; Woche −13,6 %. Mo-Handel läuft: Yahoo zeigt zuletzt 24,12 HKD (+0,4 %, nur 1 Quelle, noch kein Schluss). Mitgründer Lin Bin hat am 04.12. 152 Mio. Aktien zu 24,92 HKD verkauft (HKEX-Pflichtmitteilung). Gewinnschätzung in 30 Tagen −6,4 %; RSI 33 (nahe „überverkauft“, d. h. stark gefallen).",
    "next": "Zahlen März 2027 (voraussichtlich)",
    "nsrc": 2,
    "verified": true
@@ -230,56 +230,53 @@
  ],
  "news": [
   {
-   "title": "Nvidia verschiebt Quartalsbericht – Kontrollschwächen",
-   "text": "Nvidia hat am Freitag offiziell gemeldet, dass sich sein Quartalsbericht (10-Q) verzögert: Interne Kontrollen hätten Schwächen, u. a. bei der Offenlegung von Interessenkonflikten; falsche Zahlen wurden bisher nicht gefunden. Der Bericht wird bis Mittwoch erwartet. Nvidia fiel am Fr 7,8 %, der Halbleiter-Index 6,4 % – das traf auch AMD.",
+   "title": "US-Justiz: keine Hinweise auf Straftaten bei Nvidia",
+   "text": "US-Justizminister Todd Blanche sagte am Sonntag im Fernsehen (ABC), es gebe „absolut keine“ Beweise für Straftaten von Nvidia oder Chef Jensen Huang. Ermittelt wird aber weiter, ob Nvidia-Chips über Firmen wie Megaspeed nach China gelangten. Der verspätete Nvidia-Quartalsbericht wird bis Mittwoch erwartet – wichtig für AMD.",
    "tags": [
     "USA",
     "Tech"
    ]
   },
   {
-   "title": "KI-Ausverkauf zum Wochenschluss",
-   "text": "Laut Wall Street Journal liegt OpenAI unter den eigenen Umsatzzielen fürs vierte Quartal. Zusammen mit den Nvidia-Sorgen drückte das Chip- und Cloud-Werte; Oracle rutschte unter 100 $. Am Wochenende gab es keine neuen Entwicklungen.",
+   "title": "US-Börsen handeln jetzt fast rund um die Uhr",
+   "text": "Seit Sonntag 21 Uhr New Yorker Zeit (Mo 3 Uhr MEZ) werden US-Aktien 23 Stunden an 5 Tagen gehandelt. Kurse außerhalb der normalen Börsenzeit können bei wenig Umsatz stärker schwanken.",
    "tags": [
-    "USA",
-    "Tech"
+    "USA"
    ]
   },
   {
-   "title": "Bitcoin: schwächste Woche seit Jahren",
-   "text": "Bitcoin fiel am Samstag zeitweise bis etwa 40.800 $ und verlor auf Wochensicht rund 25 %. Auslöser ist die Sorge, KI und Quantenrechner könnten Verschlüsselung knacken. OpenAI und Anthropic erklärten am Samstag, die gefundenen Schwachstellen seien keine unmittelbare Gefahr; Bitcoin liegt am Sonntag bei rund 44.000 $.",
-   "tags": [
-    "Krypto"
-   ]
-  },
-  {
-   "title": "Xiaomi-Mitgründer verkauft Aktien",
-   "text": "Laut Pflichtmitteilung an der Hongkonger Börse hat Lin Bin am 4. Dezember 152 Mio. Xiaomi-Aktien zu 24,92 HKD je Aktie verkauft (≈ 3,79 Mrd. HKD). Der Verkauf war seit Ende 2025 angekündigt (höchstens 500 Mio. $ pro 12 Monate) – dieser Rahmen ist damit laut eigener Umrechnung fast ausgeschöpft.",
-   "tags": [
-    "China"
-   ]
-  },
-  {
-   "title": "US-Arbeitsmarkt: Stellen gingen zurück",
-   "text": "Im November fielen 6.000 Stellen weg (erwartet: rund +90.000), die Arbeitslosenquote lag bei 4,0 %. Trotzdem erwarten alle 93 von Reuters befragten Ökonomen am Mittwoch eine Fed-Zinserhöhung um 0,25 Prozentpunkte auf 4,00–4,25 %.",
+   "title": "Futures leicht im Minus vor der Fed",
+   "text": "S&P-500- und Nasdaq-Futures lagen am Montag früh rund 0,3–0,6 % im Minus. Am Mittwoch wird fest mit einer Zinserhöhung der Fed um 0,25 Prozentpunkte auf 4,00–4,25 % gerechnet; Do folgen die US-Verbraucherpreise.",
    "tags": [
     "USA",
     "Zinsen"
    ]
   },
   {
-   "title": "DAX trotzt den KI-Sorgen",
-   "text": "Der DAX stieg am Freitag um 0,4 % auf 25.917,05 Punkte und schaffte die zweite Gewinnwoche in Folge (+1,9 %). Rheinmetall führte mit +4,6 % nach einem Auftrag.",
+   "title": "Öl steigt nach Tanker-Angriff",
+   "text": "Brent kletterte am Montagmorgen um rund 1,5 % auf etwa 93 $, nachdem ein Tanker vor der Küste der Emirate (nahe der Straße von Hormus) von einem Geschoss getroffen wurde. Die erwartete Überversorgung 2027 bremst den Anstieg.",
    "tags": [
-    "Europa"
+    "Rohstoffe"
    ]
   },
   {
-   "title": "Neue Woche: Fed, Inflation, Broadcom",
-   "text": "Mi (20:00 Uhr MEZ) entscheidet die Fed, abends legen Broadcom und Adobe Zahlen vor. Do folgen die US-Verbraucherpreise (14:30 Uhr) und voraussichtlich Costco. China veröffentlicht Di Handels- und Mi Inflationsdaten.",
+   "title": "Bitcoin erholt sich etwas",
+   "text": "Nach dem Tief am Samstag bei rund 40.900 $ notiert Bitcoin am Montag zwischen 46.000 und 47.500 $. Auf Wochensicht bleibt ein Minus von rund 20 %; Auslöser waren Sorgen um die Sicherheit der Verschlüsselung.",
    "tags": [
-    "USA",
-    "Zinsen",
+    "Krypto"
+   ]
+  },
+  {
+   "title": "Asien uneinheitlich",
+   "text": "Japans Nikkei und Hongkongs Hang Seng bewegten sich am Montag nur wenig, nachdem sie anfängliche KI-bedingte Verluste großteils aufholten. In Südkorea fiel LG Energy Solution nach einem Hackerangriff, der alle Werke stoppte.",
+   "tags": [
+    "Asien"
+   ]
+  },
+  {
+   "title": "Termine der Woche",
+   "text": "Di China-Handelsdaten, Mi Fed-Entscheid (20 Uhr MEZ) sowie Zahlen von Broadcom und Adobe, Do US-Inflation (14:30 Uhr) und Costco (voraussichtlich).",
+   "tags": [
     "Termine"
    ]
   }
@@ -335,7 +332,7 @@
  "calendar": [
   {
    "date": "Mo 7.12.",
-   "text": "Alphabet: Ex-Tag Dividende 0,22 $",
+   "text": "Alphabet: Ex-Tag Dividende 0,22 $; Deutschland Auftragseingänge Oktober (8 Uhr); Toll Brothers legt abends Zahlen vor",
    "mine": true
   },
   {
@@ -370,6 +367,50 @@
   }
  ],
  "sources": [
+  {
+   "title": "CNBC – Stock market futures live (06.12.2026)",
+   "url": "https://www.cnbc.com/2026/12/06/stock-market-today-live-updates.html"
+  },
+  {
+   "title": "Investing.com – US stock index futures, Nvidia relief, Fed (06.12.2026)",
+   "url": "https://www.investing.com/news/stock-market-news/us-stock-index-futures-rise-on-nvidia-relief-fed-rate-hike-in-focus-5069805"
+  },
+  {
+   "title": "ABC News – Blanche: no evidence Huang, Nvidia committed crime",
+   "url": "https://abcnews.com/Politics/blanche-justice-department-absolutely-evidence-huang-nvidia-committed/story?id=138701442"
+  },
+  {
+   "title": "Bloomberg – Nvidia, CEO Huang not accused of crimes",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-06/doj-s-blanche-says-no-evidence-huang-nvidia-committed-crimes"
+  },
+  {
+   "title": "Massive – US equities move to 23/5 trading",
+   "url": "https://massive.com/blog/us-equities-move-to-23-5-trading"
+  },
+  {
+   "title": "finanzen.net – EUREX/DAX-Futures im Frühhandel leichter",
+   "url": "https://finanzen.net/nachricht/aktien/eurex-dax-futures-im-fruehhandel-leichter-16104762"
+  },
+  {
+   "title": "finanzen.net – Tagesvorschau Montag, 7. Dezember 2026",
+   "url": "https://www.finanzen.net/nachricht/aktien/tagesvorschau-montag-7-dezember-2026-16104761"
+  },
+  {
+   "title": "Business Recorder – Shanghai copper firms on tight supply",
+   "url": "https://www.brecorder.com/news/40452425/shanghai-copper-firms-on-tight-supply-tech-jitters-drag-london-contract"
+  },
+  {
+   "title": "Free Press Journal – Crude oil surges after vessel attacks",
+   "url": "https://www.freepressjournal.in/business/crude-oil-prices-surge-over-15-after-fresh-vessel-attacks-in-west-asia"
+  },
+  {
+   "title": "FX Leaders – Bitcoin price stalls below $49,215",
+   "url": "https://www.fxleaders.com/news/2026/12/07/bitcoin-price-stalls-below-49215-as-security-fears-outweigh-weak-us-jobs/"
+  },
+  {
+   "title": "investingLive – Asia pares AI-led losses",
+   "url": "https://investinglive.com/news/investinglive-asia-pacific-market-news-asia-pares-ai-led-losses"
+  },
   {
    "title": "AP: How major US stock indexes fared Friday 12/4/2026",
    "url": "https://wtop.com/national/2026/12/how-major-us-stock-indexes-fared-friday-12-4-2026"

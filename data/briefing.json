@@ -1,72 +1,72 @@
 {
- "updated": "2026-12-09T07:55:00+01:00",
- "updated_label": "Mi, 09.12.2026, 07:55 Uhr",
+ "updated": "2026-12-10T07:32+01:00",
+ "updated_label": "Do, 10.12.2026, 07:32 Uhr",
  "kind": "Tagesbriefing",
- "mood": "Wall Street hat sich am Dienstag leicht erholt (Software-Aktien vorn, Chipwerte weiter schwach), der DAX gab leicht nach. Heute früh sind die US-Futures (Terminkontrakte auf die Indizes) wieder rund 0,5 % im Minus – alles wartet auf den Fed-Zinsentscheid heute Abend, Nvidias verspäteten Quartalsbericht und die Broadcom-Zahlen.",
- "check_note": "Alle 13 Depot-Kurse (Di-Schluss; Xiaomi Di-Schluss Hongkong) und alle Indexstände mit 2–3 übereinstimmenden Quellen bestätigt (Yahoo + stockanalysis/FT/Nasdaq bzw. Marktberichte). Brent wegen widersprüchlicher Quellen weggelassen (stattdessen WTI). Der unabhängige Faktencheck bestätigte Kurse, Prozente, Termine und Nachrichten; korrigiert wurden die Zahl der GTA-VI-Nominierungen (8 statt 9) und zwei Formulierungen, ein nur einfach belegter Kupferpreis und ein Zitat wurden entfernt.",
+ "mood": "Die Fed hat den Leitzins wie erwartet erhöht, die Wall Street schloss trotzdem unverändert – Chipwerte stark, große Tech-Werte schwächer. Heute früh zeigen die US-Futures (Terminkontrakte) nach unten; um 14:30 Uhr kommen die US-Inflationsdaten.",
+ "check_note": "Alle 13 Depot-Kurse (Mi-Schluss; Xiaomi Mi-Schluss Hongkong) und alle Indexstände mit 2–4 übereinstimmenden Quellen bestätigt; Brent wegen abweichender Quellen weggelassen, ebenso nachbörsliche Prozentwerte und der genaue Rendite-Schluss. Der unabhängige Faktencheck bestätigte Kurse, Prozente und Nachrichten; korrigiert wurden die Jefferies-Formulierung bei Caterpillar, zwei unbestätigte Zahlentermine (jetzt „voraussichtlich“), eine unbelegte AWS-Aussage und die EZB-Erwartung.",
  "markets": [
   {
    "name": "S&P 500",
-   "value": "7.257,08",
-   "change": 0.48,
-   "note": "Di-Schluss. Erholung nach drei Verlusttagen; Microsoft +4 % größter Treiber, Nvidia −0,8 % (fünfter Verlusttag). S&P-Futures Mi früh ≈ −0,5 %.",
+   "value": "7.258,07",
+   "change": 0.01,
+   "note": "Mi-Schluss, praktisch unverändert. Nach dem Fed-Entscheid zwischenzeitlich deutlich im Minus, dann erholt. Chipwerte stark (Micron +11 %), große Tech-Werte schwächer. S&P-Futures (Terminkontrakte) Do früh ≈ −0,7 %.",
    "nsrc": 3,
    "verified": true
   },
   {
    "name": "Nasdaq Comp.",
-   "value": "24.026,11",
-   "change": 0.84,
-   "note": "Di-Schluss; Software- und Cybersecurity-Aktien stark (Fortinet +9,6 %, Cisco +5,8 %), Chip-Index SOX −0,7 %.",
+   "value": "24.063,38",
+   "change": 0.16,
+   "note": "Mi-Schluss; Chip-Index SOX +3,3 %. Nasdaq-100-Futures Do früh ≈ −1,1 %.",
    "nsrc": 3,
    "verified": true
   },
   {
    "name": "Dow Jones",
-   "value": "50.738,80",
-   "change": 0.63,
-   "note": "Di-Schluss; Verlustserie von drei Tagen beendet.",
+   "value": "50.735,17",
+   "change": -0.01,
+   "note": "Mi-Schluss; nach dem Zinsentscheid zeitweise rund 590 Punkte im Minus, fast alles wieder aufgeholt.",
    "nsrc": 3,
    "verified": true
   },
   {
    "name": "DAX",
-   "value": "25.758,99",
-   "change": -0.16,
-   "note": "Di-Schluss; erneut an 26.000 Punkten gescheitert, Zurückhaltung vor der Fed und Zweifel an hohen KI-Investitionen.",
-   "nsrc": 3,
+   "value": "25.975,26",
+   "change": 0.84,
+   "note": "Mi-Schluss; kurz über 26.000 Punkten, dann knapp darunter geschlossen. MDax +1,6 %.",
+   "nsrc": 2,
    "verified": true
   },
   {
    "name": "Bitcoin",
-   "value": "≈ 47.500 $",
+   "value": "≈ 48.700 $",
    "change": null,
-   "note": "Stand Mi früh (Yahoo 47.581 $; Marktbericht Di 47.487 $). Seitwärts.",
+   "note": "Do früh (Bloomberg ≈ 48.630 $, ABC 48.793 $), rund 2,5 % tiefer als am Vortag; am Mi kurz über 50.000 $.",
    "nsrc": 2,
    "verified": true
   },
   {
    "name": "Gold",
-   "value": "≈ 3.780 $",
+   "value": "≈ 3.785 $",
    "change": null,
-   "note": "Terminkontrakt Mi früh (Yahoo 3.780 $; Marktbericht Di 3.783 $). Kaum bewegt vor der Fed.",
+   "note": "Terminkontrakt Do früh (CNBC 3.786 $, CME 3.783,9 $), ≈ −0,4 %. Der festere Dollar nach der Zinserhöhung belastet.",
    "nsrc": 2,
    "verified": true
   },
   {
    "name": "Öl (WTI)",
-   "value": "≈ 82,0 $",
+   "value": "≈ 82,1 $",
    "change": null,
-   "note": "US-Sorte WTI Mi früh (Yahoo 82,00 $, Trading Economics 82,09 $). Brent nicht angezeigt: Quellen weichen zu stark ab (88,1 $ vs. 90,5 $, verschiedene Kontrakte).",
+   "note": "US-Sorte WTI Do früh (ABC 82,02 $, Yahoo 82,12 $), kaum bewegt. Brent nicht angezeigt: Quellen weichen zu stark ab (87,9 $ vs. 89,7 $, vermutlich verschiedene Kontrakte).",
    "nsrc": 2,
    "verified": true
   },
   {
    "name": "US-Rendite 10 J.",
-   "value": "≈ 5,0 %",
+   "value": "≈ 4,95 %",
    "change": null,
-   "note": "Di-Schluss unverändert (Yahoo 5,004 %, Marktbericht 5,00 %). Laut CME FedWatch wird heute eine Zinserhöhung um 0,25 Prozentpunkte weithin erwartet.",
-   "nsrc": 2,
+   "note": "Do früh (ABC 4,94 %, Bloomberg/Trading Economics 4,95 %), wieder unter 5 %. Am Mi nach dem Fed-Entscheid gefallen (genauer Schlusswert in den Quellen widersprüchlich, daher nicht angezeigt).",
+   "nsrc": 3,
    "verified": true
   }
  ],
@@ -76,10 +76,10 @@
    "ticker": "CSPX",
    "type": "ETF",
    "signal": "halten",
-   "price": "779,31 $",
-   "change": -0.07,
-   "note": "Di-Schluss London (Yahoo, FT, stockanalysis übereinstimmend; Chart zeigt evtl. noch Mo). London schließt vor dem US-Handelsende, daher kaum Plus trotz S&P +0,5 %. Kurs 1,9 % unter dem 200-Tage-Schnitt (≈ 795 $, Linie für den langfristigen Trend).",
-   "next": "Mi 9.12. Fed-Zinsentscheid (20:00 Uhr); Do 10.12. US-Inflation",
+   "price": "784,60 $",
+   "change": 0.68,
+   "note": "Mi-Schluss London (Yahoo, FT, stockanalysis übereinstimmend; Chart zeigt evtl. noch Di). London schließt vor der Wall Street, daher +0,7 % trotz flachem S&P. Kurs 1,3 % unter dem 200-Tage-Schnitt (≈ 795 $, Linie für den langfristigen Trend). US-Futures heute früh ≈ −0,7 %.",
+   "next": "Do 10.12. US-Inflation (14:30 Uhr); Do 17.12. EZB",
    "nsrc": 3,
    "verified": true
   },
@@ -88,11 +88,11 @@
    "ticker": "AMD",
    "type": "Aktie",
    "signal": "beobachten",
-   "price": "418,96 $",
-   "change": -2.27,
-   "note": "Di −2,3 %, dritter Verlusttag (Fr −8 %, Mo −5 %) im Chip-Ausverkauf. Nach Börsenschluss neue Führung gemeldet (Pressemitteilung + 2 Quellen): Mark Papermaster wird President und Technikchef, Rechenzentrums-Chef Forrest Norrod geht 2027 in Ruhestand, Lisa Su bleibt Chefin. Kurs 5,4 % unter dem 200-Tage-Schnitt; Gewinnschätzung in 90 Tagen aber +14,9 %, Ø-Kursziel 646,82 $ (+54,4 %).",
-   "next": "Heute: Broadcom-Zahlen nach US-Schluss, Nvidia-Quartalsbericht fällig; Zahlen 2.2.2027 (voraussichtlich)",
-   "nsrc": 2,
+   "price": "437,85 $",
+   "change": 4.51,
+   "note": "Mi +4,5 % nach drei Verlusttagen – ohne eigene Firmennachricht, mit der Chip-Erholung (Micron +11 %, Chip-Index +3,3 %). Broadcom meldete nach US-Schluss starke KI-Zahlen. Neue Führung bestätigt (SEC-Meldung + 3 Quellen): Mark Papermaster wird President. Kurs 1,3 % unter dem 200-Tage-Schnitt; MACD (Trend-Indikator) hat nach oben gedreht. Gewinnschätzung in 90 Tagen +13,6 %, Ø-Kursziel 646,82 $ (+47,7 %).",
+   "next": "Zahlen 2.2.2027 (voraussichtlich)",
+   "nsrc": 3,
    "verified": true
   },
   {
@@ -100,10 +100,10 @@
    "ticker": "GOOGL",
    "type": "Aktie",
    "signal": "beobachten",
-   "price": "284,55 $",
-   "change": -1.11,
-   "note": "Di −1,1 %. Drohnen-Tochter Wing baut mit DoorDash die Lieferung 2027 auf 7 weitere US-Städte aus; der Supreme Court nahm eine Klage von Google und Intel gegen eine Patentamts-Regel nicht an (je ≥3 Quellen, beides kaum kursrelevant). Kurs 15 % unter dem 200-Tage-Schnitt; Analysten senkten die Gewinnschätzung zuletzt öfter (33×) als sie sie anhoben (13×), Veränderung nur −0,4 %.",
-   "next": "Mo 14.12. Auszahlung Dividende; Zahlen 3.2.2027 (voraussichtlich)",
+   "price": "282,54 $",
+   "change": -0.71,
+   "note": "Mi −0,7 %, zusammen mit anderen großen Tech-Werten. Google startet weltweit schrittweise den „Gemini agent“ für Firmenkunden in Workspace (Google-Blog + 2 Quellen; kaum kursrelevant). Kurs 15,8 % unter dem 200-Tage-Schnitt; Analysten senkten die Gewinnschätzung zuletzt öfter (33×) als sie sie anhoben (13×), Veränderung nur −0,4 %.",
+   "next": "Mo 14.12. Auszahlung Dividende 0,22 $; Zahlen 3.2.2027 (voraussichtlich)",
    "nsrc": 2,
    "verified": true
   },
@@ -112,11 +112,11 @@
    "ticker": "CAT",
    "type": "Aktie",
    "signal": "beobachten",
-   "price": "563,40 $",
-   "change": -0.05,
-   "note": "Di unverändert nach −3,9 % am Mo; keine wichtigen Nachrichten gefunden. Kurs hält knapp die Unterstützung bei 557 $, liegt aber 29 % unter dem 200-Tage-Schnitt. Direktor James Fish kaufte am 2.11. Aktien für ≈ 0,62 Mio. $; Gewinnschätzungen leicht gesenkt (−0,3 % in 30 Tagen).",
-   "next": "Zahlen Ende Jan./Anfang Feb. 2027 (Kalender widersprüchlich: 28.1. bzw. 2.2.)",
-   "nsrc": 2,
+   "price": "574,87 $",
+   "change": 2.04,
+   "note": "Mi +2,0 %; ein konkreter Auslöser ist nicht bestätigt. Kurs über der Unterstützung bei ≈ 554 $, aber 27,5 % unter dem 200-Tage-Schnitt. Jefferies bestätigte Anfang Dezember die Kaufempfehlung (Ziel 785 $). Direktor James Fish kaufte am 2.11. Aktien für ≈ 0,62 Mio. $; Gewinnschätzungen leicht gesenkt (−0,3 % in 30 Tagen).",
+   "next": "Zahlen Ende Jan./Anfang Feb. 2027 (voraussichtlich, Kalender uneinheitlich)",
+   "nsrc": 3,
    "verified": true
   },
   {
@@ -124,10 +124,10 @@
    "ticker": "WMT",
    "type": "Aktie",
    "signal": "halten",
-   "price": "126,31 $",
-   "change": 0.47,
-   "note": "Di +0,5 %. Fiserv startet bei Walmart „Pay by Bank“ – Zahlung direkt vom Bankkonto in App und Online-Shop (Fiserv-Meldung + 2 Quellen). Ein Börsengang der Indien-Tochter PhonePe Anfang 2027 wird berichtet, ist aber nicht offiziell bestätigt. Kurs 6,1 % über dem 200-Tage-Schnitt, knapp unter dem Widerstand bei 127 $.",
-   "next": "Fr 11.12. Ex-Tag Dividende 0,2475 $; Zahlen 18.2.2027",
+   "price": "126,22 $",
+   "change": -0.07,
+   "note": "Mi unverändert; keine wichtigen Nachrichten gefunden. Morgen ist Ex-Tag der Dividende (0,2475 $ je Aktie, Auszahlung 4.1.) – der Kurs fällt dann rechnerisch um diesen Betrag. Kurs 6,1 % über dem 200-Tage-Schnitt, knapp unter dem Widerstand bei ≈ 127 $; Gewinnschätzungen stabil.",
+   "next": "Fr 11.12. Ex-Tag Dividende 0,2475 $; Zahlen 18.2.2027 (voraussichtlich)",
    "nsrc": 2,
    "verified": true
   },
@@ -136,10 +136,10 @@
    "ticker": "COPX",
    "type": "ETF",
    "signal": "beobachten",
-   "price": "49,51 $",
-   "change": 0.69,
-   "note": "Di-Schluss London (Yahoo, FT, stockanalysis übereinstimmend). Kupfer am Di etwas fester, Berichte nennen knappes Angebot in China. Kurs 22 % unter dem 200-Tage-Schnitt (≈ 63 $).",
-   "next": "Mi 9.12. Fed",
+   "price": "49,78 $",
+   "change": 0.54,
+   "note": "Mi-Schluss London (Yahoo 49,775 $, FT 49,78 $, stockanalysis, Google). Kupfer gab nach der Fed leicht nach (festerer Dollar, nur 1 Quelle). Kurs 21 % unter dem 200-Tage-Schnitt (≈ 63 $).",
+   "next": "Keine Termine",
    "nsrc": 3,
    "verified": true
   },
@@ -148,10 +148,10 @@
    "ticker": "ABBV",
    "type": "Aktie",
    "signal": "halten",
-   "price": "290,91 $",
-   "change": 0.53,
-   "note": "Di +0,5 %. Neue Lizenz von Halozyme (Pressemitteilungen, 3 Quellen): AbbVie darf deren Technik nutzen, um Immunologie-Mittel unter die Haut zu spritzen statt per Infusion. Dämpfer vom 4.12.: Der US-Zulassungsantrag für Epcoritamab (Lymphdrüsenkrebs) verzögert sich nach FDA-Rückmeldung. Kurs 18 % über dem 200-Tage-Schnitt; Gewinnschätzungen stabil (+0,3 % in 30 Tagen).",
-   "next": "12.–15.12. Blutkrebs-Kongress ASH; Zahlen 3.2.2027 (voraussichtlich)",
+   "price": "291,54 $",
+   "change": 0.22,
+   "note": "Mi +0,2 %; keine neuen wichtigen Nachrichten. Ab Sa zeigt AbbVie auf dem Blutkrebs-Kongress ASH neue Daten, u. a. Mo 14.12. die Hauptergebnisse einer Phase-3-Studie (letzte Teststufe vor Zulassung) zu Epcoritamab (AbbVie-Mitteilung). Kurs 18,4 % über dem 200-Tage-Schnitt, nahe dem Widerstand bei ≈ 303 $.",
+   "next": "12.–15.12. ASH-Kongress; Zahlen 3.2.2027 (voraussichtlich)",
    "nsrc": 2,
    "verified": true
   },
@@ -160,11 +160,11 @@
    "ticker": "CAKE",
    "type": "Aktie",
    "signal": "beobachten",
-   "price": "101,11 $",
-   "change": -3.25,
-   "note": "Di −3,3 % nach −3,7 % am Mo; keine wichtigen Nachrichten gefunden. Ø-Kursziel (106,93 $) nur 5,8 % über dem Kurs, nur 21 % der Analysten raten zum Kauf; RSI 38 (Stärke-Index, unter 30 gilt als überverkauft), MACD (Trendfolge-Indikator) negativ. Gewinnschätzungen in 90 Tagen +5,5 %.",
+   "price": "101,93 $",
+   "change": 0.81,
+   "note": "Mi +0,8 % nach zwei Verlusttagen; keine wichtigen Nachrichten gefunden. Ø-Kursziel (106,93 $) nur 4,9 % über dem Kurs, nur 21 % der Analysten raten zum Kauf; RSI 39 (Stärke-Index, unter 30 gilt als überverkauft), MACD negativ. Gewinnschätzungen in 90 Tagen +5,5 %.",
    "next": "Zahlen 17.2.2027 (voraussichtlich)",
-   "nsrc": 2,
+   "nsrc": 3,
    "verified": true
   },
   {
@@ -172,11 +172,11 @@
    "ticker": "AMZN",
    "type": "Aktie",
    "signal": "halten",
-   "price": "259,43 $",
-   "change": 1.63,
-   "note": "Di +1,6 %. Seit Mo: Stifel startet mit „Kaufen“ und Kursziel 325 $ (+25,3 % zum Kurs), Grund: schnelleres Wachstum der Cloud AWS (≥3 Quellen). Gegenwind: Die EU stuft AWS als „Torwächter“ nach dem Digital Markets Act ein (strengere Regeln, 6 Monate Frist); AWS will klagen (≥3 Quellen). Kurs 4,6 % über dem 200-Tage-Schnitt.",
+   "price": "257,55 $",
+   "change": -0.72,
+   "note": "Mi −0,7 % mit anderen großen Tech-Werten; keine neue Nachricht. Bleibt Thema: Die EU stuft AWS als „Torwächter“ nach dem Digital Markets Act ein (EU-Kommission + mehrere Quellen); AWS hatte die Pläne zuvor kritisiert. Kurs 3,8 % über dem 200-Tage-Schnitt, über der Unterstützung bei ≈ 249 $; Ø-Kursziel 326,65 $ (+26,8 %).",
    "next": "Zahlen 4.2.2027 (voraussichtlich)",
-   "nsrc": 3,
+   "nsrc": 2,
    "verified": true
   },
   {
@@ -184,9 +184,9 @@
    "ticker": "NUCL",
    "type": "ETF",
    "signal": "beobachten",
-   "price": "37,93 $",
-   "change": -0.11,
-   "note": "Di-Schluss London (Yahoo 37,925 $, FT/stockanalysis 37,93 $). Keine wichtigen Nachrichten gefunden. Kurs 29 % unter dem 200-Tage-Schnitt (≈ 53 $).",
+   "price": "38,69 $",
+   "change": 2.02,
+   "note": "Mi-Schluss London (Yahoo, FT, stockanalysis, Google). Keine wichtigen Nachrichten gefunden. Kurs 27 % unter dem 200-Tage-Schnitt (≈ 53 $).",
    "next": "Keine Termine",
    "nsrc": 3,
    "verified": true
@@ -196,10 +196,10 @@
    "ticker": "1810.HK",
    "type": "Aktie",
    "signal": "vorsicht",
-   "price": "24,96 HKD",
-   "change": 3.14,
-   "note": "Di-Schluss Hongkong +3,1 % (Yahoo/Tencent/stockanalysis). Mi läuft der Handel noch (zuletzt ≈ 24,90 HKD). Das neue Smartphone Xiaomi 18 wird am Do 10.12. vorgestellt (≥3 Quellen). Xiaomi kauft eigene Aktien zurück (zuletzt 3.12.: 4 Mio. Aktien für ≈ 98 Mio. HKD). Gewinnschätzung in 30 Tagen −6,4 %; Kurs 12 % unter dem 200-Tage-Schnitt.",
-   "next": "Do 10.12. Vorstellung Xiaomi 18 (12:00 Uhr MEZ); Zahlen März 2027 (voraussichtlich)",
+   "price": "24,66 HKD",
+   "change": -1.2,
+   "note": "Mi-Schluss Hongkong −1,2 % (Yahoo, stockanalysis, FT, Google); heute zuletzt ≈ 24,42 HKD. Heute 12:00 Uhr wird das Xiaomi 18 vorgestellt. Xiaomi-Präsident Lu Weibing: Speicherchips werden weiter teurer, Handys auch (2 Quellen). Elektroautos: im November laut Branchenverband CPCA 51.254 verkauft, ein Monatsrekord (3 Quellen). Gewinnschätzung in 30 Tagen −6,4 %; Kurs 13 % unter dem 200-Tage-Schnitt.",
+   "next": "Do 10.12. Vorstellung Xiaomi 18 (12:00 Uhr); Zahlen März 2027 (voraussichtlich)",
    "nsrc": 3,
    "verified": true
   },
@@ -208,9 +208,9 @@
    "ticker": "WQTM",
    "type": "ETF",
    "signal": "beobachten",
-   "price": "30,01 $",
-   "change": -1.61,
-   "note": "Di-Schluss London (Yahoo, FT, stockanalysis übereinstimmend). Keine fondsspezifischen Nachrichten; Großbritannien vergab am Wochenende Quanten-Aufträge u. a. an IonQ und Rigetti. Kurs 16 % unter dem 200-Tage-Schnitt (≈ 35,6 $); schwankt stark.",
+   "price": "30,87 $",
+   "change": 2.87,
+   "note": "Mi-Schluss London (Yahoo, FT, stockanalysis, Google). Quantenwerte fester, z. B. IonQ +3,6 % (2 Quellen); keine fondsspezifischen Nachrichten. Kurs 13 % unter dem 200-Tage-Schnitt (≈ 35,6 $); schwankt stark.",
    "next": "Keine Termine",
    "nsrc": 3,
    "verified": true
@@ -220,265 +220,220 @@
    "ticker": "TTWO",
    "type": "Aktie",
    "signal": "halten",
-   "price": "237,24 $",
-   "change": 2.25,
-   "note": "Di +2,3 %; ein klarer Auslöser ist nicht bestätigt. Bei den Game Awards am Do 10.12. führt GTA VI mit 8 Nominierungen (die meisten aller Spiele), u. a. „Spiel des Jahres“ (2 Quellen). Gewinnschätzungen in 30 Tagen +14,3 %; Kurs 7,8 % über dem 200-Tage-Schnitt, Ø-Kursziel 288,68 $ (+21,7 %).",
-   "next": "Do 10.12. Game Awards; Zahlen Anfang Feb. 2027 (voraussichtlich)",
+   "price": "240,51 $",
+   "change": 1.38,
+   "note": "Mi +1,4 %. Die Ratingagentur Moody's stufte die Kreditwürdigkeit am 7.12. auf Baa1 hoch, Grund: Rekordstart von GTA VI (2 Quellen). Heute Nacht (01:30 Uhr) Game Awards: GTA VI hat 8 Nominierungen, u. a. „Spiel des Jahres“. Gewinnschätzungen in 30 Tagen +14,3 %; Kurs 9,1 % über dem 200-Tage-Schnitt, Ø-Kursziel 288,68 $ (+20,0 %).",
+   "next": "Fr 11.12. 01:30 Uhr Game Awards; Zahlen 9.2.2027 (voraussichtlich)",
    "nsrc": 2,
    "verified": true
   }
  ],
  "news": [
   {
-   "title": "Fed entscheidet heute – Zinserhöhung erwartet",
-   "text": "Die US-Notenbank verkündet um 20:00 Uhr MEZ ihren Zinsentscheid; laut CME FedWatch wird eine Erhöhung um 0,25 Prozentpunkte weithin erwartet (bisher 3,75–4,00 %). Wichtig sind die Zinsprognosen für 2027 und die Pressekonferenz von Fed-Chef Kevin Warsh. Höhere Zinsen belasten tendenziell teure Tech-Aktien.",
+   "title": "Fed erhöht Leitzins auf 4,00–4,25 %",
+   "text": "Die US-Notenbank hat den Leitzins um 0,25 Prozentpunkte angehoben – die zweite Erhöhung 2026, einstimmig. Die Prognosen der Notenbanker deuten auf zwei weitere Erhöhungen 2027. Fed-Chef Kevin Warsh sieht die Inflation nicht als sich verschlechternd. Die Börsen erholten sich nach einem kurzen Rutsch.",
    "tags": [
     "USA",
-    "Zinsen",
-    "Depot"
-   ]
-  },
-  {
-   "title": "Nvidia: Quartalsbericht muss bis heute kommen",
-   "text": "Nvidia hatte den Quartalsbericht (10-Q) verschoben und Schwächen der internen Kontrollen eingeräumt – Hintergrund ist eine Untersuchung des Verwaltungsrats zu Chef Jensen Huang. Die Fünf-Tage-Nachfrist endet heute. Die Aktie fiel am Di zum fünften Mal in Folge (−0,8 %) und belastet Chipwerte wie AMD.",
-   "tags": [
-    "USA",
-    "Tech",
-    "Depot"
-   ]
-  },
-  {
-   "title": "Software statt Chips: Microsoft +4 %",
-   "text": "Am Dienstag flossen Gelder in Software- und Sicherheitsaktien: Microsoft +4 %, Fortinet +9,6 %, Cisco +5,8 %, der Chip-Index SOX dagegen −0,7 %. Tesla verlor nach einer Herabstufung durch BNP Paribas weitere 0,9 %.",
-   "tags": [
-    "USA",
-    "Tech"
-   ]
-  },
-  {
-   "title": "Broadcom legt heute Zahlen vor",
-   "text": "Der KI-Chipkonzern berichtet nach US-Börsenschluss über das 4. Geschäftsquartal (Unternehmensangabe: Prognose ≈ 34,8 Mrd. $ Umsatz). Das Ergebnis gilt als Stimmungstest für die gesamte KI-Chipbranche – auch für AMD.",
-   "tags": [
-    "USA",
-    "Tech",
-    "Depot"
-   ]
-  },
-  {
-   "title": "EU stuft Amazon- und Microsoft-Cloud als „Torwächter“ ein",
-   "text": "Erstmals fallen Cloud-Dienste unter den Digital Markets Act: AWS und Microsoft Azure müssen binnen 6 Monaten strengere Wettbewerbsregeln umsetzen. AWS nennt die Entscheidung falsch und will vor EU-Gerichten klagen.",
-   "tags": [
-    "Europa",
-    "Tech",
-    "Depot"
-   ]
-  },
-  {
-   "title": "Neuseeland erhöht Leitzins auf 3 %",
-   "text": "Die Notenbank Neuseelands hob den Leitzins heute um 0,25 Prozentpunkte an und signalisierte weitere Erhöhungen – ein weiteres Zeichen, dass weltweit wieder gegen Inflation gestrafft wird. Asiens Börsen gaben heute früh rund 1 % nach.",
-   "tags": [
-    "Welt",
     "Zinsen"
+   ]
+  },
+  {
+   "title": "Broadcom: KI-Umsatz mehr als verdreifacht",
+   "text": "Broadcom meldete nach US-Schluss einen Quartalsumsatz von 35,44 Mrd. $ (+97 %) – mehr als erwartet; der Umsatz mit KI-Chips stieg um 245 % auf 22,3 Mrd. $. Die Prognose fürs nächste Quartal (≈ 38,7 Mrd. $) liegt klar über den Erwartungen; die Aktie stieg nachbörslich. Wichtig für den ganzen Chipsektor, auch AMD.",
+   "tags": [
+    "USA",
+    "Chips",
+    "AMD"
+   ]
+  },
+  {
+   "title": "Nvidia reicht verspäteten Quartalsbericht ein",
+   "text": "Nvidia hat den überfälligen Quartalsbericht bei der Börsenaufsicht eingereicht. Darin: Schwächen in den internen Kontrollen, Untersuchungen von SEC, Justizministerium und Handelsministerium. Chef Jensen Huang bekommt nur noch 1 $ Gehalt und verliert Aktien im Wert von ≈ 189 Mio. $. Die Aktie stieg am Mi um 2,3 %.",
+   "tags": [
+    "USA",
+    "Chips"
+   ]
+  },
+  {
+   "title": "Micron +11 %: Rückkäufe wieder erlaubt",
+   "text": "Der Speicherchip-Hersteller Micron sprang um rund 11 %, weil eine Sperre für Aktienrückkäufe aus dem CHIPS-Förderprogramm ausgelaufen ist. Das zog den ganzen Chipsektor mit nach oben.",
+   "tags": [
+    "USA",
+    "Chips"
+   ]
+  },
+  {
+   "title": "Adobe: gute Zahlen, schwacher Ausblick",
+   "text": "Adobe übertraf mit dem Quartal die Erwartungen, der Umsatzausblick für 2027 (27,9–28,1 Mrd. $) liegt aber unter den Erwartungen von ≈ 29 Mrd. $. Die Aktie fiel nachbörslich um rund 6 %.",
+   "tags": [
+    "USA",
+    "Software"
+   ]
+  },
+  {
+   "title": "DAX knapp unter 26.000",
+   "text": "Der DAX stieg am Mittwoch um 0,8 % auf 25.975 Punkte und lag zeitweise über 26.000. Heute früh deuten die US-Futures auf einen schwächeren Start, alle warten auf die US-Inflationsdaten um 14:30 Uhr.",
+   "tags": [
+    "Europa"
    ]
   }
  ],
  "radar": {
   "chance": [
    {
-    "ticker": "AMZN",
-    "name": "Amazon",
-    "why": "Im Depot: Stifel (seit Mo „Kaufen“, Ziel 325 $) und TD Cowen nennt Amazon Top-Wert 2027; Kurs über dem 200-Tage-Schnitt, stieg Di gegen den Chip-Trend.",
-    "risk": "EU-Regeln für AWS; KI-Ausgaben der Tech-Konzerne stehen unter Beobachtung.",
-    "strength": "mittel"
-   },
-   {
-    "ticker": "MA",
-    "name": "Mastercard",
-    "why": "Chance der Woche (Finanzen): Dividende +15 %, Rückkauf über 16 Mrd. $; Kurs über dem 200-Tage-Schnitt, Ø-Kursziel 731,58 $ (+8,0 %).",
-    "risk": "RSI 65 – schon recht gut gelaufen; Gebührenprüfungen in GB/USA.",
+    "ticker": "AMD",
+    "name": "AMD",
+    "why": "Im Depot: Chip-Erholung (+4,5 % am Mi), Broadcom bestätigt starke KI-Nachfrage; MACD hat nach oben gedreht, Gewinnschätzungen in 90 Tagen +13,6 %.",
+    "risk": "Kurs noch knapp unter dem 200-Tage-Schnitt; heute früh fallen die Nasdaq-Futures, Chipwerte schwanken stark.",
     "strength": "mittel"
    },
    {
     "ticker": "ANET",
     "name": "Arista Networks",
-    "why": "Chance der Woche (Technologie): starke Prognose 2027, Di +1,3 %; Ø-Kursziel 249,30 $ (+28,8 %).",
-    "risk": "Schwankt mit dem KI-Handel; Broadcom- und Nvidia-Nachrichten heute können stark bewegen.",
+    "why": "Chance der Woche (Technologie): Netzwerktechnik für KI-Rechenzentren; Broadcom-Zahlen stützen das KI-Thema. Kurs 13,7 % über dem 200-Tage-Schnitt, Ø-Kursziel 249,30 $ (+27,8 %).",
+    "risk": "Schwankt mit dem KI-Handel; hohe Insider-Verkäufe (oft geplant).",
+    "strength": "mittel"
+   },
+   {
+    "ticker": "MA",
+    "name": "Mastercard",
+    "why": "Chance der Woche (Finanzen): Dividende +15 %, großes Rückkaufprogramm; Kurs 22 % über dem 200-Tage-Schnitt, Ø-Kursziel 731,58 $ (+8,1 %).",
+    "risk": "Steigende Zinsen und RSI 64 – schon gut gelaufen, wenig Luft bis zum Kursziel.",
     "strength": "mittel"
    }
   ],
   "vorsicht": [
    {
-    "ticker": "AMD",
-    "name": "AMD",
-    "why": "Im Depot: drei Verlusttage in Folge, Kurs unter dem 200-Tage-Schnitt, MACD hat nach unten gedreht.",
-    "risk": "Heute Fed, Broadcom und Nvidia-Bericht – starke Bewegung in beide Richtungen möglich; Fundamentaldaten (steigende Schätzungen) bleiben gut.",
+    "ticker": "1810.HK",
+    "name": "Xiaomi",
+    "why": "Im Depot: Analysten senken die Gewinnschätzungen (−6,4 % in 30 Tagen), steigende Speicherpreise drücken die Handy-Marge; Kurs unter dem 200-Tage-Schnitt.",
+    "risk": "Starke Nachfrage nach Xiaomi 18 oder weitere Rückkäufe könnten den Kurs stützen.",
     "strength": "mittel"
    },
    {
     "ticker": "CAKE",
     "name": "Cheesecake Factory",
-    "why": "Im Depot: zwei Tage −3,7 % und −3,3 % ohne Nachricht; nur 21 % Kaufempfehlungen, Kurs nahe Ø-Kursziel.",
-    "risk": "Nächste Unterstützung erst bei ≈ 97,55 $, danach ≈ 87,90 $.",
+    "why": "Im Depot: nur 21 % Kaufempfehlungen, Kurs nahe Ø-Kursziel, MACD negativ.",
+    "risk": "Nächste Unterstützung bei ≈ 97,55 $, danach ≈ 87,90 $.",
     "strength": "mittel"
    }
   ]
  },
  "calendar": [
   {
-   "date": "Mi 9.12.",
-   "text": "Fed-Zinsentscheid (20:00 Uhr MEZ, Erhöhung um 0,25 Prozentpunkte erwartet); Nvidia-Quartalsbericht (Frist endet); Broadcom-Zahlen nach US-Börsenschluss",
-   "mine": true
-  },
-  {
    "date": "Do 10.12.",
-   "text": "USA: Verbraucherpreise November (14:30 Uhr MEZ); Xiaomi stellt das Xiaomi 18 vor (12:00 Uhr MEZ); Game Awards mit GTA VI (Take-Two)",
+   "text": "USA: Verbraucherpreise November (14:30 Uhr); Xiaomi stellt das Xiaomi 18 vor (12:00 Uhr); Costco-Zahlen nach US-Schluss (voraussichtlich)",
    "mine": true
   },
   {
    "date": "Fr 11.12.",
-   "text": "Walmart: Ex-Tag Dividende 0,2475 $",
+   "text": "Walmart: Ex-Tag Dividende 0,2475 $; Game Awards mit GTA VI (01:30 Uhr, Take-Two)",
    "mine": true
   },
   {
    "date": "12.–15.12.",
-   "text": "Blutkrebs-Kongress ASH: AbbVie präsentiert neue Daten (u. a. Epcoritamab-Studie)",
+   "text": "Blutkrebs-Kongress ASH: AbbVie zeigt neue Daten (Mo 14.12. Phase-3-Studie zu Epcoritamab)",
    "mine": true
   },
   {
    "date": "Mo 14.12.",
-   "text": "Alphabet zahlt Dividende aus; Oracle legt nach US-Börsenschluss Zahlen vor",
+   "text": "Alphabet zahlt Dividende aus (0,22 $); Oracle-Zahlen nach US-Schluss",
    "mine": true
   },
   {
    "date": "Do 17.12.",
-   "text": "EZB-Zinsentscheid",
+   "text": "EZB-Zinsentscheid (14:15 Uhr; Bundesbank-Chef Nagel hält eine Erhöhung für sehr wahrscheinlich); Micron-Zahlen",
    "mine": false
   }
  ],
  "sources": [
   {
-   "title": "SRN/Reuters: Wall Street schließt höher vor Fed (08.12.)",
-   "url": "https://srnnews.com/wall-st-futures-edge-up-as-ai-firms-recover-fed-in-focus/"
+   "title": "Federal Reserve: Pressemitteilung Zinsentscheid 9.12.2026",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
   },
   {
-   "title": "Yahoo Finance Live: Börse Di 8.12.",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html"
+   "title": "CNBC: Fed rate decision December 2026",
+   "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html"
   },
   {
-   "title": "Marktzusammenfassung Di 8.12. (vistapglobal)",
-   "url": "https://vistapglobal.com/wall-street-closes-higher-as-tech-rebounds-ahead-of-wednesdays-fed-decision-daily-market-summary-for-tuesday-december-8-2026-amzn-ant-bug-eprx-gs-googl-modd-nvda-okta-panw-sail-ser/"
+   "title": "CNBC: Stock market today 9.12.2026",
+   "url": "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html"
   },
   {
-   "title": "ad-hoc-news: DAX schließt 0,16 % tiefer",
-   "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/dax-schliesst-0-16-prozent-tiefer-vor-us-zinsentscheidung/70658223"
+   "title": "AP: How major US stock indexes fared 9.12.2026",
+   "url": "https://krmg.com/2026/12/09/how-major-us-stock-indexes-fared-wednesday-12-9-2026/"
   },
   {
-   "title": "aktiencheck: DAX-Tagesbilanz 25.758,99",
-   "url": "https://aktiencheck.de/artikel/dax-tagesbilanz-2575899-punkte-vor-der-fed-hsbc-nennt-25029-als-schwelle-zum"
+   "title": "dpa-AFX (ariva): Aktien Frankfurt Schluss",
+   "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-dax-vor-us-zinsentscheid-12236213"
   },
   {
-   "title": "Asien-Börsen fallen vor Fed (09.12.)",
-   "url": "https://wisevoter.com/world/2026/12/09/asian-stocks-fall-ahead-fed-december-decision"
+   "title": "Bloomberg (swissinfo): US stock futures decline",
+   "url": "https://www.swissinfo.ch/eng/us-stock-futures-decline,-treasuries-extend-gains:-markets-wrap/92516573"
   },
   {
-   "title": "Trading Economics: Öl",
-   "url": "https://tradingeconomics.com/commodity/brent-crude-oil"
+   "title": "ABC: Markets blog 10.12.2026",
+   "url": "https://abc.net.au/news/2026-12-10/live-updates-markets-blog-december-10/107481258"
   },
   {
-   "title": "stockanalysis: Nvidia verschiebt 10-Q",
-   "url": "https://stockanalysis.com/news/nvidia-delays-10-q-material-weaknesses"
+   "title": "CNBC: Gold",
+   "url": "https://www.cnbc.com/2026/12/10/gold-platinum-metals-federal-reserve.html"
   },
   {
-   "title": "Bloomberg Tax: Nvidia delays SEC report",
-   "url": "https://news.bloombergtax.com/financial-accounting/nvidia-to-delay-sec-report-in-wake-of-jensen-huang-scandal"
+   "title": "CNBC: Broadcom Q4 2026",
+   "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html"
   },
   {
-   "title": "Broadcom: Termin Q4-Zahlen 9.12.2026",
-   "url": "https://investingnews.com/broadcom-inc-to-announce-fourth-quarter-and-fiscal-year-2026-financial-results-on-wednesday-december-9-2026/"
+   "title": "Investing.com: Nvidia files delayed quarterly report",
+   "url": "https://www.investing.com/news/stock-market-news/nvidia-shares-rise-after-it-files-its-delayed-quarterly-report-slashes-ceo-huangs-pay-5077739"
   },
   {
-   "title": "BLS: Termine Verbraucherpreise",
-   "url": "https://www.bls.gov/schedule/news_release/cpi.htm"
+   "title": "stockanalysis: Adobe Q4 FY2026",
+   "url": "https://stockanalysis.com/news/adbe-q4-fy2026-earnings-weak-outlook/"
   },
   {
-   "title": "interest.co.nz: RBNZ hebt auf 3,0 %",
-   "url": "https://www.interest.co.nz/economy/141457/rbnz-delivers-pre-christmas-25-basis-point-hike-lifting-official-cash-rate-30"
+   "title": "Motley Fool: Micron jumps",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/09/stock-market-today-dec-9-micron-jumps-as-chips-act-buyback-restriction-expires/"
   },
   {
-   "title": "Oracle: Termin Q2-Zahlen 14.12.",
-   "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Sets-the-Date-for-its-Second-Quarter-Fiscal-Year-2027-Earnings-Announcement/default.aspx"
+   "title": "Investing.com: AMD appoints Mark Papermaster as President",
+   "url": "https://www.investing.com/news/sec-filings/amd-appoints-mark-papermaster-as-president-and-cto-forrest-norrod-to-retire-93CH-5074937"
   },
   {
-   "title": "AMD: neue Führungsstruktur (Pressemitteilung)",
-   "url": "https://ir.amd.com/news-events/press-releases/detail/1309/amd-announces-executive-appointments-and-leadership-transitions-to-support-next-phase-of-growth"
+   "title": "Google Cloud Blog: Gemini agent",
+   "url": "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent"
   },
   {
-   "title": "Investing.com: AMD befördert Papermaster",
-   "url": "https://www.investing.com/news/company-news/amd-reshuffles-leadership-promotes-papermaster-to-president-and-cto-93CH-5074627"
+   "title": "EU-Kommission: Cloud-Dienste unter dem DMA",
+   "url": "https://digital-markets-act.ec.europa.eu/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act-2026-12-08_en"
   },
   {
-   "title": "Axios: Wing und DoorDash erweitern Drohnenlieferung",
-   "url": "https://axios.com/2026/12/07/doordash-drone-delivery-houston-cincinnati-detroit-kansas-city-orlando-phoenix-and-philadelphia"
+   "title": "AbbVie (PR Newswire): ASH 2026",
+   "url": "https://www.prnewswire.com/news-releases/abbvie-showcases-leadership-in-hematology-at-ash-2026-with-new-data-across-its-next-generation-blood-cancer-portfolio-302959116.html"
   },
   {
-   "title": "Reuters/BNN: Supreme Court weist Google/Intel ab",
-   "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/07/us-supreme-court-rejects-intel-google-challenge-to-us-agencys-patent-review-policy/"
+   "title": "Investing.com: Moody's upgrades Take-Two",
+   "url": "https://www.investing.com/news/stock-market-news/moodys-upgrades-taketwo-to-baa1-on-record-grand-theft-auto-vi-launch-5071526"
   },
   {
-   "title": "Fiserv: Pay by Bank für Walmart",
-   "url": "https://investors.fiserv.com/news-releases/news-release-details/fiserv-launches-real-time-pay-bank-walmart-customers"
+   "title": "Beebom: Xiaomi 18 launch date",
+   "url": "https://gadgets.beebom.com/news/xiaomi-18-launch-date-china-confirmed"
   },
   {
-   "title": "PYMNTS: Fiserv und Walmart",
-   "url": "https://www.pymnts.com/news/payment-methods/2026/fiserv-brings-real-time-pay-by-bank-to-walmart-shoppers/"
+   "title": "CnEVPost: China NEV market Nov 2026",
+   "url": "https://cnevpost.com/2026/12/09/automakers-share-china-nev-market-nov-2026/"
   },
   {
-   "title": "PharmExec: Halozyme-Lizenz an AbbVie",
-   "url": "https://www.pharmexec.com/view/halozyme-enters-global-license-collaboration-agreement-abbvie-enhanze"
+   "title": "FT Markets: CSPX",
+   "url": "https://markets.ft.com/data/etfs/tearsheet/summary?s=CSPX:LSE:USD"
   },
   {
-   "title": "AbbVie/Genmab: Epcoritamab-Zeitplan",
-   "url": "https://news.abbvie.com/2026-12-04-AbbVie-and-Genmab-Provide-Update-on-Epcoritamab-Regulatory-Timeline"
-  },
-  {
-   "title": "AbbVie: Daten auf dem ASH 2026",
-   "url": "https://news.abbvie.com/2026-12-07-AbbVie-Showcases-Leadership-in-Hematology-at-ASH-2026-With-New-Data-Across-Its-Next-Generation-Blood-Cancer-Portfolio"
-  },
-  {
-   "title": "CNBC: Stifel empfiehlt Amazon",
-   "url": "https://www.cnbc.com/2026/12/08/amazon-has-withstood-the-tech-wreckage-stifel-says-buy-it.html"
-  },
-  {
-   "title": "The Register: AWS und Azure als Torwächter",
-   "url": "https://www.theregister.com/paas-and-iaas/2026/12/08/brussels-slaps-aws-and-azure-with-cloud-gatekeeper-status/5315268"
-  },
-  {
-   "title": "RTÉ: Digital Markets Act und Cloud",
-   "url": "https://rte.ie/news/business/2026/1208/1602099-digital-markets-act"
-  },
-  {
-   "title": "AFP/Yahoo: GTA VI bei den Game Awards",
-   "url": "https://uk.finance.yahoo.com/news/runaway-hit-gta-vi-eyes-103556678.html"
-  },
-  {
-   "title": "TechNode: Xiaomi 18 am 10.12.",
-   "url": "https://technode.com/2026/12/07/xiaomi-sets-december-10-launch-for-xiaomi-18-compact-flagship/"
-  },
-  {
-   "title": "Gizmochina: Xiaomi 18 und Handypreise",
-   "url": "https://www.gizmochina.com/2026/12/07/xiaomi-18-confirmed-to-launch-this-week-official-says-phone-prices-will-keep-rising/"
-  },
-  {
-   "title": "Mining.com: Kupfer durch China-Knappheit gestützt",
-   "url": "https://mining.com/web/copper-price-claws-back-ground-on-china-supply-squeeze-import-jump"
-  },
-  {
-   "title": "FT Markets: CSPX Kurshistorie",
-   "url": "https://markets.ft.com/data/etfs/tearsheet/historical?s=CSPX:LSE:USD"
-  },
-  {
-   "title": "stockanalysis: AMD Kurshistorie",
+   "title": "stockanalysis: Kurshistorien",
    "url": "https://stockanalysis.com/stocks/amd/history/"
+  },
+  {
+   "title": "BLS: CPI-Termine",
+   "url": "https://www.bls.gov/cpi/"
   }
  ]
 }

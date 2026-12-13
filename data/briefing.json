@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-12T07:40:00+01:00",
- "updated_label": "Sa, 12.12.2026, 07:40 Uhr",
+ "updated": "2026-12-13T07:29:32+01:00",
+ "updated_label": "So, 13.12.2026, 07:29 Uhr",
  "kind": "Wochenrückblick",
- "mood": "Schwache Börsenwoche: S&P 500 −3,2 %, Dow −3,5 %, Nasdaq −2,5 %, DAX −2,3 % – belastet von der Zinserhöhung der Fed, hartnäckiger Inflation und Zweifeln an der Finanzierung von KI-Rechenzentren. Am Freitag stabilisierte sich die Wall Street leicht (Nasdaq +1,1 %), der Ölpreis fiel um fast 6 %.",
- "check_note": "Alle 13 Depot-Kurse (Fr-Schluss; ETFs London, Xiaomi Hongkong) und alle Indexstände mit 2–3 übereinstimmenden Quellen bestätigt; Gold, Bitcoin und Rendite ebenfalls doppelt belegt. Der unabhängige Faktencheck bestätigte rund 50 Angaben (Kurse, Wochenwerte, Nachrichten, Termine); eine nur einfach belegte Kursziel-Angabe zu Take-Two wurde entfernt. Ein Bericht, JPMorgan habe am Fr Amazon zum Top-Wert gekürt, stammte aus November und wurde weggelassen.",
+ "mood": "Nach einer schwachen Börsenwoche (S&P 500 −3,2 %, DAX −2,3 %) startet die neue Woche mit vielen Prüfsteinen: Oracle (Mo) und Micron (Do) zeigen, ob das Geld für KI weiter fließt, am Do entscheiden EZB und Bank of England über die Zinsen. Bitcoin erholt sich am Wochenende leicht auf ≈ 48.500 $.",
+ "check_note": "Alle 13 Depot-Kurse (Fr-Schluss), alle Indexstände und Wochenwerte, Bitcoin, Gold, Öl und Rendite mit 2–3 übereinstimmenden Quellen bestätigt. Der unabhängige Faktencheck bestätigte rund 95 Angaben inkl. aller Chancen der Woche; korrigiert wurden u. a. eine Cisco-Angabe (Umsatz statt Aufträge) und eine nur einfach belegte Caterpillar-Schätzung, unbelegte Zahlentermine sind jetzt als „voraussichtlich“ markiert.",
  "markets": [
   {
    "name": "S&P 500",
@@ -39,9 +39,9 @@
   },
   {
    "name": "Bitcoin",
-   "value": "≈ 47.600 $",
+   "value": "≈ 48.500 $",
    "change": null,
-   "note": "Sa früh (Coinbase 47.604 $, Kraken 47.581 $, Yahoo 47.600 $); seit Mitte November klar unter 50.000 $.",
+   "note": "So früh (Coinbase 48.511,83 $, Kraken 48.513,90 $, Yahoo 48.515,98 $); leicht erholt, am 5.12. war er kurz unter 41.000 $ gefallen.",
    "nsrc": 3,
    "verified": true
   },
@@ -49,7 +49,7 @@
    "name": "Gold",
    "value": "≈ 3.745 $",
    "change": null,
-   "note": "Fr-Schluss Terminkontrakt (Yahoo 3.743,70 $, Vistap 3.747,70 $), kaum verändert; der Ausblick auf weitere Zinserhöhungen bremst.",
+   "note": "Fr-Schluss Terminkontrakt Februar (Yahoo 3.743,70 $, closinglook); der Kassapreis (sofortige Lieferung) lag bei ≈ 3.727 $. Weitere Zinserhöhungen bremsen.",
    "nsrc": 2,
    "verified": true
   },
@@ -65,7 +65,7 @@
    "name": "US-Rendite 10 J.",
    "value": "4,88 %",
    "change": null,
-   "note": "Fr-Schluss (Yahoo 4,883 %, Vistap 4,883 %), etwas tiefer als am Do; Anfang der Woche lag sie noch bei ≈ 5,0 %.",
+   "note": "Fr-Schluss (Yahoo 4,883 %, Eurasia Business News 4,882 %), rund 0,1 Prozentpunkte tiefer als vor einer Woche.",
    "nsrc": 2,
    "verified": true
   }
@@ -79,7 +79,7 @@
    "price": "769,57 $",
    "change": -0.16,
    "note": "Fr-Schluss London (Yahoo, stockanalysis). Woche −2,7 %. Kurs 3,2 % unter dem 200-Tage-Schnitt (≈ 795 $); breit gestreut, die Wochenverluste entsprechen etwa dem US-Markt.",
-   "next": "Di 15.12. US-Erzeugerpreise; Mi 16.12. Einzelhandelsumsätze",
+   "next": "Di 15.12. US-Erzeugerpreise; Mi 16.12. Einzelhandelsumsätze; Fr 18.12. großer Verfall",
    "nsrc": 2,
    "verified": true
   },
@@ -90,8 +90,8 @@
    "signal": "vorsicht",
    "price": "420,28 $",
    "change": 3.15,
-   "note": "Fr +3,2 % mit der Erholung der Chip-Werte, Woche aber −6,8 % nach dem Baustopp eines großen KI-Rechenzentrums (Nscale). Kurs 5,7 % unter dem 200-Tage-Schnitt, MACD (Trend-Indikator) negativ. Gewinnschätzungen stabil (−0,3 % in 30 Tagen); Ø-Kursziel 646,19 $ (+53,8 %). Micron-Zahlen am Do sind ein Test für die KI-Chip-Stimmung.",
-   "next": "Do 17.12. Micron-Zahlen (Branchensignal); Zahlen 2.2.2027 (voraussichtlich)",
+   "note": "Fr +3,2 % mit der Erholung der Chip-Werte, Woche aber −6,8 %: schon Mo/Di Verluste, am Do −6,9 % nach dem Baustopp eines großen KI-Rechenzentrums (Nscale). Kurs 5,7 % unter dem 200-Tage-Schnitt, MACD (Trend-Indikator) negativ. Gewinnschätzungen stabil (−0,3 % in 30 Tagen); Ø-Kursziel 646,19 $ (+53,8 %). Micron-Zahlen am Do sind ein Test für die KI-Chip-Stimmung.",
+   "next": "Mo 14.12. Oracle-Zahlen, Do 17.12. Micron-Zahlen (Branchensignale); Zahlen 2.2.2027 (voraussichtlich)",
    "nsrc": 2,
    "verified": true
   },
@@ -114,8 +114,8 @@
    "signal": "vorsicht",
    "price": "530,00 $",
    "change": -0.04,
-   "note": "Fr unverändert nach −7,8 % am Do; Woche −9,6 %. Auslöser war der Baustopp beim Nscale-Rechenzentrum in West Virginia, für das Caterpillar Stromaggregate liefert; eine Analyse beziffert den Auftrag auf ≈ 4 % des Auftragsbestands. Kurs 4,3 % über dem 52-Wochen-Tief (508,11 $), 33 % unter dem 200-Tage-Schnitt.",
-   "next": "Zahlen 2.2.2027 (voraussichtlich)",
+   "note": "Fr unverändert nach −7,8 % am Do; Woche −9,6 %. Auslöser war der Baustopp beim Nscale-Rechenzentrum in West Virginia, für das Caterpillar Stromaggregate liefert; Schätzungen von Analysten zum Anteil des Auftrags am Auftragsbestand reichen von ≈ 1,5 % (Baird) bis ≈ 4 % – Caterpillar selbst nennt keine Zahl. Kurs 4,3 % über dem 52-Wochen-Tief (508,11 $), 33 % unter dem 200-Tage-Schnitt.",
+   "next": "Mo 14.12. Oracle-Zahlen (Signal für Rechenzentren); Zahlen 2.2.2027",
    "nsrc": 2,
    "verified": true
   },
@@ -127,7 +127,7 @@
    "price": "124,17 $",
    "change": -0.36,
    "note": "Fr −0,4 % – darin steckt der Dividendenabschlag (Ex-Tag, 0,2475 $ je Aktie); bereinigt nur −0,2 %. Woche −2,0 %, weniger als der Markt. Kurs 4,3 % über dem 200-Tage-Schnitt; Gewinnschätzungen stabil.",
-   "next": "4.1.2027 Auszahlung Dividende; Zahlen 18.2.2027 (voraussichtlich)",
+   "next": "Dividenden-Auszahlung 4.1.2027; Zahlen 18.2.2027",
    "nsrc": 2,
    "verified": true
   },
@@ -150,9 +150,9 @@
    "signal": "halten",
    "price": "290,78 $",
    "change": -0.77,
-   "note": "Fr −0,8 %, Woche +0,4 % – eine der stabilsten Positionen. Ab heute zeigt AbbVie auf dem Blutkrebs-Kongress ASH neue Daten; Mo 14.12. Hauptergebnisse der Phase-3-Studie (letzte Teststufe vor Zulassung) EPCORE DLBCL-4 zu Epcoritamab (Pressemitteilung AbbVie). Kurs 17,8 % über dem 200-Tage-Schnitt, knapp unter dem Widerstand ≈ 303 $.",
-   "next": "12.–15.12. ASH-Kongress (Mo 14.12. Epcoritamab); Zahlen 3.2.2027 (voraussichtlich)",
-   "nsrc": 2,
+   "note": "Fr −0,8 %, Woche +0,4 % – eine der stabilsten Positionen. Neu am Sa: AbbVie und Genmab melden Phase-3-Daten (letzte Teststufe vor Zulassung) zu Epcoritamab bei Blutkrebs (DLBCL): 56–60 % weniger Risiko für Fortschreiten oder Tod als die Standardtherapie, aber mehr schwere Nebenwirkungen (tödliche Nebenwirkungen 6,9 % gegen 2,5 %); Daten zum Gesamtüberleben noch unreif. Vorstellung Mo 14.12. auf dem ASH-Kongress. Kurs knapp unter dem Widerstand ≈ 303 $.",
+   "next": "Mo 14.12. ASH-Vortrag Epcoritamab; Mi 16.12. Genmab-Forschungs-Update; Zahlen 3.2.2027 (voraussichtlich)",
+   "nsrc": 3,
    "verified": true
   },
   {
@@ -198,7 +198,7 @@
    "signal": "vorsicht",
    "price": "24,10 HKD",
    "change": -0.74,
-   "note": "Fr-Schluss Hongkong (Yahoo, stockanalysis). Woche +0,3 %, aber Kurs 14,9 % unter dem 200-Tage-Schnitt. Analysten senkten die Gewinnschätzung in 30 Tagen um 4,9 % (11 Senkungen, 3 Anhebungen). Xiaomi kauft weiter eigene Aktien zurück.",
+   "note": "Fr-Schluss Hongkong (Yahoo, stockanalysis). Woche +0,3 %, aber Kurs 14,9 % unter dem 200-Tage-Schnitt. Analysten senkten die Gewinnschätzung in 30 Tagen um 4,9 % (11 Senkungen, 3 Anhebungen).",
    "next": "Zahlen März 2027 (voraussichtlich)",
    "nsrc": 2,
    "verified": true
@@ -230,42 +230,45 @@
  ],
  "news": [
   {
-   "title": "Wall Street: Verlustwoche, Freitag leicht erholt",
-   "text": "S&P 500 Woche −3,2 %, Dow −3,5 %, Nasdaq −2,5 %. Hauptgründe: Die Fed hat am Mittwoch die Zinsen erhöht und weitere Schritte für 2027 angedeutet, die Inflation bleibt hoch, und ein gestopptes KI-Rechenzentrum (Nscale, West Virginia) schürte Zweifel an der Finanzierung des KI-Ausbaus. Am Freitag erholten sich Tech-Werte etwas (Nasdaq +1,1 %).",
+   "title": "Wochenbilanz: Wall Street und DAX im Minus",
+   "text": "S&P 500 −3,2 %, Dow −3,5 %, Nasdaq −2,5 %, DAX −2,3 %. Gründe: Die Fed hat am Mittwoch die Zinsen auf 4,00–4,25 % erhöht, die Inflation bleibt hoch, und ein gestopptes KI-Rechenzentrum (Nscale) schürte Zweifel an der Finanzierung des KI-Ausbaus. Am Freitag erholten sich Tech-Werte etwas (Nasdaq +1,1 %).",
    "tags": [
     "USA",
+    "Europa",
     "Zinsen"
    ]
   },
   {
-   "title": "Ölpreis fällt fast 6 % – Machtwechsel in Israel",
-   "text": "WTI schloss bei 77,20 $, Brent bei 84,77 $ – tiefster Stand seit August. Das US-Repräsentantenhaus stimmte knapp (213:208) für eine Resolution, die US-Militäreinsätze gegen Iran ohne Zustimmung des Kongresses stoppen soll (weitgehend symbolisch). In Israel wählte das Parlament am Do Gadi Eisenkot zum Regierungschef und löste damit Netanyahu ab.",
+   "title": "AbbVie: Positive Phase-3-Daten zu Blutkrebs-Mittel",
+   "text": "AbbVie und Partner Genmab meldeten am Samstag, dass Epcoritamab plus Lenalidomid bei wiederkehrendem Lymphdrüsenkrebs (DLBCL) das Risiko für Fortschreiten oder Tod um 56–60 % senkte (je nach Auswertungsregel); 51,4 % der Patienten hatten eine komplette Rückbildung (Standardtherapie 28,3 %). Schwere Nebenwirkungen waren häufiger, auch tödliche (6,9 % gegen 2,5 %). Vortrag am Mo auf dem ASH-Kongress.",
+   "tags": [
+    "Depot",
+    "Pharma"
+   ]
+  },
+  {
+   "title": "Ölpreis auf Tief seit August",
+   "text": "WTI schloss Fr bei 77,20 $ (−5,8 %), Brent bei 84,77 $. Gründe: Das US-Repräsentantenhaus stimmte knapp für eine Resolution gegen weitere Iran-Angriffe ohne Zustimmung des Kongresses, in Israel löste Gadi Eisenkot Netanyahu als Regierungschef ab. Für das Wochenende keine neue Ölnachricht gefunden.",
    "tags": [
     "Öl",
     "Welt"
    ]
   },
   {
-   "title": "DAX: Woche rund −2,3 %",
-   "text": "Der DAX schloss Fr bei 25.315,60 Punkten (−1,1 %), hielt sich aber knapp über der 200-Tage-Linie. Belastend waren Sorgen um hohe Schulden von KI-Firmen und die Aussicht auf weitere Zinserhöhungen von Fed und EZB. Autowerte (BMW +2,8 %) und Lufthansa (+4,5 %, billigeres Kerosin) gewannen.",
+   "title": "G20-Gipfel in Miami, Handelsfrieden mit China",
+   "text": "Mo/Di treffen sich die G20 in Florida, Gastgeber ist Trump; Chinas Präsident Xi wird erwartet. Trump sagte am 10.12., die Handelswaffenruhe mit China werde über den 10.1. hinaus verlängert – China hat das noch nicht bestätigt.",
    "tags": [
-    "Europa"
+    "Welt",
+    "Handel"
    ]
   },
   {
-   "title": "Nächste Woche: Zinsen und KI-Zahlen",
-   "text": "Mo Oracle-Zahlen, Do Micron-Zahlen – beide gelten als Test, ob das Geld für den KI-Ausbau weiter fließt (wichtig für AMD, Alphabet, Amazon, Caterpillar). Dazu US-Erzeugerpreise (Di), Einzelhandelsumsätze (Mi) und Zinsentscheide von EZB und Bank of England (Do).",
+   "title": "Woche der Notenbanken und KI-Zahlen",
+   "text": "Mo Oracle, Do Micron, Nike und Accenture, Fr Darden legen Zahlen vor. Do entscheiden EZB (erwartet: Erhöhung auf 2,75 %) und Bank of England, Fr die Bank of Japan. Dazu US-Erzeugerpreise (Di) und Einzelhandelsumsätze (Mi).",
    "tags": [
     "Termine",
-    "KI"
-   ]
-  },
-  {
-   "title": "GTA VI ist „Spiel des Jahres“",
-   "text": "Take-Twos GTA VI gewann bei den Game Awards den Hauptpreis und insgesamt acht Auszeichnungen. Die Aktie legte am Freitag 2,7 % zu, nachdem sie am Donnerstag mit dem Markt 6,1 % verloren hatte.",
-   "tags": [
-    "Depot",
-    "USA"
+    "KI",
+    "Zinsen"
    ]
   }
  ],
@@ -274,15 +277,22 @@
    {
     "ticker": "ABBV",
     "name": "AbbVie",
-    "why": "Im Depot: stabil in einer schwachen Woche (+0,4 %), Kurs 17,8 % über dem 200-Tage-Schnitt; Mo 14.12. Phase-3-Daten zu Epcoritamab auf dem ASH-Kongress.",
-    "risk": "Knapp unter dem Widerstand ≈ 303 $; enttäuschende Detaildaten könnten belasten.",
+    "why": "Im Depot: stabil in einer schwachen Woche (+0,4 %), positive Phase-3-Daten zu Epcoritamab am Sa; Kurs 17,8 % über dem 200-Tage-Schnitt.",
+    "risk": "Knapp unter dem Widerstand ≈ 303 $; mehr schwere (auch tödliche) Nebenwirkungen in der Studie könnten die Bewertung der Daten dämpfen.",
     "strength": "mittel"
    },
    {
     "ticker": "ABNB",
     "name": "Airbnb",
-    "why": "Chance der Woche (Konsum): Woche +5,1 % gegen den Markt, Kurs 22,8 % über dem 200-Tage-Schnitt, MACD positiv.",
-    "risk": "Nahe dem Widerstand ≈ 193 $; nur 64 % der Analysten raten zum Kauf.",
+    "why": "Chance der Woche (Konsum): JPMorgan und Piper Sandler stuften am 11.12. auf „Overweight“ hoch; Kurs 22,8 % über dem 200-Tage-Schnitt.",
+    "risk": "Knapp unter Widerstand 193,45 $ und 52-Wochen-Hoch 197,87 $.",
+    "strength": "mittel"
+   },
+   {
+    "ticker": "LLY",
+    "name": "Eli Lilly",
+    "why": "Chance der Woche (Gesundheit): Abnehm-Studie schlägt Zepbound, Dividende +15 %, 30-Mrd.-$-Rückkauf (07.12.).",
+    "risk": "MACD negativ, hohe Bewertung, mehr Studienabbrüche wegen Nebenwirkungen.",
     "strength": "mittel"
    }
   ],
@@ -291,7 +301,7 @@
     "ticker": "CAT",
     "name": "Caterpillar",
     "why": "Im Depot: Woche −9,6 %, nur 4,3 % über dem 52-Wochen-Tief; Rechenzentrums-Geschäft unter Beobachtung.",
-    "risk": "Der betroffene Auftrag ist laut einer Analyse nur ≈ 4 % des Auftragsbestands; Gegenbewegung möglich.",
+    "risk": "Analysten schätzen den betroffenen Auftrag auf nur ≈ 1,5–4 % des Auftragsbestands; Gegenbewegung möglich.",
     "strength": "mittel"
    },
    {
@@ -305,40 +315,40 @@
     "ticker": "1810.HK",
     "name": "Xiaomi",
     "why": "Im Depot: Gewinnschätzung in 30 Tagen −4,9 %, Kurs 14,9 % unter dem 200-Tage-Schnitt.",
-    "risk": "Laufende Aktienrückkäufe stützen den Kurs.",
+    "risk": "Analysten-Kursziele liegen über dem Kurs; eine Gegenbewegung ist möglich.",
     "strength": "mittel"
    }
   ]
  },
  "calendar": [
   {
-   "date": "12.–15.12.",
-   "text": "Blutkrebs-Kongress ASH: AbbVie zeigt neue Daten (Mo 14.12. Phase-3-Studie EPCORE DLBCL-4 zu Epcoritamab)",
+   "date": "Mo 14.12.",
+   "text": "AbbVie: Vortrag Epcoritamab-Studie auf dem ASH-Kongress; Alphabet zahlt Dividende (0,22 $); Oracle-Zahlen nach US-Börsenschluss (KI-Signal)",
    "mine": true
   },
   {
-   "date": "Mo 14.12.",
-   "text": "Alphabet zahlt Dividende aus (0,22 $); Oracle-Zahlen (KI-Signal)",
-   "mine": true
+   "date": "Mo 14.–Di 15.12.",
+   "text": "G20-Gipfel in Miami (Handel, KI)",
+   "mine": false
   },
   {
    "date": "Di 15.12.",
-   "text": "USA: Erzeugerpreise November",
+   "text": "USA: Erzeugerpreise November (14:30 Uhr); ZEW-Konjunkturerwartungen",
    "mine": false
   },
   {
    "date": "Mi 16.12.",
-   "text": "USA: Einzelhandelsumsätze und Industrieproduktion November",
-   "mine": false
+   "text": "USA: Einzelhandelsumsätze (14:30) und Industrieproduktion November; Genmab-Forschungs-Update (AbbVie-Partner)",
+   "mine": true
   },
   {
    "date": "Do 17.12.",
-   "text": "Micron-Zahlen (wichtig für AMD); EZB- und Bank-of-England-Zinsentscheid; NYC-Stadtrat stimmt über Amazon-Liefergesetz ab",
+   "text": "Zinsentscheide Bank of England (13:00) und EZB (14:15); ifo-Index; Zahlen von Accenture, General Mills, abends Micron (wichtig für AMD) und Nike; NYC-Stadtrat stimmt über Amazon-Liefergesetz ab",
    "mine": true
   },
   {
    "date": "Fr 18.12.",
-   "text": "Darden-Zahlen (Restaurant-Branche, wichtig für Cheesecake Factory); Bank of Japan Zinsentscheid",
+   "text": "Bank of Japan Zinsentscheid; Darden-Zahlen (Restaurants, wichtig für Cheesecake Factory); großer Verfall an den Terminbörsen",
    "mine": true
   }
  ],
@@ -380,10 +390,6 @@
    "url": "https://whtc.com/2026/12/11/investors-seek-balm-in-tech-earnings-after-rocky-week/"
   },
   {
-   "title": "AbbVie: ASH 2026 Pressemitteilung",
-   "url": "https://news.abbvie.com/2026-12-07-AbbVie-Showcases-Leadership-in-Hematology-at-ASH-2026-With-New-Data-Across-Its-Next-Generation-Blood-Cancer-Portfolio"
-  },
-  {
    "title": "Yahoo Finance: Take-Two fell 6% before GTA 6 won GOTY",
    "url": "https://finance.yahoo.com/markets/stocks/articles/two-stock-fell-6-gta-044828429.html"
   },
@@ -402,6 +408,38 @@
   {
    "title": "Yahoo Finance: Kursdaten (data/charts.json)",
    "url": "https://finance.yahoo.com/"
+  },
+  {
+   "title": "Genmab/AbbVie: EPCORE DLBCL-4 Ergebnisse (via Yahoo Finance)",
+   "url": "https://finance.yahoo.com/healthcare/articles/epcoritamab-plus-lenalidomide-significantly-reduced-130000252.html"
+  },
+  {
+   "title": "OncoDaily: Epcoritamab DLBCL",
+   "url": "https://oncodaily.com/hematology/epcoritamab-dlbcl-652079"
+  },
+  {
+   "title": "Yahoo Finance: Sunday, December 13, 2026",
+   "url": "https://finance.yahoo.com/economy/policy/articles/sunday-december-13-2026-225800558.html"
+  },
+  {
+   "title": "dpa-AFX/finanzen.at: Wochenvorschau 14. bis 20. Dezember",
+   "url": "https://www.finanzen.at/nachrichten/aktien/wochenvorschau-14-bis-20-dezember-51-kw-1036824772"
+  },
+  {
+   "title": "Reuters/Investing.com: Take Five – 2026's last act",
+   "url": "https://www.investing.com/news/economy-news/take-five-2026s-last-act-5081251"
+  },
+  {
+   "title": "AP/US News: Trump says US and China will extend trade truce",
+   "url": "https://www.usnews.com/news/business/articles/2026-12-10/trump-says-us-and-china-will-extend-a-trade-truce-set-to-expire-jan-10-as-he-prepares-to-meet-xi"
+  },
+  {
+   "title": "Nike: Q2 FY27 Termin",
+   "url": "https://investors.nike.com/news-events/press-releases/detail/580/nike-inc-announces-second-quarter-fiscal-2027-earnings-and-conference-call"
+  },
+  {
+   "title": "Eurasia Business News: Stock market at close 11.12.2026",
+   "url": "https://eurasiabusinessnews.com/2026/12/12/stock-market-at-close-december-11-2026-nasdaq-rebounds-1-1-but-wall-street-ends-a-rough-week/"
   }
  ]
 }

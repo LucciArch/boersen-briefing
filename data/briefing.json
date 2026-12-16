@@ -1,71 +1,71 @@
 {
- "updated": "2026-12-15T07:30:00+01:00",
- "updated_label": "Di, 15.12.2026, 07:30 Uhr",
+ "updated": "2026-12-16T07:45:00+01:00",
+ "updated_label": "Mi, 16.12.2026, 07:45 Uhr",
  "kind": "Tagesbriefing",
- "mood": "Die Erholung vom Montagmorgen hielt nicht: Chip- und Bankaktien zogen die US-Börsen ins Minus, der S&P 500 schloss unter 7.000 Punkten (−1,15 %). Oracle meldete nach Börsenschluss bessere Zahlen als erwartet. Asien startet heute schwächer, besonders Südkorea.",
- "check_note": "Alle 13 Depot-Kurse (Mo-Schluss), alle Indexstände, Bitcoin, Gold, Öl und Rendite mit 2–3 übereinstimmenden Quellen bestätigt; Gold, Öl und Rendite nur als Spanne, weil die Quellen leicht abweichen. Der unabhängige Faktencheck prüfte ≈ 52 Angaben: keine falsche Zahl, 6 Präzisierungen übernommen (u. a. Kospi ≈ −4 % statt −3 %, Behörde bei Walmart/Myntra). Unbestätigt und gekennzeichnet: Grund für den Take-Two-Absturz, Kursziel-Senkungen für AMD (BofA) und Caterpillar (Truist) – letztere weggelassen.",
+ "mood": "Zweiter schwacher Tag in Folge: Hartnäckige Inflation bei den Erzeugerpreisen schürte die Angst vor weiteren Zinserhöhungen; S&P 500 −1,3 %, Dow −1,6 % (fünfter Verlusttag). Oracle stieg nach starken Zahlen fast 10 %, konnte den Markt aber nicht drehen.",
+ "check_note": "Alle 13 Depot-Kurse (Di-Schluss; Yahoo-Charts zeigen den Dienstag noch nicht) und alle Indexstände mit 2–3 übereinstimmenden Quellen bestätigt; Gold, Bitcoin und Rendite nur als Spanne/ungefähr. Unabhängiger Faktencheck prüfte ≈ 66 Angaben: keine falsche Zahl, 4 Präzisierungen übernommen. Unbestätigt und gekennzeichnet: GTA-VI-Online-Termin, Nvidia-Zahlungsziel für Amazon.",
  "markets": [
   {
    "name": "S&P 500",
-   "value": "6.984,58",
-   "change": -1.15,
-   "note": "Mo-Schluss (AP, CNBC, Reuters). Morgens fast +1 %, dann Kehrtwende: Chipwerte (Nvidia −3,1 %) und Banken (JPMorgan ≈ −2,9 %) schwach; Fed-Mitglied Musalem hält weitere Zinserhöhungen für nötig.",
+   "value": "6.893,46",
+   "change": -1.3,
+   "note": "Di-Schluss (AP über Yahoo, Motley Fool, Yahoo-Kursdaten). Alle 11 Branchen im Minus, am stärksten Energie, Rohstoffe und Industrie. Kern-Erzeugerpreise (ohne Energie und Lebensmittel) stiegen im November um 0,4 % statt erwarteter 0,2 % (CNBC, UPI).",
    "nsrc": 3,
    "verified": true
   },
   {
    "name": "Nasdaq Comp.",
-   "value": "23.308,75",
-   "change": -1.18,
-   "note": "Mo-Schluss (AP, CNBC). Halbleiter erneut unter Druck – Sorge um die Finanzierung von KI-Rechenzentren und Exportregeln für Chips.",
+   "value": "23.106,43",
+   "change": -0.87,
+   "note": "Di-Schluss (Motley Fool, AP über Yahoo). Oracle +≈10 % nach Zahlen; Nvidia −3,6 % auf Jahrestief nach Reuters-Bericht über gestoppte China-Lieferungen.",
    "nsrc": 2,
    "verified": true
   },
   {
    "name": "Dow Jones",
-   "value": "48.499,55",
-   "change": -1.01,
-   "note": "Mo-Schluss (AP, CNBC; Reuters ≈ 48.505). Banken belasteten.",
-   "nsrc": 2,
+   "value": "47.713,51",
+   "change": -1.62,
+   "note": "Di-Schluss (UPI/Yahoo, Motley Fool, aktiencheck), −786 Punkte; fünfter Verlusttag in Folge, seit Jahresbeginn jetzt leicht im Minus.",
+   "nsrc": 3,
    "verified": true
   },
   {
    "name": "DAX",
-   "value": "25.358,32",
-   "change": 0.17,
-   "note": "Mo-Schluss (dpa-AFX über onvista und finanzen.net). Autowerte nach positiver Barclays-Studie fester (VW +3,1 %), Bayer +4,8 % nach Studienpleite des Konkurrenzmittels von Bristol Myers; Puma −14,5 % nach Gewinnwarnung.",
+   "value": "25.141,77",
+   "change": -0.85,
+   "note": "Di-Schluss (dpa-AFX über ariva, aktiencheck). ZEW-Konjunkturerwartungen fielen stärker als erwartet; Heidelberg Materials −7,1 %, Rheinmetall +4,1 %.",
    "nsrc": 2,
    "verified": true
   },
   {
    "name": "Bitcoin",
-   "value": "≈ 45.500 $",
+   "value": "≈ 44.600–45.100 $",
    "change": null,
-   "note": "Di früh, Spanne 45.200–45.700 $ (Investing.com, Yahoo, CoinGecko); rund 4 % unter dem Stand vom Mo früh (≈ 47.500 $).",
+   "note": "Mi früh, Spanne aus mehreren Kursseiten. Fiel am Di unter 45.000 $ (Bloomberg, Forbes, Cointelegraph) – Zinssorgen belasten auch Kryptowährungen.",
    "nsrc": 3,
    "verified": true
   },
   {
    "name": "Gold",
-   "value": "≈ 3.670 $",
+   "value": "≈ 3.690–3.705 $",
    "change": null,
-   "note": "Mo-Schluss, Spanne 3.663–3.683 $ je Feinunze, ≈ −1,5 bis −1,8 % (Profile News, Yahoo, Vista) – genauer Schlusswert nicht einheitlich, daher ohne Prozentzahl.",
-   "nsrc": 3,
+   "note": "Di-Schluss je Feinunze, rund +0,8 bis +1 % (Motley Fool 3.693 $, Yahoo 3.703,68 $) – genauer Wert nicht einheitlich, daher ohne Prozentzahl.",
+   "nsrc": 2,
    "verified": true
   },
   {
    "name": "Öl (WTI)",
-   "value": "≈ 77,5 $",
-   "change": null,
-   "note": "Mo-Schluss 77,41–77,52 $, leicht im Plus (≈ +0,3 bis +0,4 %; The Nation, Vista); nahe 4-Monats-Tief wegen erwartetem Überangebot 2027. Di früh ≈ 77,35 $.",
+   "value": "76,08 $",
+   "change": -1.9,
+   "note": "Di-Schluss (Reuters über Yahoo, The Nation): 4-Monats-Tief wegen erwartetem Überangebot und starkem Dollar. Brent 83,17 $.",
    "nsrc": 2,
    "verified": true
   },
   {
    "name": "US-Rendite 10 J.",
-   "value": "≈ 4,86–4,90 %",
+   "value": "≈ 4,84 %",
    "change": null,
-   "note": "Mo (CNBC 4,899 % am Nachmittag, Vista 4,859 % zum Schluss) – kaum verändert. Höhere Renditen machen Anleihen attraktiver und belasten teure Aktien.",
+   "note": "Di-Schluss (CNBC 4,835 %, Motley Fool 4,84 %); ob leicht gestiegen oder gefallen, widersprechen sich die Quellen. Höhere Renditen machen Anleihen attraktiver und belasten teure Aktien.",
    "nsrc": 2,
    "verified": true
   }
@@ -76,10 +76,10 @@
    "ticker": "CSPX",
    "type": "ETF",
    "signal": "halten",
-   "price": "764,42 $",
-   "change": -0.67,
-   "note": "Mo-Schluss London (stockanalysis, Investing.com; Yahoo zeigt den Montag noch nicht). Folgt dem S&P 500, der am Mo −1,15 % verlor. Kurs 3,9 % unter dem 200-Tage-Schnitt (≈ 795 $), nächste Unterstützung ≈ 753 $; breit gestreut.",
-   "next": "Di 15.12. US-Erzeugerpreise; Fr 18.12. großer Verfall",
+   "price": "751,85 $",
+   "change": -1.64,
+   "note": "Di-Schluss London (stockanalysis, Investing.com; Yahoo zeigt den Dienstag noch nicht). Folgt dem S&P 500 (−1,3 %). Kurs liegt jetzt knapp unter der Unterstützung ≈ 753 $ und 5,5 % unter dem 200-Tage-Schnitt; nächste stärkere Unterstützung ≈ 727 $. Breit gestreut.",
+   "next": "Mi 16.12. US-Einzelhandelsumsätze; Fr 18.12. großer Verfall",
    "nsrc": 2,
    "verified": true
   },
@@ -87,10 +87,10 @@
    "name": "AMD",
    "ticker": "AMD",
    "type": "Aktie",
-   "signal": "vorsicht",
-   "price": "408,50 $",
-   "change": -2.8,
-   "note": "Mo −2,8 % (Yahoo, stockanalysis, AMD-Investorenseite) im Chip-Ausverkauf; eigene Firmennachricht nicht gefunden. Kurs 8,6 % unter dem 200-Tage-Schnitt, Unterstützung ≈ 398 $ nahe. Gewinnschätzungen stabil (−0,3 % in 30 Tagen, 39 Anhebungen/4 Senkungen). Eine gemeldete Kursziel-Senkung durch die Bank of America ist noch nicht bestätigt.",
+   "signal": "beobachten",
+   "price": "415,79 $",
+   "change": 1.78,
+   "note": "Di +1,8 % (stockanalysis, Yahoo, Motley Fool) – gegen den Markt. Bank of America senkte laut mehreren Finanzportalen (u. a. GuruFocus, stockanalysis) am 14.12. das Kursziel von 700 $ auf 550 $, Kaufempfehlung bleibt; bei Reuters/Bloomberg nicht gefunden. Kurs 7,0 % unter dem 200-Tage-Schnitt. Gewinnschätzungen stabil (−0,3 % in 30 Tagen, 39 Anhebungen/4 Senkungen).",
    "next": "Do 17.12. Micron-Zahlen (wichtig für KI-Chips); eigene Zahlen 2.2.2027 (voraussichtlich)",
    "nsrc": 3,
    "verified": true
@@ -100,9 +100,9 @@
    "ticker": "GOOGL",
    "type": "Aktie",
    "signal": "beobachten",
-   "price": "266,59 $",
-   "change": -0.84,
-   "note": "Mo −0,8 % (Yahoo, stockanalysis); keine wichtige Firmennachricht gefunden. Kurs nur 1,7 % über dem 52-Wochen-Tief (262,07 $) und rund 20 % unter dem 200-Tage-Schnitt. Etwas mehr Senkungen als Anhebungen der Gewinnschätzung (5 zu 4 in 30 Tagen).",
+   "price": "262,57 $",
+   "change": -1.51,
+   "note": "Di −1,5 % (stockanalysis, Yahoo). Die New York Times erweitert ihren KI-Lizenzvertrag mit Google (Reuters über US News, MarketScreener) – Bedingungen geheim, für den Kurs eher klein. Kurs nur 0,2 % über dem bisherigen 52-Wochen-Tief (262,07 $) und 21,6 % unter dem 200-Tage-Schnitt. Etwas mehr Senkungen als Anhebungen der Gewinnschätzung (5 zu 4 in 30 Tagen).",
    "next": "Zahlen 3.2.2027 (voraussichtlich)",
    "nsrc": 2,
    "verified": true
@@ -112,9 +112,9 @@
    "ticker": "CAT",
    "type": "Aktie",
    "signal": "beobachten",
-   "price": "532,20 $",
-   "change": 0.42,
-   "note": "Mo +0,4 % (Yahoo, stockanalysis) trotz schwachem Markt. Laut SEC-Meldungen (Form 4) kauften zwei Aufsichtsräte im November an der Börse: J. Fish 1.000 Aktien zu 620,39 $ (2.11.), D. MacLennan 350 Aktien zu 596,10 $ (12.11.) – der Kurs liegt heute 14,2 % bzw. 10,7 % darunter. Kurs 4,7 % über dem 52-Wochen-Tief; JPMorgan senkte das Kursziel am 11.12. auf 880 $ (Übergewichten bleibt).",
+   "price": "528,50 $",
+   "change": -0.7,
+   "note": "Di −0,7 % (stockanalysis, Yahoo). Caterpillar hält die Quartalsdividende bei 1,63 $ je Aktie (Firmenmitteilung 15.12.), Auszahlung 19.2.2027. Kurs 4,0 % über dem 52-Wochen-Tief (508,11 $) und 33 % unter dem 200-Tage-Schnitt. Zwei Aufsichtsräte kauften im November an der Börse (SEC Form 4) – zu Kursen deutlich über dem heutigen.",
    "next": "Zahlen 2.2.2027",
    "nsrc": 2,
    "verified": true
@@ -124,9 +124,9 @@
    "ticker": "WMT",
    "type": "Aktie",
    "signal": "halten",
-   "price": "122,60 $",
-   "change": -1.26,
-   "note": "Mo −1,3 % (Yahoo, stockanalysis). Indien: Laut Reuters-Bericht (auch Business Standard) droht die indische Ermittlungsbehörde ED der Walmart-Tochter Myntra wegen Verstoßes gegen Auslandsinvestitionsregeln eine Strafe von bis zu 535 Mio. $ an – noch nicht bestätigt, Myntra wehrt sich vor Gericht; für Walmart eher klein. Achtung: Eine Meldung über einen 3-Mrd.-$-Aktienrückkauf betrifft nicht Walmart, sondern Waste Management. Kurs 3,0 % über dem 200-Tage-Schnitt.",
+   "price": "120,36 $",
+   "change": -1.83,
+   "note": "Di −1,8 % (stockanalysis, Yahoo). Indien: Laut Reuters droht die Ermittlungsbehörde ED der Tochter Myntra eine Strafe von bis zu ≈ 535 Mio. $ an (nur Warnung, keine Entscheidung; ein Gericht hat das Verfahren vorerst gestoppt) – für Walmart klein. Eine Meldung über einen neuen 3-Mrd.-$-Rückkauf ist nicht belegt. Kurs fiel knapp unter die Unterstützung ≈ 121,6 $, bleibt 1,2 % über dem 200-Tage-Schnitt.",
    "next": "Dividenden-Auszahlung 4.1.2027; Zahlen 18.2.2027",
    "nsrc": 2,
    "verified": true
@@ -136,9 +136,9 @@
    "ticker": "COPX",
    "type": "ETF",
    "signal": "vorsicht",
-   "price": "46,33 $",
-   "change": -3.21,
-   "note": "Mo-Schluss London (stockanalysis, Investing.com; Yahoo zeigt den Montag noch nicht). Kupfer fiel deutlich: offizieller LME-Preis 11.696 $/t nach 12.007 $ am Fr; Grund: Zinserhöhungen und stärkerer Dollar. Große Kupferminen fielen in den USA (Southern Copper ≈ −5 %, Freeport ≈ −4 %), Wells Fargo stufte beide herab. Kurs 26 % unter dem 200-Tage-Schnitt.",
+   "price": "45,99 $",
+   "change": -0.72,
+   "note": "Di-Schluss London (stockanalysis, Investing.com). Kupfer fiel weiter: offizieller LME-Preis 11.510,50 $/t nach 11.696 $ (−1,6 %), ein 1-Jahres-Tief (Bloomberg, Seoul Economic Daily); Gründe: Zweifel an KI-Investitionen, Zinserhöhungen, starker Dollar. Große Kupferminen verloren im Quartal ≈ 28 % (MINING.COM). Kurs 26,5 % unter dem 200-Tage-Schnitt.",
    "next": "Keine Termine",
    "nsrc": 2,
    "verified": true
@@ -148,23 +148,23 @@
    "ticker": "ABBV",
    "type": "Aktie",
    "signal": "halten",
-   "price": "286,58 $",
-   "change": -1.44,
-   "note": "Mo −1,4 % (Yahoo, stockanalysis). Auf dem Blutkrebs-Kongress ASH zeigte die Phase-3-Studie (letzte Teststufe vor Zulassung) zu Epcoritamab + Lenalidomid ≈ 60 % weniger Risiko für Fortschreiten oder Tod (Firmenmitteilung 12.12.); Risiko: mehr schwere Infektionen als in der Vergleichsgruppe. Kurs 15,9 % über dem 200-Tage-Schnitt; Gewinnschätzungen leicht steigend (13 Anhebungen/2 Senkungen).",
-   "next": "Mi 16.12. Genmab-Forschungs-Update (Partner); Zahlen 3.2.2027 (voraussichtlich)",
-   "nsrc": 2,
+   "price": "280,53 $",
+   "change": -2.11,
+   "note": "Di −2,1 % (stockanalysis, Yahoo, Zacks); keine Firmennachricht als Grund gefunden. Kurs liegt genau auf der Unterstützung ≈ 280,5 $, 13,5 % über dem 200-Tage-Schnitt. Analysten stabil bis leicht positiv: Gewinnschätzung +0,2 % in 30 Tagen (13 Anhebungen/2 Senkungen).",
+   "next": "Genmab-Forschungs-Update (Partner, heute erwartet – noch nichts veröffentlicht gefunden); Zahlen 3.2.2027 (voraussichtlich)",
+   "nsrc": 3,
    "verified": true
   },
   {
    "name": "Cheesecake Factory",
    "ticker": "CAKE",
    "type": "Aktie",
-   "signal": "beobachten",
-   "price": "96,65 $",
-   "change": -1.11,
-   "note": "Mo −1,1 % (Yahoo, stockanalysis); keine wichtigen Nachrichten gefunden. Kurs knapp über der Unterstützung ≈ 94,5 $, noch 11,4 % über dem 200-Tage-Schnitt. Nur 21 % der Analysten raten zum Kauf.",
+   "signal": "vorsicht",
+   "price": "92,54 $",
+   "change": -4.25,
+   "note": "Di −4,3 % (stockanalysis, Yahoo, GuruFocus); kein Auslöser gefunden. Kurs fiel unter die Unterstützung ≈ 94,5 $, ist ≈ 23 % unter dem Hoch von Mitte November, aber noch 6,6 % über dem 200-Tage-Schnitt. Nur 21 % der Analysten raten zum Kauf.",
    "next": "Fr 18.12. Darden-Zahlen (Branchensignal); Zahlen 17.2.2027 (voraussichtlich)",
-   "nsrc": 2,
+   "nsrc": 3,
    "verified": true
   },
   {
@@ -172,10 +172,10 @@
    "ticker": "AMZN",
    "type": "Aktie",
    "signal": "halten",
-   "price": "253,28 $",
-   "change": 0.35,
-   "note": "Mo +0,4 % (Yahoo, stockanalysis) – stärker als der Markt. Wells Fargo hob das Kursziel von 326 $ auf 360 $ (+42,1 % über Kurs), Grund: erwartetes schnelleres Wachstum der Cloud-Sparte AWS (TheFly, GuruFocus, TradingView). Kurs 1,8 % über dem 200-Tage-Schnitt.",
-   "next": "Zahlen 4.2.2027 (voraussichtlich)",
+   "price": "250,87 $",
+   "change": -0.95,
+   "note": "Di −1,0 % (stockanalysis, Yahoo). Laut Financial Times gibt Nvidia Amazon bis zu 364 Tage Zahlungsziel für KI-Chips – Reuters konnte das nicht bestätigen, daher unbestätigt. New York: Amazon droht, Teile der Zustellung aus der Stadt zu verlagern, falls ein neues Kurierfahrer-Gesetz kommt. Kurs 0,8 % über dem 200-Tage-Schnitt.",
+   "next": "Abstimmung im New Yorker Stadtrat ≈ 17.12. (voraussichtlich); Zahlen 4.2.2027 (voraussichtlich)",
    "nsrc": 2,
    "verified": true
   },
@@ -184,9 +184,9 @@
    "ticker": "NUCL",
    "type": "ETF",
    "signal": "beobachten",
-   "price": "37,87 $",
-   "change": 0.15,
-   "note": "Mo-Schluss London (stockanalysis, Investing.com; Yahoo zeigt den Montag noch nicht), kaum verändert. Goldman Sachs erwartet langfristig ein Uran-Defizit und nennt einen Langfristpreis von 96 $/Pfund. Kurs 28 % unter dem 200-Tage-Schnitt.",
+   "price": "37,43 $",
+   "change": -1.18,
+   "note": "Di-Schluss London (stockanalysis, Yahoo). Uran-Spotpreis stabil bei ≈ 89,9 $/Pfund (TradeTech über FNArena; Yellowcake ≈ 89,5 $). Kurs 28,7 % unter dem 200-Tage-Schnitt.",
    "next": "Keine Termine",
    "nsrc": 2,
    "verified": true
@@ -196,10 +196,10 @@
    "ticker": "1810.HK",
    "type": "Aktie",
    "signal": "vorsicht",
-   "price": "25,20 HKD",
-   "change": 4.56,
-   "note": "Mo-Schluss Hongkong +4,6 % (Yahoo, Futu, CNBC) im Sog der Tech-Erholung; heute Vormittag wieder ≈ −1 % (Hang Seng ≈ −1,2 %). Xiaomi kauft laufend eigene Aktien zurück (zuletzt je 2 Mio. am 10. und 11.12., HKEX-Meldungen). Analysten senkten die Gewinnschätzung in 30 Tagen um 4,9 % (10 Senkungen/5 Anhebungen) – teurere Speicherchips drücken die Marge.",
-   "next": "Zahlen März 2027 (voraussichtlich)",
+   "price": "25,10 HKD",
+   "change": -0.4,
+   "note": "Di-Schluss Hongkong (stockanalysis, Investing.com, Yahoo); heute am Nachmittag ≈ 24,6–24,7 HKD (≈ −1,5 bis −1,9 %). Xiaomi kauft weiter eigene Aktien zurück (zuletzt gemeldet um den 10.12.); für 14./15.12. keine Meldung gefunden. Analysten senkten die Gewinnschätzung in 30 Tagen um 4,9 % (10 Senkungen/5 Anhebungen) – teurere Speicherchips drücken die Marge. Kurs 10,8 % unter dem 200-Tage-Schnitt.",
+   "next": "Zahlen 23.3.2027 (voraussichtlich)",
    "nsrc": 3,
    "verified": true
   },
@@ -208,9 +208,9 @@
    "ticker": "WQTM",
    "type": "ETF",
    "signal": "beobachten",
-   "price": "29,98 $",
-   "change": -0.07,
-   "note": "Mo-Schluss London (stockanalysis, Investing.com; Yahoo zeigt den Montag noch nicht), kaum verändert. Keine neuen Branchennachrichten seit dem 12.12. gefunden. Kurs 15,8 % unter dem 200-Tage-Schnitt; schwankt stark.",
+   "price": "30,11 $",
+   "change": 0.45,
+   "note": "Di-Schluss London (stockanalysis, Investing.com) – leicht im Plus gegen den Markt; Quantenwerte in den USA erholten sich (IonQ und Rigetti deutlich im Plus). Keine neuen Firmennachrichten gefunden. Kurs 15,4 % unter dem 200-Tage-Schnitt; schwankt stark.",
    "next": "Keine Termine",
    "nsrc": 2,
    "verified": true
@@ -220,281 +220,219 @@
    "ticker": "TTWO",
    "type": "Aktie",
    "signal": "vorsicht",
-   "price": "210,15 $",
-   "change": -9.4,
-   "note": "Mo −9,4 % (Yahoo, stockanalysis, GuruFocus). Auslöser laut Reuters (Analyst Hickey von StoneX) und Kotaku: Der Online-Modus von GTA VI komme womöglich erst ab Sommer 2027 – das verschiebt laufende Einnahmen. Noch nicht bestätigt: keine Stellungnahme von Take-Two/Rockstar. Kurs fiel unter den 200-Tage-Schnitt (−4,7 %). Gewinnschätzungen stiegen zuletzt (+8,6 % in 30 Tagen); keine Herabstufung gefunden.",
+   "price": "207,68 $",
+   "change": -1.18,
+   "note": "Di −1,2 % (stockanalysis, Yahoo) nach −9,4 % am Montag. Der Bericht, GTA VI Online komme womöglich erst ab Sommer 2027 (Kotaku, 9.12., anonyme Quellen), ist weiter unbestätigt – Take-Two/Rockstar äußerten sich nicht; keine Herabstufung gefunden. Kurs 5,8 % unter dem 200-Tage-Schnitt. Gewinnschätzungen stiegen zuletzt (+8,6 % in 30 Tagen).",
    "next": "Zahlen 9.2.2027 (voraussichtlich)",
-   "nsrc": 3,
+   "nsrc": 2,
    "verified": true
   }
  ],
  "news": [
   {
-   "title": "Wall Street dreht ins Minus – S&P 500 unter 7.000",
-   "text": "Nach freundlichem Start fielen S&P 500 (−1,15 %), Nasdaq (−1,18 %) und Dow (−1,01 %). Chipwerte (Nvidia −3,1 %) und Banken (JPMorgan ≈ −2,9 %) belasteten. Fed-Mitglied Musalem sagte, weitere Zinserhöhungen seien nötig – die Fed hatte am 9.12. auf 4,00–4,25 % erhöht.",
+   "title": "Erzeugerpreise: Kern-Inflation zu hoch",
+   "text": "Die US-Erzeugerpreise fielen im November insgesamt um 0,1 % (wegen billigerem Benzin), ohne Energie und Lebensmittel stiegen sie aber um 0,4 % statt erwarteter 0,2 %. Das nährt die Sorge, dass die Fed im Januar die Zinsen erneut erhöht; New-York-Fed-Chef Williams hält weitere Erhöhungen 2027 für möglich (CNBC; Williams laut UPI und aktiencheck).",
    "tags": [
     "USA",
     "Zinsen"
    ]
   },
   {
-   "title": "Oracle schlägt die Erwartungen",
-   "text": "Oracle meldete nach Börsenschluss Umsatz von 22,09 Mrd. $ (+38 %) und bereinigten Gewinn von 2,04 $ je Aktie – beides über den Schätzungen. Cloud-Infrastruktur +146 %. Aber: freier Mittelzufluss −24,4 Mrd. $ wegen hoher Investitionen in Rechenzentren. Nachbörslich im Plus (Angaben schwanken stark). Signal für AMD und Caterpillar.",
+   "title": "Oracle überzeugt – Kurs fast +10 %",
+   "text": "Oracle steigerte den Umsatz im Quartal um 38 % auf 22,09 Mrd. $, mehr als erwartet; die Cloud wuchs um 80 %. Schattenseite: hohe Investitionen, der freie Mittelzufluss lag bei −24,4 Mrd. $ (Oracle-Mitteilung, CNBC).",
    "tags": [
-    "KI",
-    "Depot"
+    "USA",
+    "KI"
    ]
   },
   {
-   "title": "Take-Two bricht um 9,4 % ein",
-   "text": "Berichte, der Online-Modus von GTA VI komme womöglich erst ab Sommer 2027, schickten die Aktie nach unten. Take-Two hat das nicht bestätigt; Analysten-Herabstufungen wurden nicht gefunden.",
+   "title": "Nvidia stoppt offenbar China-Lieferungen",
+   "text": "Laut Reuters (anonyme Quellen) hat Nvidia Lieferungen mehrerer KI-Chips nach China gestoppt, die nach US-Regeln erlaubt wären. Die Aktie fiel 3,6 % auf ein Jahrestief; eine Stellungnahme von Nvidia fand sich nicht (CNBC, Reuters über Yahoo).",
    "tags": [
-    "Depot",
-    "Gaming"
+    "USA",
+    "Chips"
    ]
   },
   {
-   "title": "Kupfer auf Talfahrt",
-   "text": "Der offizielle Kupferpreis an der Londoner Metallbörse fiel am Mo auf 11.696 $/t (Fr 12.007 $). Zinserhöhungen und ein stärkerer Dollar drücken Rohstoffe; Minenaktien wie Freeport und Southern Copper fielen 4–5 %.",
+   "title": "Kupfer auf 1-Jahres-Tief",
+   "text": "Der offizielle LME-Kupferpreis fiel am Di auf 11.510,50 $ je Tonne (−1,6 %), den tiefsten Stand seit einem Jahr. Gründe: Zweifel an KI-Investitionen, Zinserhöhungen, starker Dollar und steigende Lager in Shanghai (westmetall/LME, Bloomberg).",
    "tags": [
     "Rohstoffe",
     "Depot"
    ]
   },
   {
-   "title": "DAX hält sich – Puma stürzt ab",
-   "text": "Der DAX schloss leicht im Plus (+0,17 %). Bayer stieg 4,8 %, weil ein Konkurrenzmittel von Bristol Myers (−8,4 %) in einer Studie scheiterte; Autowerte legten zu. Puma verlor 14,5 % nach einer Gewinnwarnung.",
+   "title": "DAX schwächer – ZEW enttäuscht",
+   "text": "Der DAX verlor 0,85 %. Die ZEW-Konjunkturerwartungen für Deutschland fielen stärker als erwartet. Heidelberg Materials brach nach vorsichtigen Aussagen um 7,1 % ein, Rheinmetall gewann 4,1 % (dpa-AFX, aktiencheck).",
    "tags": [
     "Europa"
    ]
   },
   {
-   "title": "Asien schwächer, Kospi fällt über 4 %",
-   "text": "Heute früh: Nikkei ≈ −0,7 bis −1 %, Hang Seng ≈ −1,2 %, Kospi ≈ −4 % und unter 5.000 Punkten (SK Hynix ≈ −5 %) – die KI-Sorgen der Wall Street schwappen über.",
+   "title": "Öl auf 4-Monats-Tief",
+   "text": "WTI fiel um 1,9 % auf 76,08 $ je Barrel, Brent auf 83,17 $. Belastend: erwartetes Überangebot und ein Dollar nahe dem höchsten Stand seit 21 Monaten (Reuters über Yahoo, The Nation).",
    "tags": [
-    "Asien"
+    "Rohstoffe"
    ]
   }
  ],
  "radar": {
   "chance": [
    {
-    "ticker": "AMZN",
-    "name": "Amazon",
-    "why": "Im Depot: hielt sich am schwachen Montag im Plus; Wells Fargo hob das Kursziel auf 360 $, Kurs über dem 200-Tage-Schnitt.",
-    "risk": "Hohe Investitionen in Rechenzentren – wenn die KI-Finanzierung wackelt, leidet auch Amazon; MACD (Trend-Indikator) noch negativ.",
-    "strength": "mittel"
+    "ticker": "AMD",
+    "name": "AMD",
+    "why": "Im Depot: stieg am Di 1,8 % gegen den schwachen Markt; Analysten bleiben überwiegend bei Kauf, Gewinnschätzungen in 90 Tagen +13,3 %.",
+    "risk": "Chipwerte unter Druck (Nvidia-China-Bericht); Kurs unter dem 200-Tage-Schnitt; Micron-Zahlen am Do können in beide Richtungen wirken.",
+    "strength": "schwach"
    },
    {
     "ticker": "CSCO",
     "name": "Cisco",
-    "why": "Chance der Woche (Technologie): Aufwärtstrend, Kurs über dem 200-Tage-Schnitt, Analysten hoben die Gewinnschätzung in 30 Tagen um 7,5 % (24 Anhebungen/1 Senkung).",
-    "risk": "RSI 67 – nah an „überhitzt“ (über 70); Kurs nur ≈ 8 % unter dem Ø-Kursziel.",
-    "strength": "mittel"
-   },
-   {
-    "ticker": "ABBV",
-    "name": "AbbVie",
-    "why": "Im Depot: solide Studiendaten auf dem ASH-Kongress, Kurs deutlich über dem 200-Tage-Schnitt, Gewinnschätzungen leicht steigend.",
-    "risk": "Knapp unter dem Widerstand ≈ 291 $; mehr schwere Infektionen in der Studie.",
+    "why": "Chance der Woche (Technologie): Kurs über dem 200-Tage-Schnitt; Analysten hoben die Gewinnschätzung in 90 Tagen um 8,0 % (in 30 Tagen 24 Anhebungen, 1 Senkung).",
+    "risk": "RSI 67 (Stand Mo) – nah an „überhitzt“ (über 70); Gesamtmarkt schwach.",
     "strength": "mittel"
    }
   ],
   "vorsicht": [
    {
-    "ticker": "TTWO",
-    "name": "Take-Two",
-    "why": "Im Depot: −9,4 % an einem Tag, jetzt unter dem 200-Tage-Schnitt; Unsicherheit über den Start von GTA VI Online.",
-    "risk": "Bericht unbestätigt – stellt Take-Two klar, ist eine Gegenbewegung möglich; Analysten bleiben positiv (Ø-Kursziel 290,14 $).",
+    "ticker": "CAKE",
+    "name": "Cheesecake Factory",
+    "why": "Im Depot: −4,3 % ohne erkennbaren Grund, Unterstützung ≈ 94,5 $ gebrochen; kaum Kaufempfehlungen.",
+    "risk": "Darden-Zahlen am Fr könnten die Branche stützen; Kurs noch über dem 200-Tage-Schnitt.",
     "strength": "mittel"
    },
    {
-    "ticker": "AMD",
-    "name": "AMD",
-    "why": "Im Depot: Chipwerte verkaufen weiter wegen Zweifeln an der KI-Finanzierung; Kurs unter dem 200-Tage-Schnitt.",
-    "risk": "Starke Oracle-Zahlen oder Micron am Do könnten die Stimmung drehen.",
+    "ticker": "TTWO",
+    "name": "Take-Two",
+    "why": "Im Depot: nach dem Absturz weiter schwach, unter dem 200-Tage-Schnitt; Unsicherheit über GTA VI Online.",
+    "risk": "Bericht unbestätigt – eine Klarstellung könnte eine Gegenbewegung auslösen; Analysten bleiben positiv.",
     "strength": "mittel"
    },
    {
     "ticker": "COPX",
     "name": "Copper Miners",
-    "why": "Im Depot: Kupferpreis fällt, Fonds 26 % unter dem 200-Tage-Schnitt.",
-    "risk": "Rohstoffe drehen oft schnell, wenn sich der Zinsausblick ändert.",
+    "why": "Im Depot: Kupfer auf 1-Jahres-Tief, Trend klar abwärts.",
+    "risk": "Produktionskürzungen chinesischer Hütten könnten den Preis stützen (noch nicht umgesetzt).",
     "strength": "mittel"
    }
   ]
  },
  "calendar": [
   {
-   "date": "Di 15.12.",
-   "text": "USA: Erzeugerpreise November (14:30 Uhr); Fed-Vize Bowman vor dem Senat; abends Zahlen HEICO",
-   "mine": false
-  },
-  {
    "date": "Mi 16.12.",
-   "text": "USA: Einzelhandelsumsätze (14:30) und Industrieproduktion; Genmab-Forschungs-Update (AbbVie-Partner)",
+   "text": "USA: Einzelhandelsumsätze November (14:30) und Industrieproduktion (15:15); Einkaufsmanagerindizes Europa; Genmab-Update (AbbVie-Partner)",
    "mine": true
   },
   {
    "date": "Do 17.12.",
-   "text": "Zinsentscheide Bank of England (13:00) und EZB (14:15, Erhöhung erwartet); abends Micron (wichtig für AMD) und Nike; Anhörung von US-Handelsminister Lutnick zu Chip-Exportregeln",
+   "text": "Zinsentscheide Bank of England (13:00, knapp – Erhöhung leicht favorisiert) und EZB (14:15, Erhöhung auf 2,75 % erwartet); abends Micron (wichtig für AMD) und Nike; NYC-Abstimmung zu Amazon-Zustellung (voraussichtlich)",
    "mine": true
   },
   {
    "date": "Fr 18.12.",
-   "text": "Bank of Japan Zinsentscheid; Darden-Zahlen (Restaurants, wichtig für Cheesecake Factory); großer Verfall an den Terminbörsen",
+   "text": "Bank of Japan (Erhöhung auf 1,5 % erwartet); Darden-Zahlen vor US-Börsenstart (wichtig für Cheesecake Factory); großer Verfall an den Terminbörsen",
    "mine": true
   },
   {
    "date": "Mo 21.12.",
    "text": "Anthropic wird in den Nasdaq-100 aufgenommen",
    "mine": false
+  },
+  {
+   "date": "Mi 23.12.",
+   "text": "USA: BIP 3. Quartal (3. Schätzung) und PCE-Inflation November (14:30)",
+   "mine": false
+  },
+  {
+   "date": "Do 24.12.",
+   "text": "Xetra geschlossen; NYSE schließt früher (19:00 MEZ); Fr 25.12. beide geschlossen",
+   "mine": false
   }
  ],
  "sources": [
   {
-   "title": "AP via Yahoo: How major US stock indexes fared 12/14/2026",
-   "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212215163.html"
+   "title": "Motley Fool: Stock Market Today, Dec. 15, 2026",
+   "url": "https://fool.com/coverage/stock-market-today/2026/12/15/stock-market-today-dec-15-oracle-s-surge-isn-t-enough-to-overcome-sticky-inflation-data"
   },
   {
-   "title": "CNBC: Stock market today (14.12.2026)",
-   "url": "https://www.cnbc.com/2026/12/13/stock-market-today-live-updates.html"
+   "title": "AP via Yahoo: How major US stock indexes fared 12/15/2026",
+   "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211621873.html"
   },
   {
-   "title": "CNBC: Stock market today (15.12.2026)",
-   "url": "https://www.cnbc.com/2026/12/14/stock-market-today-live-updates.html"
+   "title": "UPI via Yahoo: Dow plunges nearly 800 points",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/dow-plunges-nearly-800-points-230538887.html"
   },
   {
-   "title": "investingLive (Reuters): U.S. stocks fall as chip shares slide",
-   "url": "https://investinglive.com/stocks/u-s-stocks-fall-as-chip-shares-slide-nasdaq-100-leads-the-declines/"
+   "title": "CNBC: Wholesale prices November 2026",
+   "url": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html"
   },
   {
-   "title": "onvista (dpa-AFX): Dax nur wenig erholt vor Zinsentscheidungen",
-   "url": "https://www.onvista.de/news/2026/12-14-roundup-aktien-frankfurt-schluss-dax-nur-wenig-erholt-vor-zinsentscheidungen-0-10-26592045"
+   "title": "CNBC: Treasury yields 15.12.2026",
+   "url": "https://www.cnbc.com/2026/12/15/treasury-yields-wholesale-inflation-data.html"
   },
   {
-   "title": "finanzen.net (dpa-AFX): Aktien Frankfurt Schluss",
-   "url": "https://www.finanzen.net/nachricht/aktien/roundup-aktien-frankfurt-schluss-dax-nur-wenig-erholt-vor-zinsentscheidungen-16117144"
+   "title": "CNBC: Nvidia halts China shipments",
+   "url": "https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html"
   },
   {
-   "title": "CNBC: Fed rate decision Dezember 2026",
-   "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html"
+   "title": "Oracle: Q2 FY27 earnings release",
+   "url": "https://www.oracle.com/news/announcement/q2fy27-earnings-release-2026-12-14/"
   },
   {
-   "title": "Oracle 8-K (stocktitan)",
-   "url": "https://www.stocktitan.net/sec-filings/ORCL/8-k-oracle-corp-reports-material-event-7922cf997b4f.html"
+   "title": "dpa-AFX via ariva: Aktien Frankfurt Schluss 15.12.",
+   "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-dax-faellt-vorsicht-vor-12242457"
   },
   {
-   "title": "Gulf News: Asian stocks track Wall St losses",
-   "url": "https://gulfnews.com/business/markets/asian-stocks-track-wall-st-losses-on-persistent-ai-worries-1.500784006"
+   "title": "aktiencheck: DAX-Tagesbilanz, ZEW, Fahrplan Mittwoch",
+   "url": "https://aktiencheck.de/artikel/dax-tagesbilanz-zew-wall-street-fahrplan-mittwoch"
   },
   {
-   "title": "The Nation: Ölpreise 14.12.",
-   "url": "https://www.nationthailand.com/news/world/40074640"
+   "title": "Reuters via Yahoo: Oil prices fall to four-month low",
+   "url": "https://finance.yahoo.com/energy/articles/oil-prices-fall-four-month-202712970.html"
   },
   {
-   "title": "GuruFocus: Take-Two Shares Fall 9%",
-   "url": "https://www.gurufocus.com/news/9255640/taketwo-ttwo-shares-fall-9-as-investors-question-gta-vi-revenue-durability"
+   "title": "Bloomberg: Bitcoin weakens",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-15/bitcoin-weakens-as-macro-headwinds-compound-security-concerns"
   },
   {
-   "title": "Unusual Whales: Take-Two falls amid report on GTA VI online timing",
-   "url": "https://unusualwhales.com/news/take-two-stock-falls-gta-vi-online-timing-report-2026-12-14"
+   "title": "Forbes: Bitcoin plunges below $45,000",
+   "url": "https://www.forbes.com/sites/digital-assets/2026/12/15/bitcoin-plunges-below-45000-as-interest-rate-concerns-roil-tech-stocks/"
   },
   {
-   "title": "stockanalysis: TTWO Kurshistorie",
-   "url": "https://stockanalysis.com/stocks/ttwo/history/"
+   "title": "Yahoo: Gold price today 15.12.2026",
+   "url": "https://finance.yahoo.com/markets/commodities/articles/gold-price-today-december-15-110831365.html"
   },
   {
-   "title": "stockanalysis: CSPX (London) Kurshistorie",
+   "title": "PR Newswire: Caterpillar Inc. Maintains Dividend",
+   "url": "https://www.prnewswire.com/news-releases/caterpillar-inc-maintains-dividend-302967897.html"
+  },
+  {
+   "title": "Reuters via US News: NYT expanded AI deal with Google",
+   "url": "https://www.usnews.com/news/top-news/articles/2026-12-15/new-york-times-signs-expanded-ai-content-deal-with-google"
+  },
+  {
+   "title": "stockanalysis.com: Kurshistorien (z. B. AMD)",
+   "url": "https://stockanalysis.com/stocks/amd/history/"
+  },
+  {
+   "title": "stockanalysis.com: CSPX London Kurshistorie",
    "url": "https://stockanalysis.com/quote/lon/CSPX/history/"
   },
   {
-   "title": "stockanalysis: COPX (London) Kurshistorie",
-   "url": "https://stockanalysis.com/quote/lon/COPX/history/"
+   "title": "Nike: Termin Q2-Zahlen",
+   "url": "https://investors.nike.com/news-events/press-releases/detail/580/nike-inc-announces-second-quarter-fiscal-2027-earnings-and-conference-call"
   },
   {
-   "title": "stockanalysis: NUCL (London) Kurshistorie",
-   "url": "https://stockanalysis.com/quote/lon/NUCL/history/"
+   "title": "Darden: Termin Q2-Zahlen",
+   "url": "https://investor.darden.com/news-releases/news-release-details/darden-restaurants-release-fiscal-2027-second-quarter-results"
   },
   {
-   "title": "stockanalysis: WQTM (London) Kurshistorie",
-   "url": "https://stockanalysis.com/quote/lon/WQTM/history/"
+   "title": "Reuters via Yahoo: EZB-Zinserhöhung am 17.12. erwartet",
+   "url": "https://finance.yahoo.com/economy/policy/articles/ecb-hike-rates-december-17-144653662.html"
   },
   {
-   "title": "Westmetall: LME-Kupferpreise",
-   "url": "https://www.westmetall.com/en/markdaten.php"
-  },
-  {
-   "title": "Rio Times: Copper Fund Falls 3.1% to a 12-Month Low",
-   "url": "https://www.riotimesonline.com/copper-markets-latam-monday-december-14-2026"
-  },
-  {
-   "title": "TokenPost: Goldman Sachs zu Uran",
-   "url": "https://www.tokenpost.com/news/investing/74805"
-  },
-  {
-   "title": "Futu: Hong Kong Stock Market Close (Dec 14)",
-   "url": "https://news.futunn.com/en/post/1007278244/hong-kong-stock-market-close-dec-14-hang-seng-index"
-  },
-  {
-   "title": "TradingView (Reuters): Xiaomi Rückkauf 10.12.",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47L1N5:0-xiaomi-bought-back-2-million-type-b-shares-on-dec-10-hkex-filing/"
-  },
-  {
-   "title": "SEC EDGAR: Caterpillar Form 4 (J. Fish)",
-   "url": "https://www.sec.gov/Archives/edgar/data/18230/000110465926121809/tm2628874-1_4seq1.xml"
-  },
-  {
-   "title": "SEC EDGAR: Caterpillar Form 4 (D. MacLennan)",
-   "url": "https://www.sec.gov/Archives/edgar/data/18230/000110465926127088/tm2629746-1_4seq1.xml"
-  },
-  {
-   "title": "Reuters via KFGO: India warns Walmart unit Myntra",
-   "url": "https://kfgo.com/2026/12/14/exclusive-india-warns-walmart-unit-myntra-tiger-global-of-penalties-in-e-commerce-probe/"
-  },
-  {
-   "title": "Business Standard: ED warns Myntra, Tiger Global",
-   "url": "https://www.business-standard.com/companies/news/ed-warns-walmart-unit-myntra-tiger-global-of-penalties-in-ecom-probe-126121400933_1.html"
-  },
-  {
-   "title": "AJMC: Epcoritamab + Lenalidomid (ASH 2026)",
-   "url": "https://www.ajmc.com/view/chemo-free-epcoritamab-lenalidomide-cuts-pfs-risk-60-vs-r-gemox-in-r-r-dlbcl"
-  },
-  {
-   "title": "Pharmacy Times: ASH 2026 Epcoritamab",
-   "url": "https://www.pharmacytimes.com/view/ash-2026-epcoritamab-plus-lenalidomide-extends-pfs-in-relapsed-or-refractory-dlbcl"
-  },
-  {
-   "title": "TipRanks/TheFly: Amazon Kursziel 360 $ bei Wells Fargo",
-   "url": "https://www.tipranks.com/news/the-fly/amazon-com-price-target-raised-to-360-from-326-at-wells-fargo-thefly-news"
-  },
-  {
-   "title": "GuruFocus: AMZN Wells Fargo 360 $",
-   "url": "https://www.gurufocus.com/news/9255238/amzn-maintained-overweight-by-wells-fargo-price-target-raised-to-360"
-  },
-  {
-   "title": "MarketBeat: JPMorgan senkt Kursziel Caterpillar",
-   "url": "https://www.marketbeat.com/instant-alerts/analyst-caterpillar-nyse-cat-stock-price-target-lowered-at-jpmorgan-chase-co-2026-12-11/"
-  },
-  {
-   "title": "Investing.com: CSPX (London) historische Daten",
-   "url": "https://www.investing.com/etfs/cs-etf-(ie)-on-s-p-500-historical-data"
-  },
-  {
-   "title": "Investing.com: COPX historische Daten",
-   "url": "https://www.investing.com/etfs/copx-historical-data"
-  },
-  {
-   "title": "AbbVie: Epcoritamab plus Lenalidomid Phase 3 (12.12.2026)",
-   "url": "https://news.abbvie.com/2026-12-12-Epcoritamab-Plus-Lenalidomide-Reduced-the-Risk-of-Disease-Progression-or-Death-Compared-to-Standard-Chemoimmunotherapy-for-Relapsed-Refractory-Diffuse-Large-B-Cell-Lymphoma-in-Phase-3-Trial"
-  },
-  {
-   "title": "TipRanks/TheFly: GTA VI multiplayer might not come until summer 2027 (Kotaku)",
-   "url": "https://www.tipranks.com/news/the-fly/gta-vi-multiplayer-might-not-come-until-summer-2027-at-earliest-kotaku-says-thefly-news"
-  },
-  {
-   "title": "investingLive: Kospi slides more than 4%",
-   "url": "https://investinglive.com/stock-market-update/kospi-slides-more-than-4-below-5-000-as-chip-stocks-lead-asian-markets-lower/"
+   "title": "BEA: Release-Kalender",
+   "url": "https://www.bea.gov/news/schedule"
   }
  ]
 }

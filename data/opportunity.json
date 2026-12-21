@@ -1,232 +1,259 @@
 {
- "week": "KW 51 (14.–18.12.2026)",
- "updated": "2026-12-13",
- "method": "Je Branche eine große, liquide Aktie außerhalb des Depots mit bestätigtem positivem Anlass (angehobene Prognose, Hochstufungen großer Banken, Dividende/Rückkauf, Studiendaten), technisch gefiltert nach Kurs über dem 200-Tage-Schnitt, RSI unter 70, MACD und Analysten-Kursziel (über 100 Werte geprüft). Industrie bleibt diese Woche leer – kein Kandidat hatte einen ausreichend belegten frischen Anlass.",
+ "week": "KW 52 (21.–24.12.2026)",
+ "updated": "2026-12-21",
+ "method": "Je Branche eine große, liquide Aktie außerhalb des Depots mit bestätigtem positivem Anlass (Zahlen, angehobene Prognose, Rückkauf, Rating, Auftrag), technisch gefiltert nach 200-Tage-Schnitt, MACD, RSI unter 70, Analysten-Kursziel und steigenden Gewinnschätzungen (über 150 Werte geprüft). Kurse vom Freitag, 18.12.2026.",
  "picks": [
   {
    "sector": "Technologie",
-   "ticker": "CSCO",
-   "symbol": "CSCO",
-   "name": "Cisco Systems",
+   "ticker": "AVGO",
+   "symbol": "AVGO",
+   "name": "Broadcom",
    "type": "Aktie",
-   "headline": "Cisco: Prognose angehoben, KI-Geschäft wächst – Analysten heben die Schätzungen deutlich an",
-   "strength": "mittel",
+   "headline": "Broadcom: Umsatz fast verdoppelt, KI-Prognose für 2027 angehoben, 20 Mrd. $ für Aktienrückkäufe",
+   "strength": "stark",
    "why": [
-    "Cisco (Netzwerktechnik) meldete am 12.11.2026 für das 1. Geschäftsquartal 18,5 Mrd. $ Umsatz (+24 %) und hob die Jahresprognose auf 74,8–75,8 Mrd. $ Umsatz an (vorher 72,2–73,4 Mrd. $); beim Umsatz mit KI-Infrastruktur für große Cloud-Konzerne erwartet Cisco im Geschäftsjahr jetzt 9 Mrd. $ (vorher 7,5 Mrd. $).",
-    "HSBC stufte die Aktie am 17.11. auf „Buy“ hoch (Kursziel 133 $).",
-    "Analysten haben die Gewinnschätzung für das nächste Geschäftsjahr in 30 Tagen um 7,5 % angehoben (24× angehoben, 1× gesenkt).",
-    "Technisch: Kurs 117,58 $ liegt 12,5 % über dem 200-Tage-Schnitt (Linie für den langfristigen Trend), MACD (Trend-Indikator) positiv, RSI 66 – kräftig, aber noch nicht überhitzt."
+    "Am 9.12.2026 meldete Broadcom für das 4. Geschäftsquartal 35,4 Mrd. $ Umsatz (+97 %), davon 22,3 Mrd. $ mit KI-Chips (+245 %); für das laufende Quartal erwartet der Konzern rund 38,7 Mrd. $.",
+    "Die Prognose für den KI-Umsatz im Geschäftsjahr 2027 stieg von 115 auf 125 Mrd. $; dazu kommen ein Rückkaufprogramm über bis zu 20 Mrd. $ und eine um 11 % höhere Quartalsdividende (0,72 $).",
+    "Technisch: Kurs 391,05 $ liegt 6,2 % über dem 200-Tage-Schnitt (Linie für den langfristigen Trend), MACD (Trend-Indikator) positiv, RSI 67,5.",
+    "94 % der Analysten raten zum Kauf; ihre Gewinnschätzungen stiegen in 30 Tagen leicht (+0,6 %)."
    ],
    "risks": [
-    "Der Anlass ist rund 4 Wochen alt; ein Teil ist schon im Kurs (+16,7 % in einem Monat).",
-    "Das Analysten-Ø-Ziel liegt nur 9,7 % über dem Kurs, nur 64 % der Analysten raten zum Kauf.",
-    "Teurere Speicherchips drücken auf die Bruttomarge (Anteil des Umsatzes, der nach Herstellkosten bleibt).",
-    "RSI nahe 70: nach dem schnellen Anstieg sind Rücksetzer wahrscheinlicher."
+    "RSI 67,5 – knapp unter der Überhitzungsmarke 70; nach +10,5 % in einem Monat ist ein Rücksetzer gut möglich.",
+    "Die Bruttomarge (Anteil des Umsatzes nach Herstellkosten) soll im 1. Quartal von 73 % auf rund 71 % sinken.",
+    "Broadcom sichert über Restwert-Garantien Chip-Leasing von KI-Kunden ab (u. a. Anthropic); dieses Risiko wächst, die Höhe nennen die Quellen unterschiedlich.",
+    "Die 50-Tage-Linie liegt noch unter der 200-Tage-Linie – der langfristige Aufwärtstrend ist erst im Aufbau."
    ],
-   "entry": "Nicht hinterherlaufen: erste Tranche bei Rücksetzern Richtung 112 $ (starke Unterstützung 111,94 $, −4,8 %), Aufstocken nur, wenn der Kurs über 122,89 $ (Widerstand) schließt.",
-   "stop": "Schlusskurs unter 103 $ (unter der Unterstützung 103,58 $ und nahe dem 200-Tage-Schnitt ≈ 104,50 $; −12,4 %).",
-   "targets": "Widerstand 122,89 $ (+4,5 %), 52-Wochen-Hoch 130,37 $ (+10,9 %); Analysten-Ø-Ziel 129,04 $ (+9,7 %).",
-   "horizon": "3–12 Monate (nächste Zahlen voraussichtlich 10.02.2027, Termin noch nicht bestätigt).",
+   "entry": "Bei Rücksetzern in die Zone 355–370 $ (starke Unterstützung 354,79 $, −9,3 %; 200-Tage-Schnitt 368,24 $, −5,8 %), oder nach einem Schlusskurs über dem Widerstand 407,52 $ (+4,2 %).",
+   "stop": "Schlusskurs unter 345 $ (−11,8 %), klar unter der starken Unterstützung 354,79 $.",
+   "targets": "Widerstände 407,52 $ (+4,2 %) und 435,21 $ (+11,3 %), 52-Wochen-Hoch 495 $ (+26,6 %); Analysten-Ø-Ziel 502,07 $ (+28,4 %).",
+   "horizon": "3–6 Monate (nächste Zahlen 3.3.2027, voraussichtlich).",
    "sources": [
     {
-     "title": "Cisco: First Quarter Earnings (Pressemitteilung)",
-     "url": "https://investor.cisco.com/news/news-details/2026/CISCO-REPORTS-FIRST-QUARTER-EARNINGS/default.aspx"
+     "title": "Broadcom: Q4-Pressemitteilung (SEC 8-K, 9.12.2026)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000089/avgo-11012026x8kxex99.htm"
     },
     {
-     "title": "Reuters via The Star: Cisco lifts annual revenue forecast",
-     "url": "https://www.thestar.com.my/tech/tech-news/2026/11/13/cisco-lifts-annual-revenue-forecast-on-strong-ai-networking-demand"
+     "title": "Proactive via Yahoo Finance: Broadcom beats forecasts and lifts AI outlook",
+     "url": "https://ca.finance.yahoo.com/news/broadcom-beats-forecasts-lifts-ai-132600963.html"
     },
     {
-     "title": "Constellation Research: Cisco raises outlook fiscal 2027",
-     "url": "https://www.constellationr.com/insights/news/cisco-delivers-strong-q1-raises-outlook-fiscal-2027"
-    },
-    {
-     "title": "Börse Express: HSBC stuft Cisco auf Buy hoch",
-     "url": "https://www.boerse-express.com/news/articles/cisco-aktie-hsbc-stuft-auf-buy-hoch-964218"
-    },
-    {
-     "title": "Newsquawk: CSCO upgraded at HSBC",
-     "url": "https://www.newsquawk.com/headlines/us-broker-moves-csco-upgraded-at-hsbc-pep-downgraded-at-bernstein"
+     "title": "Stocktwits via Yahoo Finance: Analysts laud Broadcom's beat and raise",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/absolutely-crushes-analysts-laud-broadcom-023813442.html"
     }
    ]
   },
   {
    "sector": "Gesundheit & Pharma",
-   "ticker": "LLY",
-   "symbol": "LLY",
-   "name": "Eli Lilly",
+   "ticker": "HUM",
+   "symbol": "HUM",
+   "name": "Humana",
    "type": "Aktie",
-   "headline": "Eli Lilly: Neues Abnehmmittel schlägt Zepbound im direkten Vergleich, dazu +15 % Dividende und 30-Mrd.-Rückkauf",
-   "strength": "mittel",
+   "headline": "Humana: Gewinnziele für 2027/2028 deutlich über den Erwartungen – Analysten heben stark an",
+   "strength": "stark",
    "why": [
-    "Am 07.12.2026 meldete Lilly Phase-3-Daten (letzte Teststufe vor der Zulassung): Retatrutide senkte das Gewicht über 80 Wochen um 25,7 %, das eigene Zepbound um 20,3 %; der Zulassungsantrag bei der US-Behörde FDA ist bis zum 1. Quartal 2027 geplant.",
-    "Am selben Tag erhöhte Lilly die Quartalsdividende um 15 % auf 1,99 $ und kündigte ein neues Aktienrückkaufprogramm über bis zu 30 Mrd. $ an (SEC-Meldung).",
-    "Analysten haben die Gewinnschätzung für das nächste Geschäftsjahr in 90 Tagen um 7,8 % angehoben (in 30 Tagen +0,6 %); das Ø-Kursziel liegt bei 1.509,59 $.",
-    "Technisch: Kurs 1.374,86 $ liegt 20,2 % über dem 200-Tage-Schnitt, RSI 49 – neutral."
+    "Beim Investorentag am 10.12.2026 stellte Humana für 2027 mindestens 20 $ bereinigten Gewinn je Aktie in Aussicht (2026: mindestens 9,50 $) und für 2028 mindestens 42 $ – beides deutlich über den Analystenschätzungen.",
+    "2027 sollen rund 400.000 neue Mitglieder in Medicare Advantage (private Alternative zur staatlichen US-Seniorenversicherung) dazukommen.",
+    "Analysten hoben die Gewinnschätzung in 30 Tagen um 11,1 % an (22× angehoben, 1× gesenkt); der Anteil der Kaufempfehlungen stieg in 3 Monaten von 50 % auf 81 %.",
+    "Technisch: Kurs 431,75 $ klar über dem 200-Tage-Schnitt (345,06 $), MACD positiv, RSI 56."
    ],
    "risks": [
-    "MACD (Trend-Indikator) ist zurzeit negativ – der kurzfristige Schwung fehlt; die Aktie hat auf die guten Nachrichten kaum reagiert.",
-    "In der Studie brachen mehr Teilnehmer wegen Nebenwirkungen ab (7,9 % gegen 3,9 % unter Zepbound); bisher gibt es nur Eckdaten vom Unternehmen.",
-    "Hohe Bewertung: Lilly ist schon über 1 Billion $ wert, Enttäuschungen werden hart bestraft.",
-    "Preisdruck auf Abnehmmittel durch US-Politik und wachsende Konkurrenz."
+    "Die US-Gesundheitsbehörde CMS hat Kürzungen vorgeschlagen, die Medicare Advantage über zehn Jahre rund 200 Mrd. $ kosten würden.",
+    "2028 erwartet Humana zusätzlich einen einmaligen Bonus aus sehr guten Qualitätsnoten (Star Ratings, nicht im 42-$-Ziel enthalten); dieses Notenniveau zu halten, nennt der Chef selbst „sehr unwahrscheinlich“.",
+    "Viele Neumitglieder belasten kurzfristig die Marge, weil ihre Behandlungskosten schwer abzuschätzen sind.",
+    "Nach +65,6 % in einem Jahr liegen Widerstände und 52-Wochen-Hoch (462,87 $, +7,2 %) dicht über dem Kurs."
    ],
-   "entry": "Gestaffelt: erste Tranche um 1.340–1.375 $ (Unterstützung 1.337,34 $, −2,7 %), Aufstocken nahe der starken Unterstützung 1.232 $ (−10,4 %).",
-   "stop": "Schlusskurs unter 1.225 $ (unter der starken Unterstützung 1.232 $; −10,9 %).",
-   "targets": "52-Wochen-Hoch 1.475,25 $ (+7,3 %); Analysten-Ø-Ziel 1.509,59 $ (+9,8 %).",
-   "horizon": "6–12 Monate (nächste Zahlen voraussichtlich 03.02.2027, Termin noch nicht bestätigt).",
+   "entry": "Bei Rücksetzern in die Zone 397–415 $ (Unterstützung 396,42 $, −8,2 %; 415 $ = −3,9 %), oder nach einem Schlusskurs über 459,69 $ (+6,5 %).",
+   "stop": "Schlusskurs unter 385 $ (−10,8 %), unter der Unterstützung 396,42 $.",
+   "targets": "Widerstände 441,32 $ (+2,2 %) und 459,69 $ (+6,5 %), 52-Wochen-Hoch 462,87 $ (+7,2 %); Analysten-Ø-Ziel 528,80 $ (+22,5 %).",
+   "horizon": "6–12 Monate (nächste Zahlen 10.2.2027 laut Yahoo; noch nicht vom Unternehmen bestätigt, daher voraussichtlich).",
    "sources": [
     {
-     "title": "SEC 8-K: Eli Lilly Dividende und Rückkauf (07.12.2026)",
-     "url": "https://www.sec.gov/Archives/edgar/data/0000059478/000005947826000127/lly-20261207.htm"
+     "title": "Humana Investor Update, Transkript 10.12.2026 (stockanalysis)",
+     "url": "https://stockanalysis.com/stocks/hum/transcripts/796539-investor-update/"
     },
     {
-     "title": "BioPharma Dive: Lilly retatrutide vs Zepbound head-to-head",
-     "url": "https://www.biopharmadive.com/news/lilly-retatrutide-zepbound-tirzepatide-head-to-head-results/876538/"
+     "title": "Healthcare Dive: Humana issues rosy earnings outlook despite MA risks",
+     "url": "https://www.healthcaredive.com/news/humana-issues-rosy-earnings-outlook-despite-medicare-advantage-risks/877009/"
     },
     {
-     "title": "Fierce Biotech: Lilly's retatrutide bests Zepbound",
-     "url": "https://www.fiercebiotech.com/biotech/lillys-retatrutide-bests-zepbound-weight-loss-late-stage-head-head"
+     "title": "Fierce Healthcare: Humana expects 2027 earnings to top estimates",
+     "url": "https://www.fiercehealthcare.com/payers/humana-expects-2027-earnings-top-estimates-projects-growth-2028-and-beyond"
     },
     {
-     "title": "Healio: Retatrutide bests Zepbound for weight loss",
-     "url": "https://www.healio.com/news/endocrinology/20261207/retatrutide-bests-zepbound-for-weight-loss"
-    },
-    {
-     "title": "Boston Globe: Eli Lilly still long way from peaking",
-     "url": "https://www.bostonglobe.com/2026/12/07/business/eli-lilly-still-long-way-peaking-obesity-market-ceo-says/"
+     "title": "Humana 8-K vom 1.12.2026 (SEC)",
+     "url": "https://www.sec.gov/Archives/edgar/data/49071/000004907126000072/hum-20261201.htm"
     }
    ]
   },
   {
    "sector": "Finanzen",
-   "ticker": "MA",
-   "symbol": "MA",
-   "name": "Mastercard",
+   "ticker": "UCG",
+   "symbol": "UCG.MI",
+   "name": "UniCredit",
    "type": "Aktie",
-   "headline": "Mastercard: Dividende +14,9 % und neues 16-Mrd.-$-Rückkaufprogramm",
+   "headline": "UniCredit: rund 50 % der Commerzbank-Stimmrechte, S&P hebt die Bonitätsnote, Gewinnprognose angehoben",
    "strength": "mittel",
    "why": [
-    "Am 01.12.2026 erhöhte Mastercard die Quartalsdividende von 0,87 $ auf 1,00 $ (+14,9 %) und beschloss ein neues Rückkaufprogramm über bis zu 16 Mrd. $ (Pressemitteilung).",
-    "Stabiles Geschäftsmodell: Mastercard verdient an jeder Kartenzahlung, ohne selbst Kredite zu vergeben.",
-    "88 % der 43 erfassten Analysten raten zum Kauf; Ø-Kursziel 732,21 $.",
-    "Technisch: Kurs 661,33 $ liegt 19,3 % über dem 200-Tage-Schnitt, RSI 54 – neutral."
+    "Nach dem Umtauschangebot hält UniCredit direkt rund 46,7 % der Commerzbank; mit Finanzinstrumenten werden ihr seit Mitte Dezember rund 50 % der Stimmrechte zugerechnet.",
+    "Daraufhin hob S&P am 14.12.2026 die Bonitätsnote (Urteil über die Kreditwürdigkeit) von A− auf A.",
+    "Im 3. Quartal verdiente die Bank rund 3,3 Mrd. € (+24 %, über den Erwartungen) und hob das Jahresziel auf „deutlich über 11,5 Mrd. €“; 80 % des Gewinns werden ausgeschüttet.",
+    "Gewinnschätzungen +2,5 % in 30 Tagen (5× angehoben, 0× gesenkt); Kurs 79,22 € über dem 200-Tage-Schnitt (76,32 €), MACD gerade nach oben gekreuzt (technisches Kaufsignal)."
    ],
    "risks": [
-    "MACD (Trend-Indikator) zurzeit negativ; der Kurs liegt knapp unter dem 52-Wochen-Hoch 682,16 $ – wenig Abstand nach oben bis zum Widerstand.",
-    "Gewinnschätzungen kaum verändert (+0,1 % in 30 Tagen) – der Anlass ist eher Aktionärsrendite als neues Wachstum.",
-    "Politisches Risiko: Ein US-Gesetzentwurf (Credit Card Competition Act) würde mehr Wettbewerb bei der Abwicklung von Kartenzahlungen bringen.",
-    "Langfristig Konkurrenz durch Stablecoins (an den Dollar gekoppelte Kryptowährungen) bei Auslandszahlungen."
+    "Die Commerzbank-Integration ist konfliktreich; bei der Hauptversammlung am 4.2.2027 will Chef Orcel fast den ganzen Aufsichtsrat austauschen.",
+    "Wegen des Aktientauschs gibt es mehr UniCredit-Aktien (Verwässerung).",
+    "Bankaktien waren zuletzt schwach; der Widerstand bei 82,60 € (+4,3 %) wurde schon oft nicht überwunden.",
+    "Der Anlass ist weniger frisch (Quartalszahlen 9.11., Rating 14.12.); keine Hochstufung durch eine große Bank."
    ],
-   "entry": "Kleine erste Tranche um 650–665 $, Aufstocken bei Rücksetzern zur Unterstützung 603,12 $ (−8,8 %).",
-   "stop": "Schlusskurs unter 580 $ (unter der starken Unterstützung 583,71 $; −12,3 %).",
-   "targets": "Widerstände 668,31 $ (+1,1 %) und 681,99 $ (+3,1 %); Analysten-Ø-Ziel 732,21 $ (+10,7 %).",
-   "horizon": "6–12 Monate (nächste Zahlen voraussichtlich 28.01.2027, Termin noch nicht bestätigt).",
+   "entry": "Zone 75,5–77,5 € (Unterstützung 75,47 €, −4,7 %; 200-Tage-Schnitt 76,32 €, −3,7 %), oder nach einem Schlusskurs über 82,60 € (+4,3 %).",
+   "stop": "Schlusskurs unter 72,00 € (−9,1 %), unter der Unterstützung 72,92 €.",
+   "targets": "Widerstand 82,60 € (+4,3 %), 52-Wochen-Hoch 86,42 € (+9,1 %); Analysten-Ø-Ziel 100,76 € (+27,2 %).",
+   "horizon": "6–12 Monate (Commerzbank-Hauptversammlung 4.2.2027; nächste Zahlen 9.2.2027, voraussichtlich).",
    "sources": [
     {
-     "title": "Mastercard: Dividend and $16 Billion Share Repurchase Program (PDF)",
-     "url": "https://s25.q4cdn.com/479285134/files/doc_news/Mastercard-Board-of-Directors-Announces-Quarterly-Dividend-and-16-Billion-Share-Repurchase-Program-2026.pdf"
+     "title": "Handelsblatt: Unicredit steigert Commerzbank-Anteil auf fast 50 Prozent",
+     "url": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/bankenuebernahme-unicredit-steigert-commerzbank-anteil-auf-fast-50-prozent/100275757.html"
     },
     {
-     "title": "Finviz/Business Wire: Mastercard dividend and buyback",
-     "url": "https://finviz.com/news/428887/mastercard-board-of-directors-announces-quarterly-dividend-and-16-billion-share-repurchase-program"
+     "title": "finanzen.net: Unicredit hält knapp 50 Prozent an der Commerzbank",
+     "url": "https://www.finanzen.net/nachricht/aktien/unicredit-haelt-knapp-50-prozent-an-der-commerzbank-16106029"
     },
     {
-     "title": "Zacks: Mastercard boosts shareholder returns",
-     "url": "https://www.zacks.com/stock/news/3038374/mastercard-boosts-shareholder-returns-with-dividend-hike-16b-buyback"
+     "title": "MT Newswires via Webull: S&P raises UniCredit rating",
+     "url": "https://www.webull.com/news/16095749158519808"
     },
     {
-     "title": "FX News Group: Mastercard declares dividend, approves $16bn buyback",
-     "url": "https://fxnewsgroup.com/forex-news/payments/mastercard-bod-declares-quarterly-dividend-approves-16bn-share-repurchase-program/"
+     "title": "ad-hoc-news: S&P lifts UniCredit issuer rating to A",
+     "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/unicredit-stock-s-und-p-lifts-issuer-rating-to-a-after-commerzbank-offer/70675371"
+    },
+    {
+     "title": "Investing.com: UniCredit Q3 2026 earnings call transcript",
+     "url": "https://in.investing.com/news/stock-market-news/earnings-call-transcript-unicredit-tops-q3-2026-forecasts-lifts-guidance-93CH-5689823"
+    }
+   ]
+  },
+  {
+   "sector": "Industrie",
+   "ticker": "RR",
+   "symbol": "RR.L",
+   "name": "Rolls-Royce",
+   "type": "Aktie",
+   "headline": "Rolls-Royce: neuer U-Boot-Reaktor-Auftrag und laufender 1,5-Mrd.-£-Rückkauf",
+   "strength": "mittel",
+   "why": [
+    "Am 14.12.2026 erhielt Rolls-Royce vom britischen Verteidigungsministerium einen Auftrag über 600 Mio. £ zum Ausbau des Reaktorwerks in Derby (Antriebe für britische und australische U-Boote).",
+    "Am 12.11.2026 bestätigte der Konzern seine Jahresprognose (bereinigter operativer Gewinn 4,7–4,9 Mrd. £) und startete einen Aktienrückkauf über bis zu 1,5 Mrd. £ bis spätestens 23.2.2027.",
+    "Analysten hoben die Gewinnschätzung in 30 Tagen um 1,0 % an (90 Tage +4,1 %); 90 % raten zum Kauf (vor 3 Monaten 80 %).",
+    "Technisch: Kurs 1.425,8 Pence liegt 5,8 % über dem 200-Tage-Schnitt (1.348,2 Pence), MACD positiv, RSI 59,5."
+   ],
+   "risks": [
+    "Der Auftrag ist im Verhältnis zum Börsenwert (≈ 116 Mrd. £) klein; Prognose und Rückkauf liegen schon gut 5 Wochen zurück.",
+    "Am 2.12. fiel die 50-Tage-Linie unter die 200-Tage-Linie („Death Cross“) – technisch ein Warnzeichen.",
+    "Die Flugstunden der Großtriebwerke, die das Wartungsgeschäft antreiben, sollen 2026 eher am unteren Ende der Spanne liegen.",
+    "Die Aktie notiert in Pence – für Euro-Anleger kommt ein Währungsrisiko dazu."
+   ],
+   "entry": "Teilkäufe in der Zone 1.380–1.426 Pence (bis −3,2 %); zweite Zone 1.329–1.350 Pence (Unterstützung 1.329,3, −6,8 %; 200-Tage-Schnitt 1.348,2, −5,4 %). Ein Schlusskurs über 1.513 Pence (+6,1 %) wäre ein Ausbruchssignal.",
+   "stop": "Schlusskurs unter 1.300 Pence (−8,8 %), unter Unterstützung und 200-Tage-Schnitt.",
+   "targets": "Widerstände 1.513 Pence (+6,1 %) und 1.570 Pence (+10,1 %), 52-Wochen-Hoch 1.586 Pence (+11,2 %); Analysten-Ø-Ziel 1.751 Pence (+22,8 %).",
+   "horizon": "3–6 Monate (Jahreszahlen mit neuen Mittelfristzielen am 25.2.2027).",
+   "sources": [
+    {
+     "title": "Rolls-Royce: Pressemitteilung 14.12.2026",
+     "url": "https://www.rolls-royce.com/media/press-releases/2026/14-12-2026-rr-awarded-site-expansion-contract-to-support-uk-and-australia-submarines-programmes.aspx"
+    },
+    {
+     "title": "UK Defence Journal: Rolls-Royce wins £600m Derby reactor contract",
+     "url": "https://ukdefencejournal.org.uk/rolls-royce-wins-six-hundred-million-derby-reactor-contract/"
+    },
+    {
+     "title": "RNS 12.11.2026: Acceleration of phasing of share buybacks",
+     "url": "https://www.ticker.app/lse/RR./rns/2026-11-12/Acceleration-of-phasing-of-share-buybacks/9136C"
+    },
+    {
+     "title": "EuropaWire: Rolls-Royce reaffirms 2026 guidance (Firmenmeldung)",
+     "url": "https://news.europawire.eu/rolls-royce-reaffirms-2026-guidance-and-accelerates-buybacks-with-1-5-billion-interim-programme/eu-press-release/2026/11/12/18/27/03/187477/"
+    },
+    {
+     "title": "Morningstar/Alliance News: Rolls-Royce backs outlook, plans new buyback",
+     "url": "https://global.morningstar.com/en-gb/news/alliance-news/1794474626560411000/rolls-royce-backs-outlook-plans-new-buyback-amid-strong-second-half"
     }
    ]
   },
   {
    "sector": "Konsum (zyklisch)",
-   "ticker": "ABNB",
-   "symbol": "ABNB",
-   "name": "Airbnb",
+   "ticker": "CCL",
+   "symbol": "CCL",
+   "name": "Carnival",
    "type": "Aktie",
-   "headline": "Airbnb: JPMorgan und Piper Sandler stufen am selben Tag auf „Overweight“ hoch",
+   "headline": "Carnival: Rekordjahr, Rekordbuchungen, Dividende +33 %",
    "strength": "mittel",
    "why": [
-    "Am 11.12.2026 stufte JPMorgan Airbnb von „Neutral“ auf „Overweight“ (übergewichten) hoch, Kursziel 225 $ (vorher 202 $); Gründe: Preisstrategie, KI-Reiseplanung, viele exklusive Unterkünfte und neue Bereiche wie Hotels und Erlebnisse.",
-    "Am selben Tag stufte auch Piper Sandler auf „Overweight“ hoch (Kursziel 215 $ statt 180 $).",
-    "Analysten heben die Gewinnschätzungen leicht an (+2,6 % in 90 Tagen, 25× angehoben, 10× gesenkt).",
-    "Technisch: Kurs 189,61 $ liegt 22,8 % über dem 200-Tage-Schnitt, MACD positiv, RSI 60 – kräftig, aber nicht überhitzt."
+    "Carnival meldete am 18.12.2026 für das Geschäftsjahr 2026 Rekordumsatz (27,7 Mrd. $) und bereinigten Rekordgewinn (3,1 Mrd. $); die Schulden sanken um 3,6 Mrd. $ auf 23 Mrd. $.",
+    "Für 2027 sind schon fast zwei Drittel der Kapazität zu Rekordpreisen gebucht; Kundenanzahlungen erreichten den Rekord von 7,7 Mrd. $.",
+    "Die Quartalsdividende steigt von 0,15 $ auf 0,20 $ (+33 %); für 2027 erwartet Carnival rund 2,50 $ Gewinn je Aktie.",
+    "Die Aktie stieg am 18.12. um 6,5 % auf 31,25 $; Kurs 16,6 % über dem 200-Tage-Schnitt, MACD gerade nach oben gekreuzt (technisches Kaufsignal)."
    ],
    "risks": [
-    "Kurs knapp unter dem Widerstand 193,45 $ und dem 52-Wochen-Hoch 197,87 $; die Aktie ist 2026 schon stark gestiegen.",
-    "Das Analysten-Ø-Ziel (208,38 $) liegt nur 9,9 % über dem Kurs; nur 64 % der Analysten raten zum Kauf.",
-    "Strengere Regeln für Kurzzeitvermietung in vielen Städten (z. B. New York).",
-    "Reisebuchungen leiden schnell, wenn die Konjunktur schwächer wird."
+    "Der Umsatz im 4. Quartal und der Gewinnausblick 2027 (≈ 2,50 $ je Aktie, erwartet ≈ 2,56 $) lagen knapp unter den Analystenschätzungen; fürs 1. Quartal 2027 erwartet Carnival nur ≈ 0,07 $ je Aktie.",
+    "Teurer Treibstoff (Ölpreis wegen der Golf-Krise hoch) und Wechselkurse belasten Anfang 2027.",
+    "23 Mrd. $ Schulden; Reiseaktien leiden stark, wenn die Konjunktur schwächelt.",
+    "RSI 63 – nach dem Kurssprung wenig Luft bis zur Überhitzungsmarke 70; Widerstand 31,59 $ direkt über dem Kurs."
    ],
-   "entry": "Kleine erste Tranche um 182–190 $; mehr erst bei einem Schlusskurs über 197,87 $ (52-Wochen-Hoch) oder bei Rücksetzern zur Unterstützung 165,05 $ (−13,0 %).",
-   "stop": "Schlusskurs unter 160 $ (unter der Unterstützung 165,05 $; −15,6 %).",
-   "targets": "Widerstand 193,45 $ (+2,0 %), 52-Wochen-Hoch 197,87 $ (+4,4 %); Analysten-Ø-Ziel 208,38 $ (+9,9 %), JPMorgan-Ziel 225 $ (+18,7 %).",
-   "horizon": "6–12 Monate (nächste Zahlen voraussichtlich 11.02.2027, Termin noch nicht bestätigt).",
+   "entry": "Rücksetzer in die Zone 30,16–30,50 $ (Unterstützung 30,16 $, −3,5 %), oder nach einem Schlusskurs über dem Widerstand 31,59 $ (+1,1 %).",
+   "stop": "Schlusskurs unter 29,30 $ (−6,2 %) – dann wäre der Kurssprung nach den Zahlen wieder weg.",
+   "targets": "Widerstand 32,90 $ (+5,3 %), 52-Wochen-Hoch 34,03 $ (+8,9 %); Analysten-Ø-Ziel 35,53 $ (+13,7 %).",
+   "horizon": "3–6 Monate (nächste Zahlen 29.3.2027, voraussichtlich).",
    "sources": [
     {
-     "title": "CNBC: Why JPMorgan sees more gains for Airbnb",
-     "url": "https://www.cnbc.com/2026/12/11/airbnb-jpmorgan-upgrade-2027.html"
+     "title": "Carnival: Q4-2026-Ergebnis (SEC 8-K, 18.12.2026)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000815097/000081509726000121/a20264qearningsrelease8-k.htm"
     },
     {
-     "title": "Benzinga: Why is Airbnb stock climbing Friday?",
-     "url": "https://www.benzinga.com/analyst-stock-ratings/upgrades/26/12/64079466/why-is-airbnb-stock-climbing-friday"
+     "title": "Yahoo Finance: Carnival CEO sees bookings stretch to unprecedented levels",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/royal-caribbean-soars-7-carnival-165753675.html"
     },
     {
-     "title": "Finviz: 2 bull notes lift Airbnb stock",
-     "url": "https://finviz.com/news/432789/2-bull-notes-lift-airbnb-stock-near-5-year-highs"
+     "title": "Seatrade Cruise News: Carnival boosts dividend to 20 cents/share",
+     "url": "https://www.seatrade-cruise.com/finance-legal-regulatory/carnival-boosts-dividend-to-20-cents-share"
     },
     {
-     "title": "MarketBeat: Airbnb upgraded at Piper Sandler",
-     "url": "https://www.marketbeat.com/instant-alerts/analyst-airbnb-nasdaq-abnb-upgraded-to-overweight-at-piper-sandler-2026-12-11/"
+     "title": "Investing.com: Carnival Q4 2026 slides",
+     "url": "https://www.investing.com/news/company-news/carnival-q4-2026-slides-record-profits-bookings-at-alltime-highs-93CH-5095372"
     }
    ]
   },
   {
-   "sector": "Energie",
-   "ticker": "SHEL",
-   "symbol": "SHEL",
-   "name": "Shell (US-Aktie, ADR)",
+   "sector": "Rohstoffe",
+   "ticker": "NUE",
+   "symbol": "NUE",
+   "name": "Nucor",
    "type": "Aktie",
-   "headline": "Shell: RBC stuft auf „Outperform“ hoch – erwartet höhere Dividende",
-   "strength": "schwach",
+   "headline": "Nucor: höhere Stahlpreise – Gewinnausblick fürs 4. Quartal deutlich über Vorquartal",
+   "strength": "mittel",
    "why": [
-    "Am 07.12.2026 stufte RBC Shell von „Sector Perform“ auf „Outperform“ hoch und hob das Kursziel für die Londoner Aktie von 4.100 auf 4.500 Pence; RBC erwartet zu den Jahreszahlen eine um rund 20 % höhere Dividende (Erwartung, nicht beschlossen).",
-    "Shell kauft laufend eigene Aktien zurück (Programm über 5 Mrd. $, angekündigt am 29.10.).",
-    "Analysten haben die Gewinnschätzung für das nächste Geschäftsjahr in 30 Tagen um 4,4 % angehoben; Ø-Kursziel 111,59 $.",
-    "Technisch: Kurs 92,55 $ knapp über dem 200-Tage-Schnitt (+1,4 %), MACD positiv, RSI 35 – eher schwach, nicht überhitzt."
+    "Der größte US-Stahlhersteller erwartet laut Mitteilung vom 17.12.2026 für das 4. Quartal 6,70–6,80 $ Gewinn je Aktie, nach 5,80 $ im 3. Quartal und 1,64 $ vor einem Jahr – dank höherer Verkaufspreise.",
+    "Im 4. Quartal kaufte Nucor rund 2,38 Mio. eigene Aktien zurück; 2026 flossen bisher etwa 2,09 Mrd. $ über Rückkäufe und Dividenden an die Aktionäre.",
+    "Analysten hoben die Gewinnschätzung für 2027 in 30 Tagen um 10,5 % an (6× angehoben, 0× gesenkt); 94 % raten zum Kauf (vor 3 Monaten 76 %).",
+    "Kurs 266,66 $ liegt 12,6 % über dem 200-Tage-Schnitt (236,77 $), RSI 57."
    ],
    "risks": [
-    "Der Ölpreis fiel am 11.12. um fast 6 % auf den tiefsten Stand seit August; Shell verlor an dem Tag 5,4 %. Fällt Öl weiter, leiden alle Ölwerte.",
-    "Nur 44 % der Analysten raten zum Kauf.",
-    "Der Kurs liegt nur 1,4 % über dem 200-Tage-Schnitt – fällt er darunter, wäre der langfristige Trend angeschlagen.",
-    "Die erhoffte Dividendenerhöhung ist nur eine Bank-Erwartung; Entscheidung erst mit den Jahreszahlen (voraussichtlich Anfang Februar)."
+    "Stahl ist ein Zyklus-Geschäft: Fallen Preise oder Nachfrage aus Bau und Industrie, sinken die Gewinne schnell; die Absatzmengen gehen im 4. Quartal laut Nucor schon zurück.",
+    "Das hohe US-Preisniveau hängt auch an Importzöllen – politische Änderungen wären ein Risiko.",
+    "Der MACD (Trend-Indikator) ist noch negativ, und der Kurs steht direkt unter dem starken Widerstand 268,47 $ (+0,7 %).",
+    "Insider verkauften in 90 Tagen Aktien für ≈ 6,5 Mio. $ (keine Käufe)."
    ],
-   "entry": "Nur kleine Position: um 88,50–92,50 $ (Unterstützung 88,57 $, −4,3 %); nicht aufstocken, solange der Ölpreis weiter fällt.",
-   "stop": "Schlusskurs unter 85,50 $ (unter der starken Unterstützung 86,00 $; −7,6 %).",
-   "targets": "Widerstände 94,70 $ (+2,3 %) und 99,64 $ (+7,7 %); Analysten-Ø-Ziel 111,59 $ (+20,6 %).",
-   "horizon": "3–12 Monate (Jahreszahlen voraussichtlich Anfang Februar 2027, Termin noch nicht bestätigt).",
+   "entry": "Rücksetzer in die Zone 253,50–258 $ (Unterstützung 253,55 $, −4,9 %), oder nach einem Schlusskurs über dem Widerstand 268,47 $ (+0,7 %).",
+   "stop": "Schlusskurs unter 247 $ (−7,4 %), unter der Unterstützung 253,55 $.",
+   "targets": "Widerstand 280,11 $ (+5,0 %), 52-Wochen-Hoch 287,70 $ (+7,9 %); Analysten-Ø-Ziel 306,19 $ (+14,8 %).",
+   "horizon": "3–6 Monate (nächste Zahlen 27.1.2027 nach US-Börsenschluss, vom Unternehmen angekündigt).",
    "sources": [
     {
-     "title": "dpa-AFX/finanzen.net: RBC hebt Shell auf 'Outperform' – Ziel 4500 Pence",
-     "url": "https://www.finanzen.net/nachricht/aktien/analyse-flash-rbc-hebt-shell-auf-outperform-ziel-4500-pence-16105258"
+     "title": "Nucor: Guidance for the Fourth Quarter of 2026 (PR Newswire)",
+     "url": "https://www.prnewswire.com/news-releases/nucor-announces-guidance-for-the-fourth-quarter-of-2026-earnings-302970114.html"
     },
     {
-     "title": "Investing.com: RBC hebt Shell auf Outperform",
-     "url": "https://de.investing.com/news/economy-news/analyseflash-rbc-hebt-shell-auf-outperform--ziel-4500-pence-3800213"
-    },
-    {
-     "title": "The Market Reporter: Shell upgraded on hopes of a 20% dividend rise",
-     "url": "https://www.themarketreporter.co.uk/a/9e87b7f8/shell-upgraded-on-hopes-of-a-20-dividend-rise"
-    },
-    {
-     "title": "SEC 6-K: Shell Aktienrückkauf",
-     "url": "https://www.sec.gov/Archives/edgar/data/0001306965/000117184326007817/f6k_120126.htm"
-    },
-    {
-     "title": "CNBC: Oil price 11.12.2026",
-     "url": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html"
+     "title": "Zacks via Yahoo Finance: Nucor projects strong Q4 earnings",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/nucor-projects-strong-q4-earnings-135700640.html"
     }
    ]
   }

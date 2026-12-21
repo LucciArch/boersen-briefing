@@ -1,6 +1,72 @@
 {
  "picks": [
   {
+   "id": "KW 52 (21.–24.12.2026)|UCG",
+   "week": "KW 52 (21.–24.12.2026)",
+   "created": "2026-12-21",
+   "sector": "Finanzen",
+   "ticker": "UCG",
+   "symbol": "UCG.MI",
+   "name": "UniCredit",
+   "strength": "mittel",
+   "status": "wartet auf ersten Handelstag"
+  },
+  {
+   "id": "KW 52 (21.–24.12.2026)|RR",
+   "week": "KW 52 (21.–24.12.2026)",
+   "created": "2026-12-21",
+   "sector": "Industrie",
+   "ticker": "RR",
+   "symbol": "RR.L",
+   "name": "Rolls-Royce",
+   "strength": "mittel",
+   "status": "wartet auf ersten Handelstag"
+  },
+  {
+   "id": "KW 52 (21.–24.12.2026)|NUE",
+   "week": "KW 52 (21.–24.12.2026)",
+   "created": "2026-12-21",
+   "sector": "Rohstoffe",
+   "ticker": "NUE",
+   "symbol": "NUE",
+   "name": "Nucor",
+   "strength": "mittel",
+   "status": "wartet auf ersten Handelstag"
+  },
+  {
+   "id": "KW 52 (21.–24.12.2026)|HUM",
+   "week": "KW 52 (21.–24.12.2026)",
+   "created": "2026-12-21",
+   "sector": "Gesundheit & Pharma",
+   "ticker": "HUM",
+   "symbol": "HUM",
+   "name": "Humana",
+   "strength": "stark",
+   "status": "wartet auf ersten Handelstag"
+  },
+  {
+   "id": "KW 52 (21.–24.12.2026)|CCL",
+   "week": "KW 52 (21.–24.12.2026)",
+   "created": "2026-12-21",
+   "sector": "Konsum (zyklisch)",
+   "ticker": "CCL",
+   "symbol": "CCL",
+   "name": "Carnival",
+   "strength": "mittel",
+   "status": "wartet auf ersten Handelstag"
+  },
+  {
+   "id": "KW 52 (21.–24.12.2026)|AVGO",
+   "week": "KW 52 (21.–24.12.2026)",
+   "created": "2026-12-21",
+   "sector": "Technologie",
+   "ticker": "AVGO",
+   "symbol": "AVGO",
+   "name": "Broadcom",
+   "strength": "stark",
+   "status": "wartet auf ersten Handelstag"
+  },
+  {
    "id": "KW 51 (14.–18.12.2026)|SHEL",
    "week": "KW 51 (14.–18.12.2026)",
    "created": "2026-12-13",
@@ -353,12 +419,12 @@
    "entry_date": "2026-11-23",
    "entry": 76.5,
    "bench_entry": 724.33,
-   "last_date": "2026-12-17",
-   "last": 78.27,
-   "ret": 0.0231,
+   "last_date": "2026-12-18",
+   "last": 79.22,
+   "ret": 0.0356,
    "bench_ret": 0.0042,
-   "excess": 0.0189,
-   "days": 18
+   "excess": 0.0314,
+   "days": 19
   },
   {
    "id": "KW 48 (23.–27.11.2026)|REGN",
@@ -479,12 +545,12 @@
    "entry_date": "2026-11-19",
    "entry": 81.75,
    "bench_entry": 737.46,
-   "last_date": "2026-12-17",
-   "last": 78.27,
-   "ret": -0.0426,
+   "last_date": "2026-12-18",
+   "last": 79.22,
+   "ret": -0.0309,
    "bench_ret": -0.0137,
-   "excess": -0.0289,
-   "days": 20,
+   "excess": -0.0172,
+   "days": 21,
    "4w": {
     "date": "2026-12-17",
     "ret": -0.0426,
@@ -597,7 +663,7 @@
    }
   }
  ],
- "updated": "2026-12-19T07:22+01:00",
+ "updated": "2026-12-21T07:34+01:00",
  "benchmark": "S&P 500 (SPY)",
  "method": "Einstieg zum Eröffnungskurs des ersten Handelstags ab Veröffentlichung; Vergleich mit dem S&P-500-ETF SPY über denselben Zeitraum; Kursentwicklung in Handelswährung, ohne Dividenden und Gebühren.",
  "stats": {
@@ -606,9 +672,9 @@
    "beat": 17,
    "positive": 18,
    "hit_rate": 0.6071,
-   "avg_ret": 0.0581,
+   "avg_ret": 0.0589,
    "avg_bench": 0.0017,
-   "avg_excess": 0.0564
+   "avg_excess": 0.0572
   },
   "4w": {
    "n": 6,

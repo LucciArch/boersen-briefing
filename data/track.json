@@ -31,7 +31,16 @@
    "symbol": "NUE",
    "name": "Nucor",
    "strength": "mittel",
-   "status": "wartet auf ersten Handelstag"
+   "status": "läuft",
+   "entry_date": "2026-12-21",
+   "entry": 268.01,
+   "bench_entry": 731.34,
+   "last_date": "2026-12-21",
+   "last": 265.7,
+   "ret": -0.0086,
+   "bench_ret": 0.0002,
+   "excess": -0.0088,
+   "days": 0
   },
   {
    "id": "KW 52 (21.–24.12.2026)|HUM",
@@ -42,7 +51,16 @@
    "symbol": "HUM",
    "name": "Humana",
    "strength": "stark",
-   "status": "wartet auf ersten Handelstag"
+   "status": "läuft",
+   "entry_date": "2026-12-21",
+   "entry": 433.72,
+   "bench_entry": 731.34,
+   "last_date": "2026-12-21",
+   "last": 439.91,
+   "ret": 0.0143,
+   "bench_ret": 0.0002,
+   "excess": 0.0141,
+   "days": 0
   },
   {
    "id": "KW 52 (21.–24.12.2026)|CCL",
@@ -53,7 +71,16 @@
    "symbol": "CCL",
    "name": "Carnival",
    "strength": "mittel",
-   "status": "wartet auf ersten Handelstag"
+   "status": "läuft",
+   "entry_date": "2026-12-21",
+   "entry": 31.24,
+   "bench_entry": 731.34,
+   "last_date": "2026-12-21",
+   "last": 31.09,
+   "ret": -0.0048,
+   "bench_ret": 0.0002,
+   "excess": -0.005,
+   "days": 0
   },
   {
    "id": "KW 52 (21.–24.12.2026)|AVGO",
@@ -64,7 +91,16 @@
    "symbol": "AVGO",
    "name": "Broadcom",
    "strength": "stark",
-   "status": "wartet auf ersten Handelstag"
+   "status": "läuft",
+   "entry_date": "2026-12-21",
+   "entry": 393.81,
+   "bench_entry": 731.34,
+   "last_date": "2026-12-21",
+   "last": 399.79,
+   "ret": 0.0152,
+   "bench_ret": 0.0002,
+   "excess": 0.015,
+   "days": 0
   },
   {
    "id": "KW 51 (14.–18.12.2026)|SHEL",
@@ -79,12 +115,12 @@
    "entry_date": "2026-12-14",
    "entry": 93.33,
    "bench_entry": 707.55,
-   "last_date": "2026-12-18",
-   "last": 93.62,
-   "ret": 0.0031,
-   "bench_ret": 0.028,
-   "excess": -0.0249,
-   "days": 4
+   "last_date": "2026-12-21",
+   "last": 95.28,
+   "ret": 0.0209,
+   "bench_ret": 0.0338,
+   "excess": -0.0129,
+   "days": 5
   },
   {
    "id": "KW 51 (14.–18.12.2026)|MA",
@@ -99,12 +135,12 @@
    "entry_date": "2026-12-14",
    "entry": 661.14,
    "bench_entry": 707.55,
-   "last_date": "2026-12-18",
-   "last": 654.8,
-   "ret": -0.0096,
-   "bench_ret": 0.028,
-   "excess": -0.0376,
-   "days": 4
+   "last_date": "2026-12-21",
+   "last": 658.99,
+   "ret": -0.0033,
+   "bench_ret": 0.0338,
+   "excess": -0.0371,
+   "days": 5
   },
   {
    "id": "KW 51 (14.–18.12.2026)|LLY",
@@ -119,12 +155,12 @@
    "entry_date": "2026-12-14",
    "entry": 1368.95,
    "bench_entry": 707.55,
-   "last_date": "2026-12-18",
-   "last": 1315.0,
-   "ret": -0.0394,
-   "bench_ret": 0.028,
-   "excess": -0.0674,
-   "days": 4
+   "last_date": "2026-12-21",
+   "last": 1314.47,
+   "ret": -0.0398,
+   "bench_ret": 0.0338,
+   "excess": -0.0736,
+   "days": 5
   },
   {
    "id": "KW 51 (14.–18.12.2026)|CSCO",
@@ -139,12 +175,12 @@
    "entry_date": "2026-12-14",
    "entry": 119.07,
    "bench_entry": 707.55,
-   "last_date": "2026-12-18",
-   "last": 130.97,
-   "ret": 0.0999,
-   "bench_ret": 0.028,
-   "excess": 0.0719,
-   "days": 4
+   "last_date": "2026-12-21",
+   "last": 131.5,
+   "ret": 0.1044,
+   "bench_ret": 0.0338,
+   "excess": 0.0706,
+   "days": 5
   },
   {
    "id": "KW 51 (14.–18.12.2026)|ABNB",
@@ -159,12 +195,12 @@
    "entry_date": "2026-12-14",
    "entry": 190.175,
    "bench_entry": 707.55,
-   "last_date": "2026-12-18",
-   "last": 184.37,
-   "ret": -0.0305,
-   "bench_ret": 0.028,
-   "excess": -0.0585,
-   "days": 4
+   "last_date": "2026-12-21",
+   "last": 185.18,
+   "ret": -0.0263,
+   "bench_ret": 0.0338,
+   "excess": -0.0601,
+   "days": 5
   },
   {
    "id": "KW 50 (07.–11.12.2026)|PWR",
@@ -179,12 +215,12 @@
    "entry_date": "2026-12-07",
    "entry": 634.71,
    "bench_entry": 724.86,
-   "last_date": "2026-12-18",
-   "last": 658.01,
-   "ret": 0.0367,
-   "bench_ret": 0.0035,
-   "excess": 0.0332,
-   "days": 9
+   "last_date": "2026-12-21",
+   "last": 662.64,
+   "ret": 0.044,
+   "bench_ret": 0.0091,
+   "excess": 0.0349,
+   "days": 10
   },
   {
    "id": "KW 50 (07.–11.12.2026)|NUE",
@@ -199,12 +235,12 @@
    "entry_date": "2026-12-07",
    "entry": 273.5,
    "bench_entry": 724.86,
-   "last_date": "2026-12-18",
-   "last": 266.66,
-   "ret": -0.025,
-   "bench_ret": 0.0035,
-   "excess": -0.0285,
-   "days": 9
+   "last_date": "2026-12-21",
+   "last": 265.7,
+   "ret": -0.0285,
+   "bench_ret": 0.0091,
+   "excess": -0.0376,
+   "days": 10
   },
   {
    "id": "KW 50 (07.–11.12.2026)|MCK",
@@ -219,12 +255,12 @@
    "entry_date": "2026-12-07",
    "entry": 1084.45,
    "bench_entry": 724.86,
-   "last_date": "2026-12-18",
-   "last": 1058.97,
-   "ret": -0.0235,
-   "bench_ret": 0.0035,
-   "excess": -0.027,
-   "days": 9
+   "last_date": "2026-12-21",
+   "last": 1059.04,
+   "ret": -0.0234,
+   "bench_ret": 0.0091,
+   "excess": -0.0325,
+   "days": 10
   },
   {
    "id": "KW 50 (07.–11.12.2026)|MA",
@@ -239,12 +275,12 @@
    "entry_date": "2026-12-07",
    "entry": 675.92,
    "bench_entry": 724.86,
-   "last_date": "2026-12-18",
-   "last": 654.8,
-   "ret": -0.0312,
-   "bench_ret": 0.0035,
-   "excess": -0.0347,
-   "days": 9
+   "last_date": "2026-12-21",
+   "last": 658.99,
+   "ret": -0.025,
+   "bench_ret": 0.0091,
+   "excess": -0.0341,
+   "days": 10
   },
   {
    "id": "KW 50 (07.–11.12.2026)|ANET",
@@ -259,12 +295,12 @@
    "entry_date": "2026-12-07",
    "entry": 187.41,
    "bench_entry": 724.86,
-   "last_date": "2026-12-18",
-   "last": 226.2,
-   "ret": 0.207,
-   "bench_ret": 0.0035,
-   "excess": 0.2035,
-   "days": 9
+   "last_date": "2026-12-21",
+   "last": 230.67,
+   "ret": 0.2308,
+   "bench_ret": 0.0091,
+   "excess": 0.2217,
+   "days": 10
   },
   {
    "id": "KW 50 (07.–11.12.2026)|ABNB",
@@ -279,12 +315,12 @@
    "entry_date": "2026-12-07",
    "entry": 180.92,
    "bench_entry": 724.86,
-   "last_date": "2026-12-18",
-   "last": 184.37,
-   "ret": 0.0191,
-   "bench_ret": 0.0035,
-   "excess": 0.0156,
-   "days": 9
+   "last_date": "2026-12-21",
+   "last": 185.18,
+   "ret": 0.0235,
+   "bench_ret": 0.0091,
+   "excess": 0.0144,
+   "days": 10
   },
   {
    "id": "KW 49 (30.11.–04.12.2026)|URI",
@@ -299,12 +335,12 @@
    "entry_date": "2026-11-30",
    "entry": 1065.0,
    "bench_entry": 731.83,
-   "last_date": "2026-12-18",
-   "last": 1103.7,
-   "ret": 0.0363,
-   "bench_ret": -0.0061,
-   "excess": 0.0424,
-   "days": 14
+   "last_date": "2026-12-21",
+   "last": 1107.24,
+   "ret": 0.0397,
+   "bench_ret": -0.0005,
+   "excess": 0.0402,
+   "days": 15
   },
   {
    "id": "KW 49 (30.11.–04.12.2026)|NUE",
@@ -319,12 +355,12 @@
    "entry_date": "2026-11-30",
    "entry": 257.21,
    "bench_entry": 731.83,
-   "last_date": "2026-12-18",
-   "last": 266.66,
-   "ret": 0.0367,
-   "bench_ret": -0.0061,
-   "excess": 0.0428,
-   "days": 14
+   "last_date": "2026-12-21",
+   "last": 265.7,
+   "ret": 0.033,
+   "bench_ret": -0.0005,
+   "excess": 0.0335,
+   "days": 15
   },
   {
    "id": "KW 49 (30.11.–04.12.2026)|LLY",
@@ -339,12 +375,12 @@
    "entry_date": "2026-11-30",
    "entry": 1409.49,
    "bench_entry": 731.83,
-   "last_date": "2026-12-18",
-   "last": 1315.0,
-   "ret": -0.067,
-   "bench_ret": -0.0061,
-   "excess": -0.0609,
-   "days": 14
+   "last_date": "2026-12-21",
+   "last": 1314.47,
+   "ret": -0.0674,
+   "bench_ret": -0.0005,
+   "excess": -0.0669,
+   "days": 15
   },
   {
    "id": "KW 49 (30.11.–04.12.2026)|BLK",
@@ -359,12 +395,12 @@
    "entry_date": "2026-11-30",
    "entry": 1177.17,
    "bench_entry": 731.83,
-   "last_date": "2026-12-18",
-   "last": 1106.3101,
-   "ret": -0.0602,
-   "bench_ret": -0.0061,
-   "excess": -0.0541,
-   "days": 14
+   "last_date": "2026-12-21",
+   "last": 1117.8,
+   "ret": -0.0504,
+   "bench_ret": -0.0005,
+   "excess": -0.0499,
+   "days": 15
   },
   {
    "id": "KW 49 (30.11.–04.12.2026)|ANET",
@@ -379,12 +415,12 @@
    "entry_date": "2026-11-30",
    "entry": 178.72,
    "bench_entry": 731.83,
-   "last_date": "2026-12-18",
-   "last": 226.2,
-   "ret": 0.2657,
-   "bench_ret": -0.0061,
-   "excess": 0.2718,
-   "days": 14
+   "last_date": "2026-12-21",
+   "last": 230.67,
+   "ret": 0.2907,
+   "bench_ret": -0.0005,
+   "excess": 0.2912,
+   "days": 15
   },
   {
    "id": "KW 49 (30.11.–04.12.2026)|ABNB",
@@ -399,12 +435,12 @@
    "entry_date": "2026-11-30",
    "entry": 178.68,
    "bench_entry": 731.83,
-   "last_date": "2026-12-18",
-   "last": 184.37,
-   "ret": 0.0318,
-   "bench_ret": -0.0061,
-   "excess": 0.0379,
-   "days": 14
+   "last_date": "2026-12-21",
+   "last": 185.18,
+   "ret": 0.0364,
+   "bench_ret": -0.0005,
+   "excess": 0.0369,
+   "days": 15
   },
   {
    "id": "KW 48 (23.–27.11.2026)|UCG",
@@ -422,8 +458,8 @@
    "last_date": "2026-12-18",
    "last": 79.22,
    "ret": 0.0356,
-   "bench_ret": 0.0042,
-   "excess": 0.0314,
+   "bench_ret": 0.0099,
+   "excess": 0.0257,
    "days": 19
   },
   {
@@ -439,12 +475,12 @@
    "entry_date": "2026-11-23",
    "entry": 923.18,
    "bench_entry": 724.33,
-   "last_date": "2026-12-18",
-   "last": 1029.9,
+   "last_date": "2026-12-21",
+   "last": 1029.86,
    "ret": 0.1156,
-   "bench_ret": 0.0042,
-   "excess": 0.1114,
-   "days": 18
+   "bench_ret": 0.0099,
+   "excess": 0.1057,
+   "days": 19
   },
   {
    "id": "KW 48 (23.–27.11.2026)|PANW",
@@ -459,12 +495,12 @@
    "entry_date": "2026-11-23",
    "entry": 361.82,
    "bench_entry": 724.33,
-   "last_date": "2026-12-18",
-   "last": 487.45,
-   "ret": 0.3472,
-   "bench_ret": 0.0042,
-   "excess": 0.343,
-   "days": 18
+   "last_date": "2026-12-21",
+   "last": 493.26,
+   "ret": 0.3633,
+   "bench_ret": 0.0099,
+   "excess": 0.3534,
+   "days": 19
   },
   {
    "id": "KW 48 (23.–27.11.2026)|ITT",
@@ -479,12 +515,12 @@
    "entry_date": "2026-11-23",
    "entry": 210.89,
    "bench_entry": 724.33,
-   "last_date": "2026-12-18",
-   "last": 228.48,
-   "ret": 0.0834,
-   "bench_ret": 0.0042,
+   "last_date": "2026-12-21",
+   "last": 229.67,
+   "ret": 0.0891,
+   "bench_ret": 0.0099,
    "excess": 0.0792,
-   "days": 18
+   "days": 19
   },
   {
    "id": "KW 48 (23.–27.11.2026)|EL",
@@ -499,12 +535,12 @@
    "entry_date": "2026-11-23",
    "entry": 102.0,
    "bench_entry": 724.33,
-   "last_date": "2026-12-18",
-   "last": 107.63,
-   "ret": 0.0552,
-   "bench_ret": 0.0042,
-   "excess": 0.051,
-   "days": 18
+   "last_date": "2026-12-21",
+   "last": 104.33,
+   "ret": 0.0228,
+   "bench_ret": 0.0099,
+   "excess": 0.0129,
+   "days": 19
   },
   {
    "id": "KW 47 (16.–20.11.2026)|VRTX",
@@ -519,12 +555,12 @@
    "entry_date": "2026-11-19",
    "entry": 537.79,
    "bench_entry": 737.46,
-   "last_date": "2026-12-18",
-   "last": 524.96,
-   "ret": -0.0239,
-   "bench_ret": -0.0137,
-   "excess": -0.0102,
-   "days": 20,
+   "last_date": "2026-12-21",
+   "last": 524.14,
+   "ret": -0.0254,
+   "bench_ret": -0.0081,
+   "excess": -0.0173,
+   "days": 21,
    "4w": {
     "date": "2026-12-18",
     "ret": -0.0239,
@@ -548,8 +584,8 @@
    "last_date": "2026-12-18",
    "last": 79.22,
    "ret": -0.0309,
-   "bench_ret": -0.0137,
-   "excess": -0.0172,
+   "bench_ret": -0.0081,
+   "excess": -0.0228,
    "days": 21,
    "4w": {
     "date": "2026-12-17",
@@ -571,12 +607,12 @@
    "entry_date": "2026-11-19",
    "entry": 355.81,
    "bench_entry": 737.46,
-   "last_date": "2026-12-18",
-   "last": 487.45,
-   "ret": 0.37,
-   "bench_ret": -0.0137,
-   "excess": 0.3837,
-   "days": 20,
+   "last_date": "2026-12-21",
+   "last": 493.26,
+   "ret": 0.3863,
+   "bench_ret": -0.0081,
+   "excess": 0.3944,
+   "days": 21,
    "4w": {
     "date": "2026-12-18",
     "ret": 0.37,
@@ -597,12 +633,12 @@
    "entry_date": "2026-11-19",
    "entry": 209.03,
    "bench_entry": 737.46,
-   "last_date": "2026-12-18",
-   "last": 228.48,
-   "ret": 0.093,
-   "bench_ret": -0.0137,
-   "excess": 0.1067,
-   "days": 20,
+   "last_date": "2026-12-21",
+   "last": 229.67,
+   "ret": 0.0987,
+   "bench_ret": -0.0081,
+   "excess": 0.1068,
+   "days": 21,
    "4w": {
     "date": "2026-12-18",
     "ret": 0.093,
@@ -623,12 +659,12 @@
    "entry_date": "2026-11-19",
    "entry": 103.34,
    "bench_entry": 737.46,
-   "last_date": "2026-12-18",
-   "last": 107.63,
-   "ret": 0.0415,
-   "bench_ret": -0.0137,
-   "excess": 0.0552,
-   "days": 20,
+   "last_date": "2026-12-21",
+   "last": 104.33,
+   "ret": 0.0096,
+   "bench_ret": -0.0081,
+   "excess": 0.0177,
+   "days": 21,
    "4w": {
     "date": "2026-12-18",
     "ret": 0.0415,
@@ -648,12 +684,12 @@
    "entry_date": "2026-11-16",
    "entry": 640.0,
    "bench_entry": 749.66,
-   "last_date": "2026-12-18",
-   "last": 712.46,
-   "ret": 0.1132,
-   "bench_ret": -0.0297,
-   "excess": 0.1429,
-   "days": 23,
+   "last_date": "2026-12-21",
+   "last": 722.49,
+   "ret": 0.1289,
+   "bench_ret": -0.0243,
+   "excess": 0.1532,
+   "days": 24,
    "status": "läuft",
    "4w": {
     "date": "2026-12-15",
@@ -663,18 +699,18 @@
    }
   }
  ],
- "updated": "2026-12-21T07:34+01:00",
+ "updated": "2026-12-22T07:22+01:00",
  "benchmark": "S&P 500 (SPY)",
  "method": "Einstieg zum Eröffnungskurs des ersten Handelstags ab Veröffentlichung; Vergleich mit dem S&P-500-ETF SPY über denselben Zeitraum; Kursentwicklung in Handelswährung, ohne Dividenden und Gebühren.",
  "stats": {
   "now": {
-   "n": 28,
-   "beat": 17,
-   "positive": 18,
-   "hit_rate": 0.6071,
-   "avg_ret": 0.0589,
-   "avg_bench": 0.0017,
-   "avg_excess": 0.0572
+   "n": 32,
+   "beat": 19,
+   "positive": 20,
+   "hit_rate": 0.5938,
+   "avg_ret": 0.0553,
+   "avg_bench": 0.0064,
+   "avg_excess": 0.0488
   },
   "4w": {
    "n": 6,

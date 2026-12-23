@@ -9,7 +9,16 @@
    "symbol": "UCG.MI",
    "name": "UniCredit",
    "strength": "mittel",
-   "status": "wartet auf ersten Handelstag"
+   "status": "läuft",
+   "entry_date": "2026-12-21",
+   "entry": 79.64,
+   "bench_entry": 731.34,
+   "last_date": "2026-12-21",
+   "last": 80.17,
+   "ret": 0.0067,
+   "bench_ret": 0.0002,
+   "excess": 0.0065,
+   "days": 0
   },
   {
    "id": "KW 52 (21.–24.12.2026)|RR",
@@ -20,7 +29,16 @@
    "symbol": "RR.L",
    "name": "Rolls-Royce",
    "strength": "mittel",
-   "status": "wartet auf ersten Handelstag"
+   "status": "läuft",
+   "entry_date": "2026-12-21",
+   "entry": 1446.6,
+   "bench_entry": 731.34,
+   "last_date": "2026-12-21",
+   "last": 1476.8,
+   "ret": 0.0209,
+   "bench_ret": 0.0002,
+   "excess": 0.0207,
+   "days": 0
   },
   {
    "id": "KW 52 (21.–24.12.2026)|NUE",
@@ -115,12 +133,12 @@
    "entry_date": "2026-12-14",
    "entry": 93.33,
    "bench_entry": 707.55,
-   "last_date": "2026-12-21",
-   "last": 95.28,
-   "ret": 0.0209,
+   "last_date": "2026-12-22",
+   "last": 97.51,
+   "ret": 0.0448,
    "bench_ret": 0.0338,
-   "excess": -0.0129,
-   "days": 5
+   "excess": 0.011,
+   "days": 6
   },
   {
    "id": "KW 51 (14.–18.12.2026)|MA",
@@ -455,12 +473,18 @@
    "entry_date": "2026-11-23",
    "entry": 76.5,
    "bench_entry": 724.33,
-   "last_date": "2026-12-18",
-   "last": 79.22,
-   "ret": 0.0356,
+   "last_date": "2026-12-21",
+   "last": 80.17,
+   "ret": 0.048,
    "bench_ret": 0.0099,
-   "excess": 0.0257,
-   "days": 19
+   "excess": 0.0381,
+   "days": 20,
+   "4w": {
+    "date": "2026-12-21",
+    "ret": 0.048,
+    "bench": 0.0099,
+    "excess": 0.0381
+   }
   },
   {
    "id": "KW 48 (23.–27.11.2026)|REGN",
@@ -581,12 +605,12 @@
    "entry_date": "2026-11-19",
    "entry": 81.75,
    "bench_entry": 737.46,
-   "last_date": "2026-12-18",
-   "last": 79.22,
-   "ret": -0.0309,
+   "last_date": "2026-12-21",
+   "last": 80.17,
+   "ret": -0.0193,
    "bench_ret": -0.0081,
-   "excess": -0.0228,
-   "days": 21,
+   "excess": -0.0112,
+   "days": 22,
    "4w": {
     "date": "2026-12-17",
     "ret": -0.0426,
@@ -699,27 +723,27 @@
    }
   }
  ],
- "updated": "2026-12-22T07:22+01:00",
+ "updated": "2026-12-23T07:30+01:00",
  "benchmark": "S&P 500 (SPY)",
  "method": "Einstieg zum Eröffnungskurs des ersten Handelstags ab Veröffentlichung; Vergleich mit dem S&P-500-ETF SPY über denselben Zeitraum; Kursentwicklung in Handelswährung, ohne Dividenden und Gebühren.",
  "stats": {
   "now": {
-   "n": 32,
-   "beat": 19,
-   "positive": 20,
-   "hit_rate": 0.5938,
-   "avg_ret": 0.0553,
-   "avg_bench": 0.0064,
-   "avg_excess": 0.0488
+   "n": 34,
+   "beat": 22,
+   "positive": 22,
+   "hit_rate": 0.6471,
+   "avg_ret": 0.0542,
+   "avg_bench": 0.0061,
+   "avg_excess": 0.0482
   },
   "4w": {
-   "n": 6,
-   "beat": 4,
-   "positive": 4,
-   "hit_rate": 0.6667,
-   "avg_ret": 0.0776,
-   "avg_bench": -0.0268,
-   "avg_excess": 0.1045
+   "n": 7,
+   "beat": 5,
+   "positive": 5,
+   "hit_rate": 0.7143,
+   "avg_ret": 0.0734,
+   "avg_bench": -0.0216,
+   "avg_excess": 0.095
   },
   "12w": {
    "n": 0

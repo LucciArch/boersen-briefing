@@ -1,71 +1,71 @@
 {
- "updated": "2026-12-23T07:30+01:00",
- "updated_label": "Mi, 23.12.2026, 07:30 Uhr",
+ "updated": "2026-12-24T07:30+01:00",
+ "updated_label": "Do, 24.12.2026, 07:30 Uhr",
  "kind": "Tagesbriefing",
- "mood": "Die US-Rally macht Pause: Chipaktien brachen am Dienstag ein (Chip-Index −4,6 %), der S&P 500 verlor aber nur 0,4 %; der DAX stieg um 0,6 % bis knapp unter 26.000. Heute um 14:30 Uhr kommt die wichtigste Zahl der Woche: die US-Inflation (PCE).",
- "check_note": "Alle 13 Depot-Kurse (Di-Schluss, Xiaomi Mi-Handel) und alle 8 Markt-Werte mit mindestens 2 Quellen bestätigt. Der unabhängige Faktencheck fand keinen falschen Kurs, aber mehrere ungenaue Aussagen (u. a. Chip-Gesetz, Caterpillar, Amazon) – korrigiert. Achtung: Die Charts hinken nach, weil Yahoo Tagesdaten fehlen (US-Aktien bis 21.12., London-ETFs bis 17.12.); die Kurse hier im Briefing sind aktuell.",
+ "mood": "Weihnachtsrally: Der S&P 500 stieg um 0,8 %, der DAX um 1,4 %, Chipaktien erholten sich zum Teil. Rückenwind gibt die verlängerte Handelspause zwischen USA und China; Gegenwind bleibt die US-Kerninflation auf Drei-Jahres-Hoch.",
+ "check_note": "Alle 13 Depot-Kurse (Mi-Schluss, Xiaomi Do-Schluss) und alle 8 Markt-Werte mit mindestens 2 Quellen bestätigt. Der unabhängige Faktencheck fand keinen falschen Kurs, aber eine fehlende Nachricht (Sammelklage gegen Caterpillar) und mehrere ungenaue Aussagen – ergänzt und korrigiert. Zahlentermine hat noch kein Unternehmen bestätigt. Die Charts der London-ETFs und von AbbVie enden am 22.12., weil Yahoo Tagesdaten fehlen; die Kurse im Briefing sind aktuell.",
  "markets": [
   {
    "name": "S&P 500",
-   "value": "7.318,07",
-   "change": -0.42,
-   "note": "Di-Schluss (Yahoo, AP, CNBC), erstes Minus nach vier Gewinntagen. US-Terminkontrakte Mi früh leicht im Minus (CNBC, Yahoo).",
+   "value": "7.378,44",
+   "change": 0.82,
+   "note": "Mi-Schluss (Yahoo, AP, CNBC). 10 von 11 Branchen im Plus; das Minus vom Dienstag ist mehr als aufgeholt.",
    "nsrc": 3,
    "verified": true
   },
   {
    "name": "Nasdaq Comp.",
-   "value": "24.745,98",
-   "change": -1.08,
-   "note": "Di-Schluss (Yahoo, AP). Nvidia −4,6 %, vor allem wegen des Chip-Exportgesetzes; dazu senkte S&P die Kreditnote. Nasdaq-Terminkontrakte Mi früh schwächer (Reuters, CNBC, Yahoo).",
-   "nsrc": 2,
+   "value": "25.028,96",
+   "change": 1.14,
+   "note": "Mi-Schluss (Yahoo, AP, CNBC). Nvidia +4,4 %; der Chip-Index erholte sich um 1,7 % nach −4,6 % am Dienstag.",
+   "nsrc": 3,
    "verified": true
   },
   {
    "name": "Dow Jones",
-   "value": "49.781,23",
-   "change": -0.04,
-   "note": "Di-Schluss (Yahoo, AP), −19 Punkte, praktisch unverändert.",
-   "nsrc": 2,
+   "value": "50.106,46",
+   "change": 0.65,
+   "note": "Mi-Schluss (Yahoo, AP, CNBC), +325 Punkte und wieder über 50.000.",
+   "nsrc": 3,
    "verified": true
   },
   {
    "name": "DAX",
-   "value": "25.939,93",
-   "change": 0.59,
-   "note": "Di-Schluss Xetra (dpa-AFX, Yahoo), vierter Gewinntag in Folge. Heute Start knapp über 26.000 erwartet. Letzter Xetra-Tag vor Weihnachten, weiter geht es am Mo 28.12.",
+   "value": "26.305,62",
+   "change": 1.41,
+   "note": "Mi-Schluss Xetra (dpa-AFX, Yahoo), fünfter Gewinntag in Folge. Zum Rekordhoch fehlen weniger als 700 Punkte. Weiter geht es am Mo 28.12.",
    "nsrc": 2,
    "verified": true
   },
   {
    "name": "Bitcoin",
-   "value": "≈ 47.200 $",
-   "change": 5.3,
-   "note": "Mi ≈ 07:25 Uhr (Yahoo 47.186 $, KuCoin 47.080 $), Veränderung zu 24 Stunden vorher (Yahoo). In der Nacht zeitweise über 49.000 $, danach Rückfall. Als Auslöser nennen Medien eine Anthropic-Studie zum Schutz vor Quantencomputern.",
-   "nsrc": 2,
+   "value": "≈ 47.900 $",
+   "change": 1.4,
+   "note": "Do 07:25 Uhr (Yahoo 47.879 $, Coinbase 47.881 $, Kraken 47.874 $), Veränderung zu 24 Stunden vorher (Yahoo).",
+   "nsrc": 3,
    "verified": true
   },
   {
    "name": "Gold",
-   "value": "≈ 3.600 $",
-   "change": -0.6,
-   "note": "Spotpreis je Feinunze Di-Abend (Kitco 3.601 $; Di-Schluss 3.599 $). Tagestief ≈ 3.567 $, tiefster Stand seit 27.11. Grund: hohe Zinsen – Gold selbst bringt keine.",
+   "value": "≈ 3.621 $",
+   "change": 0.6,
+   "note": "Spotpreis je Feinunze Mi-Abend (Kitco 3.621 $; Mitrade Do früh 3.620 $). Erholung nach dem Tief vom Dienstag.",
    "nsrc": 2,
    "verified": true
   },
   {
    "name": "Öl (Brent)",
-   "value": "93,90 $",
-   "change": 3.63,
-   "note": "Di-Schluss Februar-Vertrag (Reuters/Nation, CNBC, Yahoo); US-Sorte WTI 84,34 $. Grund: Angriffe auf Tanker am Persischen Golf. Mi früh etwas niedriger (≈ 93 $; CNBC, Reuters).",
+   "value": "90,65 $",
+   "change": -3.46,
+   "note": "Mi-Schluss Februar-Vertrag (Yahoo, Eurasia Business News, BBN Times); US-Sorte WTI 81,29 $. Grund: Trump plant vorerst keinen Angriff auf Iran. In der Nacht auf Do kaum verändert (90,57 $ um 3 Uhr, AFP), danach etwas schwächer.",
    "nsrc": 3,
    "verified": true
   },
   {
    "name": "US-Rendite 10 J.",
-   "value": "≈ 5,01 %",
+   "value": "≈ 5,02 %",
    "change": null,
-   "note": "Di-Schluss (Yahoo 5,01 %, Eurasia Business News), unverändert. Der Markt sieht 85 % Wahrscheinlichkeit für eine Fed-Zinserhöhung im Januar (CNBC).",
+   "note": "Mi-Schluss (Yahoo 5,03 %, Eurasia Business News 5,02 %), etwas höher. Der Markt sieht 86 % Wahrscheinlichkeit für eine Fed-Zinserhöhung im Januar (CME FedWatch, Matrix News; CNBC nennt sie ebenfalls eingepreist).",
    "nsrc": 2,
    "verified": true
   }
@@ -76,10 +76,10 @@
    "ticker": "CSPX",
    "type": "ETF",
    "signal": "halten",
-   "price": "788,77 $",
-   "change": -0.52,
-   "note": "Di-Schluss London (stockanalysis, Yahoo). Der S&P 500 gab nach vier Gewinntagen 0,4 % ab, vor allem wegen Chipaktien. Kurs 0,9 % unter dem 200-Tage-Schnitt (Durchschnitt der letzten 200 Handelstage; Stand 17.12.); Widerstand 800 $ (+1,4 %).",
-   "next": "Heute 14:30 US-Inflation (PCE) und BIP; Do 24.12. London schließt 13:30 Uhr; Fr 25.12. und Mo 28.12. geschlossen",
+   "price": "792,88 $",
+   "change": 0.52,
+   "note": "Mi-Schluss London (stockanalysis, Yahoo). Der S&P 500 stieg um 0,8 %, vor allem dank Chipaktien und der verlängerten Handelspause zwischen USA und China. Kurs 0,4 % unter dem 200-Tage-Schnitt (Durchschnitt der letzten 200 Handelstage; Stand 22.12.); Widerstand ≈ 800,00 $ (+0,9 %).",
+   "next": "Heute schließt London um 13:30 Uhr; Fr 25.12. und Mo 28.12. geschlossen",
    "nsrc": 2,
    "verified": true
   },
@@ -88,10 +88,10 @@
    "ticker": "AMD",
    "type": "Aktie",
    "signal": "vorsicht",
-   "price": "475,64 $",
-   "change": -5.8,
-   "note": "Di −5,8 % (stockanalysis, Yahoo, TipRanks): Der US-Kongress hat strengere Chip-Exportregeln beschlossen. Trump lässt offen, ob er unterschreibt („We’ll see“), und warnte, das Gesetz könne Chipaktien stark drücken (CNBC, ABC, Yahoo/WSJ). AMD selbst nannte den China-Umsatz mit Rechenzentrums-Chips im 2. und 3. Quartal unwesentlich; insgesamt kamen 2025 aber 22,4 % des Umsatzes aus China und Hongkong (nach Rechnungsort, inkl. PC und Konsolen). Gewinnschätzungen in 90 Tagen +13,4 %, sie stammen aber überwiegend von vor dem Votum. Kurs noch 4,8 % über dem 200-Tage-Schnitt; Unterstützung ≈ 451 $ (−5,2 %).",
-   "next": "Heute 22:00 Unterschriftstermin bei Trump (Agrargesetz; ob auch das Chip-Gesetz, ist offen); Zahlen 2.2.2027 (voraussichtlich)",
+   "price": "487,62 $",
+   "change": 2.52,
+   "note": "Mi +2,5 % (stockanalysis, Yahoo), holt damit rund 40 % des Kursverlusts vom Dienstag (−5,8 %) auf. Das Chip-Exportgesetz liegt weiter bei Trump: Er hat bis 1.1. Zeit und warnt vor einem „großen Handelskrieg“; ohne Unterschrift oder Veto tritt es in Kraft. Gewinnschätzungen in 90 Tagen +13,4 %. Reuters sieht für AMD und Nvidia kurzfristig wohl nur begrenzte Folgen, weil das China-Geschäft mit Rechenzentrums-Chips schon weitgehend gesperrt ist. Kurs 6,8 % über dem 200-Tage-Schnitt; Unterstützung ≈ 451,00 $ (−7,5 %).",
+   "next": "Bis 1.1.2027 Entscheidung über das Chip-Gesetz; Zahlen 2.2.2027 (voraussichtlich)",
    "nsrc": 3,
    "verified": true
   },
@@ -100,9 +100,9 @@
    "ticker": "GOOGL",
    "type": "Aktie",
    "signal": "beobachten",
-   "price": "289,92 $",
-   "change": -0.08,
-   "note": "Di kaum verändert (stockanalysis, Yahoo) und damit stabiler als die Chipwerte. Keine wichtigen neuen Nachrichten; die Erholung der Vorwoche hält bisher. Gewinnschätzungen stabil (30 Tage +0,2 %). Kurs 13,2 % unter dem 200-Tage-Schnitt; Widerstand ≈ 295,17 $ (+1,8 %).",
+   "price": "289,42 $",
+   "change": -0.17,
+   "note": "Mi −0,2 % (stockanalysis, Yahoo), trotz Erholung der Technikwerte. Keine wichtigen neuen Nachrichten gefunden. Gewinnschätzungen stabil (30 Tage +0,2 %). Kurs 13,3 % unter dem 200-Tage-Schnitt; Widerstand ≈ 295,17 $ (+2,0 %), Unterstützung ≈ 274,51 $ (−5,1 %).",
    "next": "Zahlen 3.2.2027 (voraussichtlich)",
    "nsrc": 2,
    "verified": true
@@ -112,9 +112,9 @@
    "ticker": "CAT",
    "type": "Aktie",
    "signal": "beobachten",
-   "price": "574,32 $",
-   "change": -1.22,
-   "note": "Di −1,2 % (stockanalysis, Yahoo, Google Finance). Belastung: Nscale hat den Bau eines großen KI-Rechenzentrums in West Virginia pausiert, für das Caterpillar Generatoren liefert (schon seit Anfang/Mitte Dezember bekannt; Grund ist die Finanzierung). Das Analysehaus Baird schätzt das Risiko auf höchstens 1,4 Mrd. $, unter 2 % des Auftragsbestands (TIKR); den echten Auftragswert hat niemand genannt. Gewinnschätzungen stabil (30 Tage ±0 %). Kurs 26,9 % unter dem 200-Tage-Schnitt; die schwache Unterstützung ≈ 572 $ wurde im Tagesverlauf schon unterschritten (Tief 563,42 $), die nächste liegt bei ≈ 550,81 $ (−4,1 %).",
+   "price": "586,40 $",
+   "change": 2.1,
+   "note": "Mi +2,1 % (stockanalysis, Yahoo, MarketBeat), mehr als das Minus vom Dienstag. Neu: Anleger haben am 21.12. in Texas eine Sammelklage eingereicht. Vorwurf: Caterpillar habe die Nachfrage durch KI-Rechenzentren zu hoch und die Lagerbestände der Händler zu niedrig dargestellt. Das ist nicht bewiesen; eine Stellungnahme von Caterpillar haben wir nicht gefunden (Klage 3:26-cv-04474; Courthouse News, Pomerantz, Robbins). Solche Klagen sind nach Kursstürzen in den USA häufig. Die Aktie steuert laut Bloomberg auf ihr schwächstes Jahr seit 2018 zu, lag am 22.12. aber noch rund 1,5 % im Jahresplus (Quartz, Transport Topics). Gewinnschätzungen stabil (30 Tage ±0 %). Kurs 25,2 % unter dem 200-Tage-Schnitt; Widerstand ≈ 613,57 $ (+4,6 %), Unterstützung ≈ 572,05 $ (−2,4 %).",
    "next": "Zahlen 2.2.2027 (voraussichtlich); Dividende 1,63 $ zahlbar 19.2.2027",
    "nsrc": 3,
    "verified": true
@@ -124,11 +124,11 @@
    "ticker": "WMT",
    "type": "Aktie",
    "signal": "halten",
-   "price": "122,94 $",
-   "change": 1.05,
-   "note": "Di +1,1 % (stockanalysis, Yahoo, MarketBeat), gegen den schwachen Markt. Keine wichtigen neuen Nachrichten gefunden. Gewinnschätzungen stabil (30 Tage 20× angehoben, 12× gesenkt, Saldo ≈ 0 %). Kurs 3,5 % über dem 200-Tage-Schnitt; Widerstand ≈ 126,38 $ (+2,8 %).",
+   "price": "123,35 $",
+   "change": 0.33,
+   "note": "Mi +0,3 % (stockanalysis, Yahoo). Keine wichtigen neuen Nachrichten gefunden. Gewinnschätzungen stabil (30 Tage 20× angehoben, 12× gesenkt, der Durchschnitt blieb praktisch gleich). Kurs 3,8 % über dem 200-Tage-Schnitt; Unterstützung ≈ 121,62 $ (−1,4 %), Widerstand ≈ 126,38 $ (+2,5 %).",
    "next": "Dividende 0,2475 $ zahlbar 4.1.2027; Zahlen 18.2.2027 (voraussichtlich)",
-   "nsrc": 3,
+   "nsrc": 2,
    "verified": true
   },
   {
@@ -136,10 +136,10 @@
    "ticker": "COPX",
    "type": "ETF",
    "signal": "beobachten",
-   "price": "46,72 $",
-   "change": -1.32,
-   "note": "Di-Schluss London (stockanalysis, Yahoo), zweiter Minustag in Folge. Kupfer an der Londoner Metallbörse LME 11.910 $/t (3-Monats-Preis, Westmetall; Mo 11.961 $). Keine wichtigen neuen Nachrichten gefunden. Kurs 25,0 % unter dem 200-Tage-Schnitt (Stand 17.12.).",
-   "next": "Do 24.12. London schließt 13:30 Uhr; Fr 25.12. und Mo 28.12. geschlossen",
+   "price": "47,19 $",
+   "change": 1.02,
+   "note": "Mi-Schluss London (stockanalysis, Yahoo), Erholung nach zwei Minustagen. Kupfer an der Londoner Metallbörse LME fast unverändert bei 11.911 $/t (3-Monats-Preis, Westmetall; Di 11.910 $). Keine wichtigen neuen Nachrichten gefunden. Kurs 24,1 % unter dem 200-Tage-Schnitt (Stand 22.12.).",
+   "next": "Heute schließt London um 13:30 Uhr; Fr 25.12. und Mo 28.12. geschlossen",
    "nsrc": 2,
    "verified": true
   },
@@ -148,9 +148,9 @@
    "ticker": "ABBV",
    "type": "Aktie",
    "signal": "halten",
-   "price": "288,17 $",
-   "change": 0.29,
-   "note": "Di +0,3 % (stockanalysis, Yahoo). Neu: AbbVie hat den Zulassungsantrag für das Falten-Mittel trenibotE erneut bei der US-Behörde FDA eingereicht. Die FDA hatte im April mehr Angaben zur Herstellung verlangt, aber keine Mängel bei Sicherheit oder Wirkung genannt (AbbVie, Dermatology Times). Ein Entscheidungstermin steht noch nicht fest. Gewinnschätzung in 30 Tagen 13× angehoben, 2× gesenkt. Kurs 16,0 % über dem 200-Tage-Schnitt; Widerstand ≈ 291,40 $ (+1,1 %).",
+   "price": "290,74 $",
+   "change": 0.89,
+   "note": "Mi +0,9 % (stockanalysis, Yahoo), dritter Gewinntag dieser Woche. Am Montag gemeldet: AbbVie sichert sich die Rechte (außerhalb Chinas samt Hongkong, Macau und Taiwan) an einem Abnehm-Mittel der Firma Raynovent – 150 Mio. $ Vorauszahlung, bis zu 2,05 Mrd. $ bei Erfolgen, plus Umsatzbeteiligung (AbbVie-Mitteilung, Yahoo). Das Mittel ist noch nicht zugelassen. Gewinnschätzung in 30 Tagen 13× angehoben, 2× gesenkt, im Schnitt aber nur +0,1 %. Kurs 16,9 % über dem 200-Tage-Schnitt (Stand 22.12.); Widerstand ≈ 291,40 $ (+0,2 %) ist nah, danach ≈ 302,93 $ (+4,2 %).",
    "next": "Letzter Kauftag für die Dividende von 1,82 $: 14.1.2027 (zahlbar 16.2.); Zahlen 3.2.2027 (voraussichtlich)",
    "nsrc": 2,
    "verified": true
@@ -160,11 +160,11 @@
    "ticker": "CAKE",
    "type": "Aktie",
    "signal": "beobachten",
-   "price": "94,21 $",
-   "change": 1.27,
-   "note": "Di +1,3 % (stockanalysis, Yahoo, MarketBeat), holt damit nur einen Teil des Minus von Montag (−4,3 %) auf. Keine wichtigen Nachrichten gefunden. Nur 21 % der Analysten raten zum Kauf. Kurs 7,6 % über dem 200-Tage-Schnitt; nächste Unterstützung ≈ 87,90 $ (−6,7 %).",
+   "price": "93,34 $",
+   "change": -0.92,
+   "note": "Mi −0,9 % (stockanalysis, Yahoo). Keine wichtigen Nachrichten gefunden. Nur 21 % der Analysten raten zum Kauf. Kurs 6,2 % über dem 200-Tage-Schnitt; die schwache Unterstützung ≈ 92,11 $ (−1,3 %) ist nah, die nächste liegt bei ≈ 87,90 $ (−5,8 %).",
    "next": "Zahlen 17.2.2027 (voraussichtlich)",
-   "nsrc": 3,
+   "nsrc": 2,
    "verified": true
   },
   {
@@ -172,9 +172,9 @@
    "ticker": "AMZN",
    "type": "Aktie",
    "signal": "halten",
-   "price": "272,83 $",
-   "change": 1.19,
-   "note": "Di +1,2 % (stockanalysis, Yahoo), vierter Gewinntag in Folge trotz schwacher Technikwerte. Keinen klaren Grund für das Plus am Dienstag gefunden. Am Montag gemeldet: 20-Jahres-Vertrag über Atomstrom mit Vistra. Gewinnschätzung in 90 Tagen +1,7 %. Kurs 9,1 % über dem 200-Tage-Schnitt; Widerstand ≈ 275,05 $ (+0,8 %) ist nah.",
+   "price": "273,24 $",
+   "change": 0.15,
+   "note": "Mi +0,2 % (stockanalysis, Yahoo), fünfter Gewinntag in Folge. Keine wichtigen neuen Nachrichten gefunden. Gewinnschätzung in 90 Tagen +1,7 %. Kurs 9,0 % über dem 200-Tage-Schnitt; Widerstand ≈ 275,05 $ (+0,7 %) ist nah, Unterstützung ≈ 267,00 $ (−2,3 %).",
    "next": "Zahlen 4.2.2027 (voraussichtlich)",
    "nsrc": 2,
    "verified": true
@@ -184,10 +184,10 @@
    "ticker": "NUCL",
    "type": "ETF",
    "signal": "beobachten",
-   "price": "39,41 $",
-   "change": -1.17,
-   "note": "Di-Schluss London (stockanalysis, Yahoo). Ein Teil des Montagsgewinns ist wieder weg; der Uran-Konzern Cameco gab 1,0 % nach (Yahoo). Keine wichtigen neuen Nachrichten gefunden. Kurs 24,4 % unter dem 200-Tage-Schnitt (Stand 17.12.); Widerstand ≈ 40,59 $ (+3,0 %).",
-   "next": "Do 24.12. London schließt 13:30 Uhr; Fr 25.12. und Mo 28.12. geschlossen",
+   "price": "39,84 $",
+   "change": 1.08,
+   "note": "Mi-Schluss London (stockanalysis, Yahoo), macht das Minus vom Dienstag fast wett; der Uran-Konzern Cameco stieg in New York um 1,5 % (Yahoo). Keine wichtigen neuen Nachrichten gefunden. Kurs 23,4 % unter dem 200-Tage-Schnitt (Stand 22.12.); Widerstand ≈ 40,59 $ (+1,9 %).",
+   "next": "Heute schließt London um 13:30 Uhr; Fr 25.12. und Mo 28.12. geschlossen",
    "nsrc": 2,
    "verified": true
   },
@@ -196,11 +196,11 @@
    "ticker": "1810.HK",
    "type": "Aktie",
    "signal": "vorsicht",
-   "price": "24,70 HKD",
-   "change": 0.98,
-   "note": "Mi im Hongkonger Handel, ≈ 07:08 Uhr unserer Zeit (Yahoo, stockanalysis); Di-Schluss 24,46 HKD. Der Hongkonger Markt steigt stärker (Hang Seng ≈ +1,6 %, Yahoo). S&P senkte am 15.12. den Ausblick für die Kreditnote BBB von positiv auf stabil, u. a. wegen Verlusten bei E-Autos und KI (Cbonds, ad-hoc-news). Analysten senkten die Gewinnschätzung in 30 Tagen um 4,9 % (10× gesenkt, 5× angehoben). Kurs 11,6 % unter dem 200-Tage-Schnitt; Widerstand 25,42 HKD (+2,9 %).",
-   "next": "Do 24.12. Hongkong Halbtag, Fr 25.12. geschlossen; automatisches Rückkaufprogramm endet spätestens 31.12.; Zahlen 23.3.2027 (voraussichtlich)",
-   "nsrc": 2,
+   "price": "25,28 HKD",
+   "change": 2.35,
+   "note": "Do-Schluss Hongkong nach halbem Handelstag (stockanalysis, Yahoo; The Standard: +2,4 %). Der Gesamtmarkt stieg nur um 0,5 %, gestützt von der verlängerten Handelspause USA–China. Einen eigenen Grund für Xiaomi haben wir nicht gefunden. Analysten senkten die Gewinnschätzung in 30 Tagen um 4,9 % (10× gesenkt, 5× angehoben). Kurs 9,4 % unter dem 200-Tage-Schnitt; Widerstand ≈ 25,42 HKD (+0,6 %) ist sehr nah.",
+   "next": "Fr 25.12. Hongkong geschlossen; automatisches Rückkaufprogramm endet spätestens 31.12.; Zahlen 23.3.2027 (voraussichtlich)",
+   "nsrc": 3,
    "verified": true
   },
   {
@@ -208,10 +208,10 @@
    "ticker": "WQTM",
    "type": "ETF",
    "signal": "beobachten",
-   "price": "31,70 $",
-   "change": -4.68,
-   "note": "Di-Schluss London (stockanalysis, Yahoo). Quantenaktien brachen in den USA ein: IonQ −9,7 %, Rigetti −10,9 %, D-Wave −10,6 % (Yahoo, Motley Fool). Ein kleinerer Teil davon fiel erst nach Londoner Börsenschluss an. Kurs 10,9 % unter dem 200-Tage-Schnitt (Stand 17.12.); Unterstützung ≈ 29,36 $ (−7,4 %).",
-   "next": "Do 24.12. London schließt 13:30 Uhr; Fr 25.12. und Mo 28.12. geschlossen",
+   "price": "31,64 $",
+   "change": -0.19,
+   "note": "Mi-Schluss London (stockanalysis, Yahoo). Quantenaktien fielen in den USA weiter: IonQ −4,6 %, Rigetti −6,4 %, D-Wave −4,4 % (Yahoo). Als Gründe nennen Medien Gewinnmitnahmen nach der starken Vorwoche und die Chip-Exportdebatte. Ein kleinerer Teil davon (vor allem bei Rigetti) kam erst nach Londoner Börsenschluss. Kurs 11,1 % unter dem 200-Tage-Schnitt (Stand 22.12.); Unterstützung ≈ 29,02 $ (−8,3 %).",
+   "next": "Heute schließt London um 13:30 Uhr; Fr 25.12. und Mo 28.12. geschlossen",
    "nsrc": 2,
    "verified": true
   },
@@ -220,9 +220,9 @@
    "ticker": "TTWO",
    "type": "Aktie",
    "signal": "beobachten",
-   "price": "212,19 $",
-   "change": 1.06,
-   "note": "Di +1,1 % (stockanalysis, Yahoo). Keine wichtigen neuen Nachrichten gefunden. Analysten hoben die Gewinnschätzung in 30 Tagen um 10,1 % an (11× angehoben, 3× gesenkt). Kurs 3,7 % unter dem 200-Tage-Schnitt; Widerstand ≈ 221,22 $ (+4,3 %), Unterstützung ≈ 199,46 $ (−6,0 %).",
+   "price": "211,30 $",
+   "change": -0.42,
+   "note": "Mi −0,4 % (stockanalysis, Yahoo). Keine wichtigen neuen Nachrichten gefunden. Analysten hoben die Gewinnschätzung in 30 Tagen um 10,1 % an (11× angehoben, 3× gesenkt). Kurs 4,1 % unter dem 200-Tage-Schnitt; Unterstützung ≈ 207,49 $ (−1,8 %), Widerstand ≈ 227,02 $ (+7,4 %).",
    "next": "Zahlen 9.2.2027 (voraussichtlich)",
    "nsrc": 2,
    "verified": true
@@ -230,8 +230,17 @@
  ],
  "news": [
   {
-   "title": "Chip-Gesetz: Trump zögert mit der Unterschrift",
-   "text": "Auf die Frage, ob er die vom Kongress beschlossenen strengeren Exportregeln unterschreibt, sagte Trump „We’ll see“. Im Wall Street Journal warnte er, das Gesetz könne Chipaktien stark drücken. Ob es ohne seine Unterschrift scheitert oder in Kraft tritt, ist rechtlich umstritten. Beschlossen wurde es einstimmig (331:0 im Repräsentantenhaus). Heute um 22:00 Uhr hat Trump einen Unterschriftstermin für das Agrargesetz; ob das Chip-Gesetz dabei ist, ist offen. AMD −5,8 %, Nvidia −4,6 %, Chip-Index −4,6 %. (CNBC, ABC, CBS, Yahoo)",
+   "title": "USA und China verlängern Handelspause bis 10. Juli 2027",
+   "text": "US-Finanzminister Bessent meldet sechs Monate Verlängerung: niedrigere Zölle und Lieferung Seltener Erden bleiben. Chinas Handelsministerium hat das inzwischen bestätigt. Laut Reuters-Insidern prüft China zugleich, den Export Seltener Erden stärker zu beschränken, falls das Chip-Gesetz kommt; entschieden ist nichts. (AP, SCMP, CNBC)",
+   "tags": [
+    "Welt",
+    "AMD",
+    "Xiaomi"
+   ]
+  },
+  {
+   "title": "Chip-Gesetz: Trump hat bis 1. Januar Zeit",
+   "text": "Er unterschrieb am Mittwoch das Agrargesetz, über das Chip-Gesetz hat er noch nicht entschieden. Tut er nichts, tritt es in Kraft. Bei einem Veto bräuchte der Kongress in beiden Kammern eine Zweidrittelmehrheit, und zwar vor dem 3. Januar. AMD +2,5 %, Nvidia +4,4 %. (Reuters, CNBC, CBS)",
    "tags": [
     "USA",
     "Chips",
@@ -239,69 +248,68 @@
    ]
   },
   {
-   "title": "Nvidia verliert eine Stufe bei der Kreditnote",
-   "text": "Die Ratingagentur S&P senkte die Note von AA auf AA− mit negativem Ausblick. Grund sind Mängel bei der Führungsaufsicht und laufende Ermittlungen zu möglichen Verstößen gegen Exportregeln; bewiesen ist bisher keiner. AA− ist weiterhin eine sehr gute Note. (CNBC, Reuters)",
+   "title": "US-Kerninflation auf Drei-Jahres-Hoch",
+   "text": "Die Kernrate (ohne Energie und Lebensmittel) des PCE-Index stieg im November auf 3,4 % nach 3,3 %, die Gesamtrate lag bei 3,8 % (erwartet 3,7 %). Das spricht für weiter steigende Zinsen. Die Wirtschaft wuchs im 3. Quartal aufs Jahr gerechnet um 4,3 %; die Verkäufe neuer Häuser fielen im November aber um 11,1 %. (US-Statistikamt BEA, CNBC, Reuters)",
    "tags": [
     "USA",
-    "Chips"
+    "Zinsen"
    ]
   },
   {
-   "title": "Ölpreis springt um 3,6 %",
-   "text": "Brent schloss bei 93,90 $: Tanker brannten nahe der Straße von Hormus, die Huthi meldeten Angriffe auf saudische Anlagen. Trump sagte, gegen Iran sei nichts Unmittelbares geplant; danach gab der Preis etwas nach. Teures Öl heizt die Inflation an. (Reuters, CNBC)",
-   "tags": [
-    "Welt",
-    "Öl"
-   ]
-  },
-  {
-   "title": "US-Verbraucher deutlich pessimistischer",
-   "text": "Das Verbrauchervertrauen des Conference Board fiel im Dezember auf 92,2 von 102,4; erwartet waren rund 101,5–102. Gründe: Börsenverluste, Inflation, Sorgen um Jobs. Weniger Kauflust kann Händler und Restaurants treffen. (Conference Board, Quartz)",
+   "title": "Bericht: SpaceX will für rund 250 Mrd. $ Nvidia-Chips kaufen",
+   "text": "Das berichtet die New York Times für 2027 unter Berufung auf Insider; bestätigt ist es nicht, und die Finanzierung ist offen. AMD kam laut Bericht 2025 bei der SpaceX-Tochter xAI über einen Test mit rund 6.000 Chips nicht hinaus. (Seeking Alpha, Unusual Whales)",
    "tags": [
     "USA",
-    "WMT",
-    "CAKE",
-    "AMZN"
+    "Chips",
+    "AMD"
    ]
   },
   {
-   "title": "DAX: Weihnachtsrally trotz Chip-Schwäche",
-   "text": "+0,59 % auf 25.939,93 Punkte, vorn Bayer (+1,5 %) und Autowerte, Schlusslicht Infineon (−2,3 %). (dpa-AFX)",
+   "title": "DAX nähert sich dem Rekordhoch",
+   "text": "+1,41 % auf 26.305,62 Punkte, seit dem Tief vom 16.12. rund 6,2 %. Vorn Rheinmetall (+3,6 %), gefragt waren Banken, Bau und Autowerte. (dpa-AFX)",
    "tags": [
     "Europa",
     "DAX"
    ]
   },
   {
-   "title": "Chancen der Woche: Nucor knapp über Einstiegsmarke, Humana fällt",
-   "text": "Nucor schloss bei 269,43 $ (+1,4 %) und damit knapp über dem Widerstand 268,47 $ (+0,4 %) – das genannte Einstiegssignal, aber erst ein einzelner Schlusskurs. Humana verlor 3,9 % auf 422,90 $, einen Grund haben wir nicht gefunden. (stockanalysis, Yahoo)",
+   "title": "Sammelklage gegen Caterpillar",
+   "text": "Ein Anleger klagt in Texas gegen Caterpillar und zwei Manager, wegen angeblich zu optimistischer Angaben zur Nachfrage durch KI-Rechenzentren (Zeitraum 29.1. bis 9.12.2026). Bisher sind es nur Vorwürfe, ein Gericht hat nichts entschieden. (Klageregister, Courthouse News, Anwaltsmitteilungen)",
+   "tags": [
+    "USA",
+    "CAT"
+   ]
+  },
+  {
+   "title": "Chancen der Woche: Nucor bestätigt Ausbruch",
+   "text": "Nucor stieg auf 274,08 $ (+1,7 %), der zweite Schlusskurs über der Einstiegsmarke 268,47 $; der nächste Widerstand liegt bei 280,11 $ (+2,2 %). Carnival fiel leicht auf 30,40 $ und liegt damit in der genannten Einstiegszone 30,16–30,50 $. (stockanalysis, Yahoo)",
    "tags": [
     "USA",
     "Nucor",
-    "Humana"
+    "Carnival"
    ]
   }
  ],
  "radar": {
   "chance": [
    {
-    "ticker": "AMZN",
-    "name": "Amazon",
-    "why": "Vier Gewinntage in Folge, 9,1 % über dem 200-Tage-Schnitt, 95 % Kaufempfehlungen, Ø-Kursziel ≈ 327 $ (+19,9 %, Yahoo).",
-    "risk": "Widerstand ≈ 275 $ ist nah; unter 267 $ wäre der Ausbruch ein Fehlsignal.",
+    "ticker": "ABBV",
+    "name": "AbbVie",
+    "why": "Kurs 16,9 % über dem 200-Tage-Schnitt, neues Abnehm-Mittel im Programm, Ø-Kursziel ≈ 319 $ (+9,6 %, Yahoo).",
+    "risk": "Mittel noch nicht zugelassen; am Widerstand ≈ 291,40 $ könnte der Anstieg stocken.",
     "strength": "mittel"
    },
    {
-    "ticker": "ABBV",
-    "name": "AbbVie",
-    "why": "16,0 % über dem 200-Tage-Schnitt, Zulassungsantrag für trenibotE neu eingereicht, Ø-Kursziel ≈ 319 $ (+10,6 %, Yahoo).",
-    "risk": "FDA kann erneut ablehnen; Unterstützung ≈ 280,5 $ sollte halten.",
+    "ticker": "AMZN",
+    "name": "Amazon",
+    "why": "Fünf Gewinntage in Folge, 95 % Kaufempfehlungen, Ø-Kursziel ≈ 327 $ (+19,7 %, Yahoo).",
+    "risk": "Widerstand ≈ 275 $ ist nah; nach der Serie ist ein Rücksetzer normal.",
     "strength": "mittel"
    },
    {
     "ticker": "TTWO",
     "name": "Take-Two",
-    "why": "Gewinnschätzungen in 30 Tagen +10,1 %, 96 % Kaufempfehlungen, Ø-Kursziel ≈ 290 $ (+36,7 %, Yahoo).",
+    "why": "Gewinnschätzungen in 30 Tagen +10,1 %, Ø-Kursziel ≈ 291 $ (+37,5 %, Yahoo).",
     "risk": "Kurs unter dem 200-Tage-Schnitt; Starttermin des Online-Modus von GTA VI offen.",
     "strength": "schwach"
    }
@@ -310,21 +318,21 @@
    {
     "ticker": "AMD",
     "name": "AMD",
-    "why": "Di −5,8 %; das Chip-Exportgesetz liegt bei Trump, Ausgang offen.",
-    "risk": "Sprünge in beide Richtungen: Eine Unterschrift belastet, ein Nein könnte stützen. Unter ≈ 451 $ würde auch der 200-Tage-Schnitt (≈ 454 $) reißen.",
+    "why": "Entscheidung über das Chip-Gesetz bis 1.1., mitten in dünnem Feiertagshandel.",
+    "risk": "Sprünge in beide Richtungen möglich; Unterstützung erst bei ≈ 451,00 $ (−7,5 %).",
     "strength": "stark"
    },
    {
     "ticker": "WQTM",
     "name": "Quantum Computing",
-    "why": "Quantenaktien in den USA am Dienstag rund 10 % im Minus.",
-    "risk": "Sehr schwankungsreich; Unterstützung erst bei ≈ 29,36 $ (−7,4 %).",
+    "why": "Quantenaktien in den USA am Mittwoch erneut rund 4–6 % im Minus.",
+    "risk": "Sehr schwankungsreich; Unterstützung ≈ 29,02 $ (−8,3 %).",
     "strength": "mittel"
    },
    {
     "ticker": "1810.HK",
     "name": "Xiaomi",
-    "why": "Gewinnschätzungen fallen (−4,9 % in 30 Tagen, −9,1 % in 90 Tagen).",
+    "why": "Trotz Kursplus fallen die Gewinnschätzungen (−4,9 % in 30 Tagen, −9,1 % in 90 Tagen).",
     "risk": "Teure Speicherchips drücken die Marge.",
     "strength": "mittel"
    }
@@ -332,13 +340,8 @@
  },
  "calendar": [
   {
-   "date": "Mi 23.12.",
-   "text": "14:30 USA: PCE-Inflation November (Kernrate zuletzt 3,3 %, erwartet 3,3–3,4 %), BIP 3. Quartal (erwartet +4,3 %), Aufträge langlebiger Güter; Arbeitslosenanträge (voraussichtlich, wegen Feiertag vorgezogen). 16:00 Verkäufe neuer Häuser. 22:00 Unterschriftstermin bei Trump (Chip-Gesetz dabei? offen). Neue EZB-Zinsen gelten (Einlagenzins 2,75 %)",
-   "mine": true
-  },
-  {
    "date": "Do 24.12.",
-   "text": "Xetra geschlossen; London schließt 13:30, New York 19:00 (MEZ), Hongkong Halbtag",
+   "text": "Xetra geschlossen; London schließt 13:30, New York 19:00 (MEZ); Hongkong hatte einen Halbtag",
    "mine": true
   },
   {
@@ -353,12 +356,17 @@
   },
   {
    "date": "Mi 30.12.",
-   "text": "Letzter Xetra-Handelstag des Jahres, verkürzt bis 14:00 Uhr (aktiencheck)",
+   "text": "Letzter Xetra-Handelstag des Jahres, verkürzt bis 14:00 Uhr. 20:00 Protokoll der Fed-Sitzung vom 8./9. Dezember",
    "mine": false
   },
   {
    "date": "Do 31.12.",
-   "text": "Xetra geschlossen; London und Hongkong Halbtag; Xiaomis automatisches Rückkaufprogramm endet spätestens",
+   "text": "Xetra geschlossen; London und Hongkong Halbtag; Einkaufsmanager-Index China (voraussichtlich); Xiaomis automatisches Rückkaufprogramm endet spätestens",
+   "mine": true
+  },
+  {
+   "date": "Fr 1.1.2027",
+   "text": "Börsen geschlossen (Neujahr). Frist für Trumps Entscheidung zum Chip-Gesetz",
    "mine": true
   },
   {
@@ -369,116 +377,148 @@
  ],
  "sources": [
   {
-   "title": "AP via Yahoo: How major US stock indexes fared (22.12.)",
-   "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212427266.html"
+   "title": "AP via WTOP: How major US stock indexes fared (23.12.)",
+   "url": "https://wtop.com/national/2026/12/how-major-us-stock-indexes-fared-wednesday-12-23-2026/"
   },
   {
-   "title": "CNBC: Stock market live updates (22./23.12.)",
-   "url": "https://cnbc.com/2026/12/22/stock-market-today-live-updates.html"
+   "title": "CNBC: Stock market live updates (23.12.)",
+   "url": "https://www.cnbc.com/2026/12/22/stock-market-today-live-updates.html"
   },
   {
-   "title": "Eurasia Business News: Wall Street 22.12.",
-   "url": "https://eurasiabusinessnews.com/2026/12/23/stock-market-today-december-22-2026-chip-export-curbs-and-nvidia-downgrade-end-wall-streets-winning-streak/"
+   "title": "Yahoo Finance: Stock market today (23.12.)",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html"
   },
   {
-   "title": "dpa-AFX via ARIVA: Aktien Frankfurt Schluss (22.12.)",
-   "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-weihnachtsrally-geht-12249767"
+   "title": "Eurasia Business News: Wall Street 23.12.",
+   "url": "https://eurasiabusinessnews.com/2026/12/24/stock-market-today-december-23-2026-wall-street-edges-higher-as-trump-casts-doubt-on-chip-bill/"
   },
   {
-   "title": "Reuters via Investing.com: Asia stocks, Trump und Chip-Regeln (23.12.)",
-   "url": "https://investing.com/news/economy-news/asia-stocks-edge-higher-as-trump-casts-doubts-on-sweeping-chip-curbs-5101875"
+   "title": "dpa-AFX via ARIVA: Aktien Frankfurt Schluss (23.12.)",
+   "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-weihnachtsrally-treibt-dax-12250792"
   },
   {
-   "title": "CNBC: Trump leaves open whether he’ll sign AI chip bill",
-   "url": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html"
+   "title": "AFP via France 24: Asian stocks (24.12.)",
+   "url": "https://www.france24.com/en/live-news/20261224-asian-stocks-track-wall-street-higher-as-tech-enjoys-bounce"
   },
   {
-   "title": "ABC News: Trump noncommittal on chip bill",
-   "url": "https://abcnews.com/Politics/trump-noncommittal-signing-chip-export-control-bill-congress/story?id=139132170"
+   "title": "The Standard: Hong Kong half-day trading (24.12.)",
+   "url": "http://www.thestandard.com.hk/finance/article/352237/Hong-Kong-stocks-close-higher-in-half-day-trading"
   },
   {
-   "title": "Yahoo Finance: Trump signals skepticism on chip export bill",
-   "url": "https://finance.yahoo.com/technology/ai/articles/trump-signals-skepticism-chip-export-233142309.html"
+   "title": "BEA: Personal Income and Outlays, November",
+   "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026"
   },
   {
-   "title": "TIKR via Yahoo: AMD sinks as chip export bill clears House",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/amd-sinks-8-chip-export-174914620.html"
+   "title": "Reuters via Investing.com: US-BIP 3. Quartal",
+   "url": "https://www.investing.com/news/economic-indicators/us-thirdquarter-gdp-growth-unrevised-at-43-5102496"
   },
   {
-   "title": "TipRanks: Chip stocks extend losses overnight",
-   "url": "https://www.tipranks.com/news/chip-stocks-nvidia-amd-and-broadcom-are-extending-losses-in-overnight-trading-after-trumps-remarks-on-chip-bill"
+   "title": "AP via Local10: China confirms trade truce extension",
+   "url": "https://www.local10.com/news/politics/2026/12/23/trump-administration-says-the-us-and-china-agree-to-extend-their-trade-truce-for-6-months/"
   },
   {
-   "title": "CBS News: Trump und das Agrargesetz",
-   "url": "https://www.cbsnews.com/news/trump-farm-bill-2026/"
+   "title": "Reuters via Investing.com: Explainer Chip-Gesetz",
+   "url": "https://www.investing.com/news/stock-market-news/explainerafter-nvidia-scandal-trump-must-sign-veto-or-ignore-ai-chip-export-restrictions-5102711"
   },
   {
-   "title": "Tech Times: Kann das Chip-Gesetz ohne Unterschrift scheitern?",
-   "url": "https://www.techtimes.com/articles/332842/20261222/chip-export-bill-passed-331-0-can-die-unsigned-if-donald-trump-gets-it-after-tuesday.htm"
+   "title": "CNBC: Trump signs farm bill",
+   "url": "https://www.cnbc.com/2026/12/23/trump-farm-bill.html"
+  },
+  {
+   "title": "CBS News: Trump signs farm bill",
+   "url": "https://www.cbsnews.com/news/trump-signs-farm-bill/"
+  },
+  {
+   "title": "Seeking Alpha: SpaceX und Nvidia-Chips",
+   "url": "https://seekingalpha.com/news/4686028-spacex-on-track-to-buy-250b-nvidia-chips-next-year"
+  },
+  {
+   "title": "Unusual Whales: NYT-Bericht zu SpaceX",
+   "url": "https://unusualwhales.com/news/spacex-nvidia-chips-rebates-nyt-report-stock-2026-12-23"
+  },
+  {
+   "title": "AbbVie-Mitteilung: Lizenzvertrag mit Raynovent (21.12.)",
+   "url": "https://www.stocktitan.net/news/ABBV/abb-vie-enters-into-exclusive-licensing-agreement-with-raynovent-3a5wmdnrier8.html"
+  },
+  {
+   "title": "Yahoo Finance: AbbVie und das Abnehm-Mittel",
+   "url": "https://finance.yahoo.com/healthcare/articles/obesity-drug-licensing-impact-abbvie-181117464.html"
+  },
+  {
+   "title": "SCMP: China confirms truce extension (24.12.)",
+   "url": "https://www.scmp.com/economy/article/3379213/china-confirms-6-month-us-trade-truce-extension-despite-tensions-over-chip-bill"
+  },
+  {
+   "title": "Reuters via WHBL: China weighs rare earth curbs",
+   "url": "https://whbl.com/2026/12/23/exclusive-china-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say/"
+  },
+  {
+   "title": "Justia: Hutto v. Caterpillar (Klageregister)",
+   "url": "https://dockets.justia.com/docket/texas/txndce/3:2026cv04474/432790"
+  },
+  {
+   "title": "Courthouse News: Klage gegen Caterpillar",
+   "url": "https://www.courthousenews.com/investor-accuses-caterpillar-of-inflating-data-center-demand"
+  },
+  {
+   "title": "GlobeNewswire: Pomerantz zur Caterpillar-Klage (22.12.)",
+   "url": "https://www.globenewswire.com/news-release/2026/12/22/3426501/1087/en/pomerantz-law-firm-announces-the-filing-of-a-class-action-against-caterpillar-inc-and-certain-officers-cat.html"
+  },
+  {
+   "title": "MarketBeat: Caterpillar (23.12.)",
+   "url": "https://www.marketbeat.com/instant-alerts/price-caterpillar-nyse-cat-stock-price-up-21-should-you-buy-2026-12-23/"
+  },
+  {
+   "title": "Quartz: Caterpillar worst year since 2018",
+   "url": "https://qz.com/caterpillar-stock-worst-year-since-2018-ai-trade-122226"
+  },
+  {
+   "title": "Transport Topics/Bloomberg: Caterpillar set for weak year",
+   "url": "https://www.ttnews.com/articles/caterpillar-set-weak-year-ai"
+  },
+  {
+   "title": "Benzinga: Rigetti",
+   "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64412298/rigetti-stock-tumbles-whats-happening"
+  },
+  {
+   "title": "BBN Times: Brent 90,65 $",
+   "url": "https://www.bbntimes.com/financial/oil-price-today-brent-90-65-iran-petrol-prices"
+  },
+  {
+   "title": "Kitco: Precious metals recover (23.12.)",
+   "url": "https://www.kitco.com/news/article/2026-12-23/precious-metals-recover-wall-street-rallies-investors-weigh-mixed-us"
+  },
+  {
+   "title": "Mitrade: Gold (24.12.)",
+   "url": "https://mitrade.com/insights/commodity-analysis/gold/gold-rebounds-mixed-us-data-christmas"
+  },
+  {
+   "title": "Matrix News: Fed-Zinserwartung Januar",
+   "url": "https://web.matrixnews.in/news/f2jk4pngrd6bo/markets-put-chance-of-a-january-fed-rate-hike-at-86-percent"
+  },
+  {
+   "title": "Westmetall: LME-Kupferpreise",
+   "url": "https://www.westmetall.com/en/markdaten.php"
+  },
+  {
+   "title": "Federal Reserve: Kalender Dezember 2026",
+   "url": "https://www.federalreserve.gov/newsevents/2026-december.htm"
+  },
+  {
+   "title": "Deutsche Börse: Handelszeiten Jahresende",
+   "url": "https://live.deutsche-boerse.com/en/know-how/handeln/trading-hours-and-trading-calendar"
   },
   {
    "title": "aktiencheck: Handelszeiten Weihnachten/Silvester",
    "url": "https://aktiencheck.de/artikel/boerse-weihnachten-silvester-2026-handelszeiten-feiertage"
   },
   {
-   "title": "CNBC: Nvidia credit rating cut by S&P",
-   "url": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html"
-  },
-  {
-   "title": "Reuters via Investing.com: S&P downgrades Nvidia",
-   "url": "https://www.investing.com/news/stock-market-news/sp-downgrades-nvidia-by-one-notch-amid-governance-concerns-export-scrutiny-5100827"
-  },
-  {
-   "title": "The Nation: Oil jumps over 3% (22.12.)",
-   "url": "https://www.nationthailand.com/news/world/40074950"
-  },
-  {
-   "title": "Conference Board: Consumer Confidence December",
-   "url": "https://www.prnewswire.com/news-releases/us-consumer-confidence-retreated-in-december-302973651.html"
-  },
-  {
-   "title": "Quartz: Consumer confidence falls to 92.2",
-   "url": "https://qz.com/us-consumer-confidence-drops-december-conference-board-122226"
-  },
-  {
-   "title": "AbbVie: Resubmission of trenibotE application (22.12.)",
-   "url": "https://news.abbvie.com/2026-12-22-AbbVie-Announces-Resubmission-of-TrenibotulinumtoxinE-trenibotE-Biologics-License-Application-to-U-S-Food-and-Drug-Administration"
-  },
-  {
-   "title": "Dermatology Times: AbbVie resubmits application",
-   "url": "https://www.dermatologytimes.com/view/abbvie-resubmits-fda-application-for-trenibotulinumtoxine"
+   "title": "LiteFinance: Wochenkalender 28.12.–3.1.",
+   "url": "https://www.litefinance.org/blog/analysts-opinions/weekly-economic-calendar-for-28122026-03012027/"
   },
   {
    "title": "Investing.com: AbbVie Dividende",
    "url": "https://www.investing.com/equities/abbvie-inc-dividends"
-  },
-  {
-   "title": "TIKR: Collapse at Nscale site and Caterpillar (22.12.)",
-   "url": "https://www.tikr.com/blog/collapse-at-anthropics-45b-site-adds-to-caterpillars-2-gw-generator-problem"
-  },
-  {
-   "title": "24/7 Wall St.: Caterpillar und Nscale-Pause (11.12.)",
-   "url": "https://247wallst.com/investing/2026/12/11/caterpillar-stock-plunges-8-as-an-ai-data-center-hits-pause/"
-  },
-  {
-   "title": "Motley Fool: Quantum stocks sold off (22.12.)",
-   "url": "https://www.fool.com/investing/2026/12/22/quantum-computing-stocks-sold-off-are-they-buys-for-2027/"
-  },
-  {
-   "title": "KuCoin: Crypto market report (23.12.)",
-   "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-23-2026"
-  },
-  {
-   "title": "aktiencheck: Börsentermine heute (23.12.)",
-   "url": "https://aktiencheck.de/artikel/boersentermine-heute-2026-12-23"
-  },
-  {
-   "title": "ZeroHedge: Key events this week",
-   "url": "https://www.zerohedge.com/markets/key-events-holiday-shortened-week-core-pce-gdp-and-durable-goods"
-  },
-  {
-   "title": "Westmetall: LME-Kupferpreise",
-   "url": "https://www.westmetall.com/en/markdaten.php"
   },
   {
    "title": "stockanalysis: AMD (Muster für alle US-Kurse)",
@@ -503,10 +543,6 @@
   {
    "title": "stockanalysis: Xiaomi",
    "url": "https://stockanalysis.com/quote/hkg/1810/history/"
-  },
-  {
-   "title": "Cbonds: S&P zu Xiaomi (15.12.)",
-   "url": "https://cbonds.com/news/4234533/"
   },
   {
    "title": "London Stock Exchange: Business days",

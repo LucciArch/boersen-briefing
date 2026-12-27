@@ -1,6 +1,72 @@
 {
  "picks": [
   {
+   "id": "KW 53 (28.12.2026–01.01.2027)|UCG",
+   "week": "KW 53 (28.12.2026–01.01.2027)",
+   "created": "2026-12-27",
+   "sector": "Finanzen",
+   "ticker": "UCG",
+   "symbol": "UCG.MI",
+   "name": "UniCredit",
+   "strength": "mittel",
+   "status": "wartet auf ersten Handelstag"
+  },
+  {
+   "id": "KW 53 (28.12.2026–01.01.2027)|SNOW",
+   "week": "KW 53 (28.12.2026–01.01.2027)",
+   "created": "2026-12-27",
+   "sector": "Technologie",
+   "ticker": "SNOW",
+   "symbol": "SNOW",
+   "name": "Snowflake",
+   "strength": "mittel",
+   "status": "wartet auf ersten Handelstag"
+  },
+  {
+   "id": "KW 53 (28.12.2026–01.01.2027)|PH",
+   "week": "KW 53 (28.12.2026–01.01.2027)",
+   "created": "2026-12-27",
+   "sector": "Industrie",
+   "ticker": "PH",
+   "symbol": "PH",
+   "name": "Parker-Hannifin",
+   "strength": "mittel",
+   "status": "wartet auf ersten Handelstag"
+  },
+  {
+   "id": "KW 53 (28.12.2026–01.01.2027)|GM",
+   "week": "KW 53 (28.12.2026–01.01.2027)",
+   "created": "2026-12-27",
+   "sector": "Konsum (zyklisch)",
+   "ticker": "GM",
+   "symbol": "GM",
+   "name": "General Motors",
+   "strength": "stark",
+   "status": "wartet auf ersten Handelstag"
+  },
+  {
+   "id": "KW 53 (28.12.2026–01.01.2027)|ENI",
+   "week": "KW 53 (28.12.2026–01.01.2027)",
+   "created": "2026-12-27",
+   "sector": "Energie",
+   "ticker": "ENI",
+   "symbol": "ENI.MI",
+   "name": "Eni",
+   "strength": "mittel",
+   "status": "wartet auf ersten Handelstag"
+  },
+  {
+   "id": "KW 53 (28.12.2026–01.01.2027)|ELV",
+   "week": "KW 53 (28.12.2026–01.01.2027)",
+   "created": "2026-12-27",
+   "sector": "Gesundheit & Pharma",
+   "ticker": "ELV",
+   "symbol": "ELV",
+   "name": "Elevance Health",
+   "strength": "mittel",
+   "status": "wartet auf ersten Handelstag"
+  },
+  {
    "id": "KW 52 (21.–24.12.2026)|UCG",
    "week": "KW 52 (21.–24.12.2026)",
    "created": "2026-12-21",
@@ -747,7 +813,7 @@
    }
   }
  ],
- "updated": "2026-12-26T07:22+01:00",
+ "updated": "2026-12-27T07:27+01:00",
  "benchmark": "S&P 500 (SPY)",
  "method": "Einstieg zum Eröffnungskurs des ersten Handelstags ab Veröffentlichung; Vergleich mit dem S&P-500-ETF SPY über denselben Zeitraum; Kursentwicklung in Handelswährung, ohne Dividenden und Gebühren.",
  "stats": {

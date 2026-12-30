@@ -1,72 +1,72 @@
 {
- "updated": "2026-12-29T07:26+01:00",
- "updated_label": "Di, 29.12.2026, 07:26 Uhr",
+ "updated": "2026-12-30T07:24+01:00",
+ "updated_label": "Mi, 30.12.2026, 07:24 Uhr",
  "kind": "Tagesbriefing",
- "mood": "Ruhig trotz schwerer Schlagzeilen: Die USA griffen am Montag Kuba an, die Börsen gaben aber nur leicht nach. Der DAX stieg auf den höchsten Stand seit Mitte November, Asien erholt sich heute früh.",
- "check_note": "Alle 13 Depot-Kurse und 8 Markt-Werte mit mindestens 2 Quellen bestätigt. US-Aktien: Schluss Mo 28.12.; London-ETFs: Do 24.12. (Montag geschlossen); Xiaomi: Zwischenstand von heute früh. Der unabhängige Faktencheck fand keinen falschen Depot-Kurs; drei Fehler im Text bzw. bei den Markt-Daten und mehrere ungenaue Aussagen wurden korrigiert. Analysten-Daten und „voraussichtliche“ Zahlentermine stammen nur von Yahoo. Der CSPX-Chart zeigt 801,35 $ für Montag, obwohl London geschlossen war; maßgeblich sind 799,88 $.",
+ "mood": "Etwas schwächer: Große Techwerte und Speicherchips zogen die US-Börsen am Dienstag leicht nach unten, der DAX schaffte den siebten Gewinntag in Folge. Heute Abend zählt das Protokoll der US-Notenbank.",
+ "check_note": "Alle 13 Depot-Kurse und 8 Markt-Werte mit mindestens 2 Quellen bestätigt. US-Aktien und London-ETFs: Schluss Di 29.12.; Xiaomi: Zwischenstand von heute früh. Der unabhängige Faktencheck fand keinen falschen Kurs und keinen falschen Termin; mehrere ungenaue Formulierungen wurden korrigiert. Die Tagesveränderungen von Gold und Öl beruhen auf Terminkontrakten bei Yahoo und konnten im Faktencheck nicht direkt nachgeprüft werden. Analysten-Daten und „voraussichtliche“ Zahlentermine stammen nur von Yahoo.",
  "markets": [
   {
    "name": "S&P 500",
-   "value": "7.418,97",
-   "change": -0.16,
-   "note": "Schluss Mo 28.12. (Yahoo, CNBC, dpa-AFX). Erholte sich von einem schwächeren Start. Futures (Terminkontrakte, zeigen die Richtung vor Börsenstart) heute früh kaum verändert.",
+   "value": "7.393,40",
+   "change": -0.34,
+   "note": "Schluss Di 29.12. (Yahoo, AP, StockTitan). Zweiter leichter Verlust in Folge, rund 58 % der Aktien im Index fielen. Der 50-Tage-Schnitt rutschte knapp unter den 200-Tage-Schnitt, ein technisches Warnzeichen, aber kein sicheres Signal. Futures (Terminkontrakte, zeigen die Richtung vor Börsenstart) heute früh leicht im Plus.",
    "nsrc": 3,
    "verified": true
   },
   {
    "name": "Nasdaq Comp.",
-   "value": "25.090,63",
-   "change": -0.38,
-   "note": "Schluss Mo 28.12. (Yahoo, CNBC). Schwächster der drei großen US-Indizes, weil viele große Techwerte nachgaben.",
+   "value": "24.936,33",
+   "change": -0.61,
+   "note": "Schluss Di 29.12. (Yahoo, AP). Belastet von Micron, Alphabet und Nvidia.",
    "nsrc": 2,
    "verified": true
   },
   {
    "name": "Dow Jones",
-   "value": "50.481,92",
-   "change": -0.11,
-   "note": "Schluss Mo 28.12. (Yahoo, CNBC, dpa-AFX).",
-   "nsrc": 3,
+   "value": "50.455,94",
+   "change": -0.05,
+   "note": "Schluss Di 29.12. (Yahoo, AP). Praktisch unverändert.",
+   "nsrc": 2,
    "verified": true
   },
   {
    "name": "DAX",
-   "value": "26.454,58",
-   "change": 0.57,
-   "note": "Schluss Mo 28.12. (Yahoo, dpa-AFX). Sechster Gewinntag in Folge, höchster Stand seit Mitte November. Zum Rekordhoch 27.001,67 fehlen rund 2,1 %.",
+   "value": "26.493,64",
+   "change": 0.15,
+   "note": "Schluss Di 29.12. (Yahoo, dpa-AFX). Siebter Gewinntag in Folge, höchster Stand seit Mitte November. Zum Rekordhoch 27.001,67 fehlen rund 1,9 %.",
    "nsrc": 2,
    "verified": true
   },
   {
    "name": "Bitcoin",
-   "value": "≈ 48.990 $",
-   "change": 1.3,
-   "note": "Di 07:23 Uhr (Yahoo, Coinbase, Kraken), Veränderung zu 24 Stunden vorher (Coinbase).",
+   "value": "≈ 48.730 $",
+   "change": -0.3,
+   "note": "Mi 07:24 Uhr (Yahoo, Coinbase, Kraken), Veränderung zu 24 Stunden vorher (Coinbase).",
    "nsrc": 3,
    "verified": true
   },
   {
    "name": "Gold",
-   "value": "≈ 3.612 $",
-   "change": 0.5,
-   "note": "Spotpreis je Feinunze in der Nacht (Investing.com; später ähnlich bei gold-api). Am Montag fiel Gold um 1,3 %.",
+   "value": "≈ 3.569 $",
+   "change": 0.4,
+   "note": "Spotpreis je Feinunze Mi 07:24 Uhr (gold-api; Terminkontrakt bei Yahoo ≈ 3.579 $). Veränderung: Terminkontrakt zum Schluss vom Dienstag. Am Dienstag fiel Gold; in der Nacht zeitweise tiefster Stand seit 25.11.",
    "nsrc": 2,
    "verified": true
   },
   {
    "name": "Öl (Brent)",
-   "value": "≈ 91,19 $",
-   "change": 1.2,
-   "note": "Di früh, Februar-Vertrag (Yahoo, mehrere Medien nennen 91,10 bis 91,20 $). Grund: neue Angriffe auf Tanker nahe der Straße von Hormus. US-Sorte WTI ≈ 80,87 $. Der März-Vertrag steht niedriger bei ≈ 88,98 $.",
+   "value": "≈ 86,11 $",
+   "change": -1.2,
+   "note": "Mi früh, März-Vertrag (Yahoo; investingLive zuvor ≈ 86,40 $). Nicht mit den gestern gezeigten ≈ 91 $ vergleichbar: Das war der teurere Februar-Vertrag, der am Dienstag bei 89,37 $ schloss. US-Sorte WTI ≈ 78,03 $.",
    "nsrc": 2,
    "verified": true
   },
   {
    "name": "US-Rendite 10 J.",
-   "value": "≈ 5,04 %",
+   "value": "≈ 5,06 %",
    "change": null,
-   "note": "Schluss Mo 28.12. (Yahoo, Investing.com), kaum verändert. Hohe Zinsen bremsen vor allem teure Wachstumsaktien.",
-   "nsrc": 2,
+   "note": "Schluss Di 29.12. (Yahoo, StockTitan, CNBC), nach 5,04 % am Montag. Hohe Zinsen bremsen vor allem teure Wachstumsaktien.",
+   "nsrc": 3,
    "verified": true
   }
  ],
@@ -76,10 +76,10 @@
    "ticker": "CSPX",
    "type": "ETF",
    "signal": "halten",
-   "price": "799,88 $",
-   "change": 0.88,
-   "note": "Kurs von Do 24.12.; London war am Montag geschlossen und handelt heute wieder. Seit Londons letztem Kurs hat sich der US-Markt unterm Strich kaum bewegt (rund +0,3 %). Kurs 0,3 % über dem 200-Tage-Schnitt (Durchschnitt der letzten 200 Handelstage), also nur knapp im Aufwärtstrend. Widerstand ≈ 841,24 $ (+5,2 %), Unterstützung ≈ 748,71 $ (−6,4 %).",
-   "next": "Fed-Protokoll Mi 30.12., 20:00 Uhr",
+   "price": "799,66 $",
+   "change": -0.03,
+   "note": "Schluss London Di 29.12., verglichen mit Do 24.12. (Montag war geschlossen). Einige Portale zeigen −0,21 %, weil sie einen Montagskurs führen. Nach Londons Schluss gab der US-Markt nur leicht nach. Kurs 0,2 % über dem 200-Tage-Schnitt (Durchschnitt der letzten 200 Handelstage), also nur knapp im Aufwärtstrend. Unterstützung ≈ 748,71 $ (−6,4 %), Widerstand ≈ 841,24 $ (+5,2 %).",
+   "next": "Fed-Protokoll heute 20:00 Uhr",
    "nsrc": 2,
    "verified": true
   },
@@ -88,11 +88,11 @@
    "ticker": "AMD",
    "type": "Aktie",
    "signal": "vorsicht",
-   "price": "484,13 $",
-   "change": 0.63,
-   "note": "Schluss Mo 28.12.: vorbörslich über 2 % im Minus, am Ende im Plus. Das Chip-Gesetz gilt trotzdem voraussichtlich ab Freitag; es sperrt den Verkauf der stärksten KI-Chips nach China. China droht mit Gegenmaßnahmen. Chefin Lisa Su verkaufte am 15.12. 40.000 Aktien (rund 16,4 Mio. $) nach einem im Juni festgelegten Plan, das ist wenig aussagekräftig. Gewinnschätzungen in 90 Tagen +13,4 %. Kurs 5,4 % über dem 200-Tage-Schnitt; Unterstützung ≈ 451,00 $ (−6,8 %), Widerstand ≈ 530,13 $ (+9,5 %).",
-   "next": "Chip-Gesetz gilt voraussichtlich ab 1.1.2027; Zahlen 2.2.2027 (voraussichtlich)",
-   "nsrc": 3,
+   "price": "476,95 $",
+   "change": -1.48,
+   "note": "Schluss Di 29.12.; gab mit dem Chipsektor nach (Micron −4,5 %, Nvidia −1,2 %). Das Gesetz gegen den Verkauf der stärksten KI-Chips nach China gilt voraussichtlich ab Freitag. China hat Gegenmaßnahmen angekündigt, konkrete gibt es noch nicht. Gewinnschätzungen in 90 Tagen +13,4 %, in 30 Tagen +0,1 %. Kurs 3,5 % über dem 200-Tage-Schnitt; Unterstützung ≈ 451,00 $ (−5,4 %), Widerstand ≈ 530,13 $ (+11,2 %).",
+   "next": "Chip-Gesetz gilt voraussichtlich ab 1.1.2027; AMD-Vorstellung auf der Messe CES 5.1., 19:00 Uhr; Zahlen 2.2.2027 (voraussichtlich)",
+   "nsrc": 2,
    "verified": true
   },
   {
@@ -100,11 +100,11 @@
    "ticker": "GOOGL",
    "type": "Aktie",
    "signal": "beobachten",
-   "price": "290,16 $",
-   "change": -0.94,
-   "note": "Schluss Mo 28.12.; gab mit den meisten großen Techwerten nach, eine eigene wichtige Nachricht fanden wir nicht. Gewinnschätzungen stabil (30 Tage +0,2 %). Kurs 13,1 % unter dem 200-Tage-Schnitt; Widerstand ≈ 295,17 $ (+1,7 %) ist nah, der nächste bei ≈ 304,97 $ (+5,1 %); Unterstützung ≈ 274,51 $ (−5,4 %).",
-   "next": "Zahlen 3.2.2027 (voraussichtlich)",
-   "nsrc": 2,
+   "price": "285,55 $",
+   "change": -1.59,
+   "note": "Schluss Di 29.12. Google meldete einen Hackerangriff: Am 24./25.12. wurde Programmcode von zwei Gemini-4-KI-Modellen kopiert. Alphabet stuft das bei der US-Börsenaufsicht als wesentlich ein. Hinweise auf Zugriff auf Kunden- oder Nutzerdaten gibt es laut Google nicht; Kosten nennt das Unternehmen nicht. Gewinnschätzungen stabil (30 Tage +0,2 %). Kurs 14,4 % unter dem 200-Tage-Schnitt; schwache Unterstützung ≈ 276,92 $ (−3,0 %), Widerstand ≈ 296,25 $ (+3,7 %).",
+   "next": "Weitere Details zum Hackerangriff möglich; Zahlen 3.2.2027 (voraussichtlich)",
+   "nsrc": 3,
    "verified": true
   },
   {
@@ -112,9 +112,9 @@
    "ticker": "CAT",
    "type": "Aktie",
    "signal": "beobachten",
-   "price": "586,31 $",
-   "change": -0.42,
-   "note": "Schluss Mo 28.12. Keine wichtigen neuen Nachrichten; die Sammelklage läuft weiter (Vorwurf: Nachfrage durch KI-Rechenzentren zu positiv dargestellt; Frist für Hauptkläger 19.2.2027). Das sind Vorwürfe, kein Urteil. Gewinnschätzungen stabil (30 Tage ±0 %). Kurs 25,1 % unter dem 200-Tage-Schnitt; Widerstand ≈ 613,57 $ (+4,6 %), Unterstützung ≈ 550,81 $ (−6,1 %).",
+   "price": "584,00 $",
+   "change": -0.39,
+   "note": "Schluss Di 29.12. Keine wichtigen neuen Nachrichten; Kanzleien werben weiter für die laufende Sammelklage (Vorwürfe, kein Urteil; Frist für Hauptkläger 19.2.2027). Gewinnschätzungen stabil (30 Tage ±0 %). Kurs 25,4 % unter dem 200-Tage-Schnitt; schwache Unterstützung ≈ 550,81 $ (−5,7 %), Widerstand ≈ 613,57 $ (+5,1 %).",
    "next": "Zahlen Ende Januar/Anfang Februar (Termin nicht bestätigt); Dividende 1,63 $ zahlbar 19.2.2027",
    "nsrc": 2,
    "verified": true
@@ -124,9 +124,9 @@
    "ticker": "WMT",
    "type": "Aktie",
    "signal": "halten",
-   "price": "124,33 $",
-   "change": -0.3,
-   "note": "Schluss Mo 28.12. Keine wichtigen neuen Nachrichten gefunden. Gewinnschätzungen im Schnitt unverändert (30 Tage). Kurs 4,6 % über dem 200-Tage-Schnitt, das kurzfristige Momentum (MACD) ist aber negativ; Widerstand ≈ 126,38 $ (+1,6 %) und Unterstützung ≈ 121,62 $ (−2,2 %) sind beide nah.",
+   "price": "124,61 $",
+   "change": 0.23,
+   "note": "Schluss Di 29.12. Derzeit kursieren Berichte über eine FTC-Untersuchung (US-Verbraucherschutz) zu personalisierten Preisen. Das ist nicht neu: Die Behörde schickte die Fragen am 28.10. an neun Firmen, ein Vorwurf ist damit nicht verbunden. Gewinnschätzungen unverändert (30 Tage). Kurs 4,9 % über dem 200-Tage-Schnitt, der Trend-Indikator MACD drehte gerade ins Plus; Unterstützung ≈ 121,62 $ (−2,4 %), Widerstand ≈ 126,38 $ (+1,4 %).",
    "next": "Dividende 0,2475 $ zahlbar 4.1.2027; Zahlen 18.2.2027 (von Walmart bestätigt)",
    "nsrc": 2,
    "verified": true
@@ -136,9 +136,9 @@
    "ticker": "COPX",
    "type": "ETF",
    "signal": "beobachten",
-   "price": "47,57 $",
-   "change": 0.79,
-   "note": "Kurs von Do 24.12.; London war am Montag geschlossen und handelt heute wieder. Weiter offen ist, ob die USA ab 1.1.2027 einen Zoll von 15 % auf raffiniertes Kupfer einführen; bis Montag gab es keine Entscheidung. Kurs 23,2 % unter dem 200-Tage-Schnitt; Unterstützung ≈ 45,24 $ (−4,9 %), Widerstand erst ≈ 55,97 $ (+17,7 %).",
+   "price": "46,84 $",
+   "change": -1.52,
+   "note": "Schluss London Di 29.12., verglichen mit Do 24.12. Weiter offen ist, ob die USA ab 1.1.2027 einen Zoll von 15 % auf raffiniertes Kupfer einführen; eine Entscheidung fanden wir nicht. Kurs 24,3 % unter dem 200-Tage-Schnitt; schwache Unterstützung ≈ 45,24 $ (−3,4 %), Widerstand erst ≈ 55,97 $ (+19,5 %).",
    "next": "Zoll-Stichtag 1.1.2027 (nicht entschieden)",
    "nsrc": 2,
    "verified": true
@@ -148,9 +148,9 @@
    "ticker": "ABBV",
    "type": "Aktie",
    "signal": "halten",
-   "price": "293,21 $",
-   "change": 0.2,
-   "note": "Schluss Mo 28.12.; hielt sich besser als der Markt. Keine wichtigen neuen Nachrichten gefunden. Gewinnschätzungen stabil (30 Tage +0,1 %). Kurs 17,4 % über dem 200-Tage-Schnitt; Widerstände ≈ 295,20 $ (+0,7 %) und ≈ 302,93 $ (+3,3 %), Unterstützung ≈ 279,88 $ (−4,5 %).",
+   "price": "295,04 $",
+   "change": 0.62,
+   "note": "Schluss Di 29.12.; stieg gegen den schwachen Markt. Keine wichtigen neuen Nachrichten gefunden. Gewinnschätzungen stabil (30 Tage +0,1 %). Kurs 17,9 % über dem 200-Tage-Schnitt; Widerstand ≈ 302,93 $ (+2,7 %), Unterstützung ≈ 279,88 $ (−5,1 %).",
    "next": "Letzter Kauftag für die Dividende von 1,82 $: 14.1.2027 (zahlbar 16.2.); Zahlen 3.2.2027 (voraussichtlich)",
    "nsrc": 2,
    "verified": true
@@ -160,9 +160,9 @@
    "ticker": "CAKE",
    "type": "Aktie",
    "signal": "beobachten",
-   "price": "93,67 $",
-   "change": -0.66,
-   "note": "Schluss Mo 28.12. Keine wichtigen Nachrichten gefunden. Nur 21 % der Analysten raten zum Kauf. Kurs 6,1 % über dem 200-Tage-Schnitt, das kurzfristige Momentum ist aber negativ; schwache Unterstützung ≈ 92,11 $ (−1,7 %) ist nah, die nächste bei ≈ 87,90 $ (−6,2 %).",
+   "price": "95,02 $",
+   "change": 1.44,
+   "note": "Schluss Di 29.12.; Erholung ohne erkennbare Nachricht. Nur 21 % der Analysten raten zum Kauf. Kurs 7,5 % über dem 200-Tage-Schnitt, das kurzfristige Momentum ist aber noch negativ; schwache Unterstützung ≈ 94,54 $ (−0,5 %), die nächste bei ≈ 87,90 $ (−7,5 %), Widerstand ≈ 97,55 $ (+2,7 %).",
    "next": "Zahlen 17.2.2027 (voraussichtlich)",
    "nsrc": 2,
    "verified": true
@@ -172,9 +172,9 @@
    "ticker": "AMZN",
    "type": "Aktie",
    "signal": "halten",
-   "price": "274,04 $",
-   "change": -0.06,
-   "note": "Schluss Mo 28.12., praktisch unverändert; damit endet die Serie von sechs Gewinntagen. Keine kursbewegenden Nachrichten gefunden. Gewinnschätzung in 90 Tagen +1,7 %. Kurs 9,1 % über dem 200-Tage-Schnitt; Widerstand ≈ 287,20 $ (+4,8 %), Unterstützung ≈ 267,00 $ (−2,6 %).",
+   "price": "273,99 $",
+   "change": -0.02,
+   "note": "Schluss Di 29.12., praktisch unverändert und damit stabiler als viele andere große Techwerte. Keine kursbewegenden Nachrichten gefunden. Gewinnschätzung in 90 Tagen +1,7 %. Kurs 8,9 % über dem 200-Tage-Schnitt; Unterstützung ≈ 267,00 $ (−2,6 %), Widerstand ≈ 287,20 $ (+4,8 %).",
    "next": "Zahlen 4.2.2027 (voraussichtlich)",
    "nsrc": 2,
    "verified": true
@@ -184,10 +184,10 @@
    "ticker": "NUCL",
    "type": "ETF",
    "signal": "beobachten",
-   "price": "40,10 $",
-   "change": 0.67,
-   "note": "Kurs von Do 24.12.; London war am Montag geschlossen und handelt heute wieder. Keine wichtigen neuen Nachrichten gefunden. Kurs 22,4 % unter dem 200-Tage-Schnitt; schwacher Widerstand ≈ 40,59 $ (+1,2 %) ist nah, Unterstützung ≈ 37,84 $ (−5,6 %).",
-   "next": "London handelt heute wieder",
+   "price": "40,16 $",
+   "change": 0.14,
+   "note": "Schluss London Di 29.12., verglichen mit Do 24.12. Keine wichtigen neuen Nachrichten gefunden. Kurs 22,1 % unter dem 200-Tage-Schnitt; schwacher Widerstand ≈ 40,59 $ (+1,1 %) ist nah, schwache Unterstützung ≈ 37,85 $ (−5,8 %).",
+   "next": "Keine festen Termine",
    "nsrc": 2,
    "verified": true
   },
@@ -196,10 +196,10 @@
    "ticker": "1810.HK",
    "type": "Aktie",
    "signal": "vorsicht",
-   "price": "24,18 HKD",
+   "price": "24,22 HKD",
    "change": 1.0,
-   "note": "Zwischenstand gegen 7:08 Uhr, kein Schlusskurs (Yahoo, stockanalysis). Kleine Erholung, nachdem die Aktie am Montag über 5 % auf 23,94 HKD fiel. Gewinnschätzung in 30 Tagen −4,9 %, in 90 Tagen −9,1 %: Analysten werden vorsichtiger. Kurs 13,0 % unter dem 200-Tage-Schnitt; Unterstützung ≈ 23,57 HKD (−2,5 %) ist nah, danach erst ≈ 21,30 HKD (−11,9 %); Widerstand ≈ 25,42 HKD (+5,1 %).",
-   "next": "Handelsschluss Hongkong heute 9:00 Uhr; automatisches Rückkaufprogramm endet spätestens 31.12., das größere läuft weiter; Zahlen 23.3.2027 (voraussichtlich)",
+   "note": "Zwischenstand gegen 7:09 Uhr, kein Schlusskurs (Yahoo, stockanalysis). China verlängert seine Kaufprämien für 2027, streicht aber Smartphones, Tablets und Haushaltsgeräte – schlecht für Xiaomis Kerngeschäft. Für neue Elektroautos gibt es weiter Prämien, das hilft der Autosparte. Gewinnschätzung in 30 Tagen −4,9 %. Kurs 12,7 % unter dem 200-Tage-Schnitt; Unterstützung ≈ 23,57 HKD (−2,7 %), Widerstand ≈ 25,42 HKD (+5,0 %).",
+   "next": "Handelsschluss Hongkong heute 9:00 Uhr; Do Halbtag; Automodell YU7 GT ab 1.1. um 20.000 Yuan teurer; Zahlen 23.3.2027 (voraussichtlich)",
    "nsrc": 2,
    "verified": true
   },
@@ -208,10 +208,10 @@
    "ticker": "WQTM",
    "type": "ETF",
    "signal": "beobachten",
-   "price": "31,75 $",
-   "change": 0.36,
-   "note": "Kurs von Do 24.12.; London war am Montag geschlossen und handelt heute wieder. Achtung: Bekannte Quantenaktien wie IonQ, Rigetti und D-Wave schlossen am Montag in den USA jeweils rund 5 % tiefer. Der ETF kann das heute teilweise nachholen. Kurs 10,9 % unter dem 200-Tage-Schnitt; Unterstützung ≈ 29,02 $ (−8,6 %), starker Widerstand ≈ 33,87 $ (+6,7 %).",
-   "next": "London handelt heute wieder",
+   "price": "31,57 $",
+   "change": -0.59,
+   "note": "Schluss London Di 29.12., verglichen mit Do 24.12. In den USA erholten sich Quantenaktien am Dienstag: IonQ +8,4 % (kommt in den Index S&P MidCap 400), Rigetti +3,2 %, D-Wave +3,1 %. Kurs 11,4 % unter dem 200-Tage-Schnitt; starker Widerstand ≈ 31,90 $ (+1,1 %) ist nah, Unterstützung ≈ 29,02 $ (−8,1 %).",
+   "next": "Keine festen Termine",
    "nsrc": 2,
    "verified": true
   },
@@ -220,9 +220,9 @@
    "ticker": "TTWO",
    "type": "Aktie",
    "signal": "beobachten",
-   "price": "210,20 $",
-   "change": -0.5,
-   "note": "Schluss Mo 28.12. Keine wichtigen neuen Nachrichten gefunden. Analysten hoben die Gewinnschätzung in 30 Tagen um 10,1 % an, trotzdem liegt der Kurs 4,6 % unter dem 200-Tage-Schnitt; Unterstützung ≈ 207,49 $ (−1,3 %) ist nah, Widerstand ≈ 225,64 $ (+7,3 %).",
+   "price": "208,82 $",
+   "change": -0.66,
+   "note": "Schluss Di 29.12. Keine wichtigen neuen Nachrichten gefunden. Analysten hoben die Gewinnschätzung in 30 Tagen um 10,1 % an, trotzdem liegt der Kurs 5,2 % unter dem 200-Tage-Schnitt. Starke Unterstützung ≈ 207,49 $ (−0,6 %) wird gerade getestet, die nächste liegt bei ≈ 198,50 $ (−4,9 %); Widerstand ≈ 225,64 $ (+8,1 %).",
    "next": "Zahlen 9.2.2027 (voraussichtlich)",
    "nsrc": 2,
    "verified": true
@@ -230,16 +230,16 @@
  ],
  "news": [
   {
-   "title": "USA greifen Ziele auf Kuba an",
-   "text": "US-Kampfjets trafen in der Nacht zu Montag eine Militäranlage und eine Marinewerft im Hafen von Havanna. Trump nennt das Ziel Drohnen- und Raketenprogramm; Kuba bestreitet, Angriffswaffen zu haben, und brach die diplomatischen Beziehungen ab. Laut US-Regierung sind keine weiteren Angriffe geplant, Trump schließt sie aber nicht aus. Die Börsen reagierten gelassen. (CNBC, CBS News, NPR)",
+   "title": "Hacker kopieren Code von Googles KI",
+   "text": "Ein Angreifer drang am 24. und 25. Dezember in eine Google-Testumgebung ein und kopierte Code der Modelle Gemini 4 Hydrogen und Carbon. Alphabet meldete den Vorfall der US-Börsenaufsicht als wesentlich. Google sieht keine Hinweise auf Zugriff auf Kunden- oder Nutzerdaten. Hinweise auf Zugriff auf Trainingsdaten gibt es laut Google ebenfalls nicht. Ob auch die Modellgewichte (das fertig trainierte Modell) kopiert wurden, sagt Google nicht. Die Aktie verlor 1,6 %. (SEC-Meldung, The Next Web, SCMP)",
    "tags": [
     "USA",
-    "Welt"
+    "GOOGL"
    ]
   },
   {
-   "title": "Chip-Aktien drehen ins Plus",
-   "text": "Trump lässt das Gesetz gegen KI-Chip-Verkäufe nach China ohne Unterschrift in Kraft treten, voraussichtlich am 1. Januar. Chipwerte fielen erst und erholten sich dann: AMD +0,6 %, Broadcom +1,4 %, Nvidia kaum verändert. (CBS News, Investing.com)",
+   "title": "Speicherchips drücken die Nasdaq",
+   "text": "Micron fiel um 4,5 %. Gründe: DRAM-Speicher soll Anfang 2027 langsamer teurer werden, NAND-Speicher sogar billiger, und das Pentagon strich den chinesischen Konkurrenten CXMT von einer Liste angeblich militärnaher Firmen. AMD gab 1,5 % nach. Heute früh verlor auch Südkoreas Börse zeitweise rund 1,7 %. (Yahoo Finance, TIKR, investingLive)",
    "tags": [
     "USA",
     "Chips",
@@ -247,32 +247,40 @@
    ]
   },
   {
-   "title": "China: Gegenmaßnahmen weiter offen",
-   "text": "Peking droht wegen des Chip-Gesetzes mit Gegenmaßnahmen; angekündigt ist noch keine konkrete. Laut Reuters-Insidern (23.12.) prüfte China strengere Exportregeln für Seltene Erden, offiziell bestätigt ist das nicht. Danach verlängerten beide Länder ihre Handelspause bis 10. Juli 2027. Aktien von US-Förderern Seltener Erden stiegen am Montag teils deutlich. (Reuters, dpa-AFX)",
+   "title": "Fed-Protokoll heute um 20 Uhr",
+   "text": "Die US-Notenbank veröffentlicht das Protokoll ihrer Dezember-Sitzung. Damals hob sie den Leitzins auf 4,00 bis 4,25 % an. Die Märkte rechnen überwiegend mit einer weiteren Erhöhung am 27. Januar. Klingt das Protokoll streng, kann das Aktien belasten. (CNBC, Investing.com)",
    "tags": [
-    "China",
-    "Chips"
+    "USA",
+    "Zinsen"
    ]
   },
   {
-   "title": "DAX auf höchstem Stand seit Mitte November",
-   "text": "Der DAX gewann am Montag 0,57 %, der sechste Gewinntag in Folge. Rheinmetall führte mit +3,2 %, Autowerte gaben nach. Der Handel ist zwischen den Jahren dünn, das kann Schwankungen verstärken. (dpa-AFX)",
+   "title": "China streicht Kaufprämien für Smartphones",
+   "text": "Peking verlängert sein Prämienprogramm für 2027, aber ohne Smartphones, Tablets, Haushaltsgeräte und viele Benziner. Neue Elektro- und Plug-in-Autos werden mit 6 % des Preises gefördert, ohne Altauto höchstens 13.000 Yuan. Autowerte wie BYD stiegen in Hongkong. (Reuters, investingLive)",
+   "tags": [
+    "China",
+    "1810.HK"
+   ]
+  },
+  {
+   "title": "Kuba: USA sprechen von Gesprächen, Havanna widerspricht",
+   "text": "Nach dem US-Angriff vom Montag sagt Trump, Außenminister Rubio führe „extrem gute“ Gespräche und überbringe Bedingungen. Kubas Außenminister bestreitet Gespräche; das Land bricht die Beziehungen zu den USA ab. Weitere Angriffe schließen die USA nicht aus. (CBS News, UPI, NewsNation)",
+   "tags": [
+    "USA",
+    "Welt"
+   ]
+  },
+  {
+   "title": "DAX mit siebtem Gewinntag",
+   "text": "Der DAX stieg am Dienstag bei dünnem Handel um 0,15 % und liegt 2026 mehr als 8 % im Plus. Heute ist der letzte Handelstag des Jahres, Xetra schließt schon um 14 Uhr. (dpa-AFX, Deutsche Börse)",
    "tags": [
     "Europa",
     "DAX"
    ]
   },
   {
-   "title": "Asien erholt sich",
-   "text": "In Hongkong stieg der Hang Seng bis mittags um 0,98 %, der Tech-Index um 1,57 %; am Montag war der Leitindex noch um 1,4 % gefallen. Auch Tokio und Südkorea legen zu. (Bastille Post, Investing.com, Yahoo)",
-   "tags": [
-    "Asien",
-    "1810.HK"
-   ]
-  },
-  {
-   "title": "Ölpreis steigt nach Tanker-Angriffen",
-   "text": "Nahe der Straße von Hormus wurden erneut Tanker angegriffen, Brent stieg wieder über 91 $. Der Iran will erst verhandeln, wenn Sanktionen und Seeblockade enden. (Free Press Journal, Garowe Online)",
+   "title": "Ölpreis fällt trotz Tanker-Angriffen",
+   "text": "Erneut wurden Tanker am Golf angegriffen, trotzdem schloss Brent am Dienstag 0,9 % tiefer und gibt heute weiter nach. Iran will erst verhandeln, wenn Sanktionen und Seeblockade enden. (CNBC, investingLive)",
    "tags": [
     "Öl",
     "Welt"
@@ -284,22 +292,22 @@
    {
     "ticker": "ABBV",
     "name": "AbbVie",
-    "why": "Kurs 17,4 % über dem 200-Tage-Schnitt, positives Momentum, Ø-Kursziel ≈ 319 $ (+8,7 %, Yahoo). Stieg am Montag gegen den Markt.",
-    "risk": "Widerstände bei ≈ 295 $ und ≈ 303 $ liegen dicht über dem Kurs.",
+    "why": "Kurs 17,9 % über dem 200-Tage-Schnitt, positives Momentum, Ø-Kursziel ≈ 319 $ (+8,0 %, Yahoo). Stieg zweimal in Folge gegen den Markt.",
+    "risk": "Widerstand ≈ 303 $ (+2,7 %) liegt dicht über dem Kurs.",
     "strength": "mittel"
    },
    {
     "ticker": "AMZN",
     "name": "Amazon",
-    "why": "Kurs 9,1 % über dem 200-Tage-Schnitt, 95 % Kaufempfehlungen, Ø-Kursziel ≈ 327 $ (+19,4 %, Yahoo).",
-    "risk": "Nach sechs Gewinntagen bis Heiligabend ist ein Rücksetzer normal; hohe Zinsen bremsen Techwerte.",
+    "why": "Kurs 8,9 % über dem 200-Tage-Schnitt, 95 % Kaufempfehlungen, Ø-Kursziel ≈ 327 $ (+19,4 %, Yahoo).",
+    "risk": "Hohe Zinsen bremsen Techwerte; das Fed-Protokoll heute Abend kann Bewegung bringen.",
     "strength": "mittel"
    },
    {
-    "ticker": "TTWO",
-    "name": "Take-Two",
-    "why": "Gewinnschätzungen in 30 Tagen +10,1 %, Ø-Kursziel ≈ 291 $ (+38,2 %, Yahoo).",
-    "risk": "Kurs unter dem 200-Tage-Schnitt, Momentum negativ; Starttermin des Online-Modus von GTA VI offen.",
+    "ticker": "WMT",
+    "name": "Walmart",
+    "why": "Kurs 4,9 % über dem 200-Tage-Schnitt, MACD drehte gerade ins Plus, Ø-Kursziel ≈ 137 $ (+9,6 %, Yahoo).",
+    "risk": "Starker Widerstand ≈ 126,38 $ (+1,4 %) direkt darüber.",
     "strength": "schwach"
    }
   ],
@@ -307,32 +315,34 @@
    {
     "ticker": "AMD",
     "name": "AMD",
-    "why": "Das Chip-Gesetz gilt voraussichtlich ab 1.1., Chinas Antwort steht noch aus.",
-    "risk": "Sprünge im dünnen Feiertagshandel möglich; Unterstützung erst ≈ 451,00 $ (−6,8 %).",
+    "why": "Chip-Gesetz gilt voraussichtlich ab 1.1., China droht mit Gegenmaßnahmen, der Chipsektor ist schwach.",
+    "risk": "Sprünge im dünnen Feiertagshandel möglich; Unterstützung ≈ 451,00 $ (−5,4 %).",
     "strength": "stark"
    },
    {
     "ticker": "1810.HK",
     "name": "Xiaomi",
-    "why": "Am Montag über 5 % verloren, heute nur kleine Erholung; Gewinnschätzungen fallen (−4,9 % in 30 Tagen).",
-    "risk": "Unter ≈ 23,57 HKD (−2,5 %) folgt erst ≈ 21,30 HKD (−11,9 %).",
+    "why": "China streicht 2027 die Prämien für Smartphones und Haushaltsgeräte; Gewinnschätzungen fallen (−4,9 % in 30 Tagen).",
+    "risk": "Unter ≈ 23,57 HKD (−2,7 %) folgt erst ≈ 21,30 HKD (−12,1 %).",
     "strength": "stark"
    },
    {
-    "ticker": "WQTM",
-    "name": "Quantum Computing",
-    "why": "Quantenaktien schlossen am Montag in den USA rund 5 % tiefer, während London geschlossen war.",
-    "risk": "Schwächerer Start heute möglich; Unterstützung ≈ 29,02 $ (−8,6 %).",
+    "ticker": "GOOGL",
+    "name": "Alphabet",
+    "why": "Code-Diebstahl bei zwei KI-Modellen, Folgen noch unklar; Kurs 14,4 % unter dem 200-Tage-Schnitt.",
+    "risk": "Unter ≈ 276,92 $ (−3,0 %) folgt erst ≈ 260,87 $ (−8,6 %).",
+    "strength": "mittel"
+   },
+   {
+    "ticker": "COPX",
+    "name": "Copper Miners",
+    "why": "Der mögliche US-Kupferzoll zum 1.1. ist weiter unentschieden.",
+    "risk": "Eine Entscheidung kann den Kurs in beide Richtungen bewegen; Unterstützung ≈ 45,24 $ (−3,4 %).",
     "strength": "mittel"
    }
   ]
  },
  "calendar": [
-  {
-   "date": "Di 29.12.",
-   "text": "London handelt wieder (CSPX, COPX, NUCL, WQTM); 15:00 US-Hauspreise für Oktober",
-   "mine": true
-  },
   {
    "date": "Mi 30.12.",
    "text": "Letzter Xetra-Handelstag des Jahres, verkürzt bis 14:00 Uhr. 15:45 Einkaufsmanager-Index Chicago. 20:00 Protokoll der Fed-Sitzung vom 8./9. Dezember",
@@ -340,7 +350,7 @@
   },
   {
    "date": "Do 31.12.",
-   "text": "Xetra geschlossen; London und Hongkong Halbtag; New York handelt; 14:30 Erstanträge auf US-Arbeitslosenhilfe; Einkaufsmanager-Index China (voraussichtlich); Xiaomis automatisches Rückkaufprogramm endet spätestens (das größere läuft weiter)",
+   "text": "Xetra geschlossen; London und Hongkong Halbtag; New York handelt; 14:30 Erstanträge auf US-Arbeitslosenhilfe",
    "mine": true
   },
   {
@@ -352,120 +362,147 @@
    "date": "Mo 4.1.2027",
    "text": "Walmart zahlt Dividende (0,2475 $ je Aktie)",
    "mine": true
+  },
+  {
+   "date": "Di 5.1.2027",
+   "text": "Inflation Deutschland (Dezember); 16:00 ISM-Index der US-Industrie; 19:00 AMD-Vorstellung auf der Technikmesse CES",
+   "mine": true
+  },
+  {
+   "date": "Mi 6.1.2027",
+   "text": "11:00 Inflation Eurozone (Dezember, erste Schätzung)",
+   "mine": false
+  },
+  {
+   "date": "Fr 8.1.2027",
+   "text": "14:30 US-Arbeitsmarktbericht (Dezember)",
+   "mine": false
   }
  ],
  "sources": [
   {
-   "title": "CNBC: US-Angriff auf Kuba (28.12.)",
-   "url": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html"
+   "title": "AP: US-Indizes am 29.12.",
+   "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-213323473.html"
   },
   {
-   "title": "CBS News: Börse nach dem Kuba-Angriff (28.12.)",
-   "url": "https://www.cbsnews.com/news/stock-market-today-cuba-strikes-chip-stocks/"
+   "title": "StockTitan: US-Börsen (29.12.)",
+   "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026"
   },
   {
-   "title": "NPR: Trump zu Kuba (28.12.)",
-   "url": "https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike"
+   "title": "CNBC: Börsen (29./30.12.)",
+   "url": "https://cnbc.com/2026/12/29/stock-market-today-live-updates.html"
   },
   {
-   "title": "CNBC: US-Börsen (28.12.)",
-   "url": "https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html"
+   "title": "dpa-AFX: Aktien Frankfurt Schluss (29.12.)",
+   "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-jahresendrally-auf-12253814"
   },
   {
-   "title": "dpa-AFX: Aktien New York Schluss (28.12.)",
-   "url": "https://www.ariva.de/news/roundup-aktien-new-york-schluss-etwas-unsicherheit-im-12253143"
+   "title": "SEC: Alphabet 8-K zum Hackerangriff (29.12.)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001652044/000165204426000091/goog-20261224.htm"
   },
   {
-   "title": "dpa-AFX: Aktien Frankfurt Schluss (28.12.)",
-   "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-weitere-gewinne-trotz-12253022"
+   "title": "The Next Web: Gemini-Code gestohlen (29.12.)",
+   "url": "https://thenextweb.com/news/google-gemini-4-code-stolen-hydrogen-carbon-breach"
   },
   {
-   "title": "Investing.com via Yahoo: Chip-Aktien (28.12.)",
-   "url": "https://finance.yahoo.com/technology/articles/chip-shares-fall-strict-u-115939938.html"
+   "title": "SCMP: Google-Hackerangriff",
+   "url": "https://www.scmp.com/news/world/united-states-canada/article/3379731/google-says-hacker-stole-code-two-gemini-ai-models-data-breach"
   },
   {
-   "title": "Investing.com: Asien (29.12.)",
-   "url": "https://investing.com/news/stock-market-news/asia-stocks-rebound-as-investors-shrug-off-us-strikes-on-cuba-chip-curbs-5105729"
+   "title": "Yahoo Finance: Micron zieht Chips nach unten (29.12.)",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html"
   },
   {
-   "title": "Bastille Post: Hongkong am Mittag (29.12.)",
-   "url": "https://www.bastillepost.com/hongkong/article/17486321"
+   "title": "TIKR: Micron, Speicherpreise und CXMT",
+   "url": "https://www.tikr.com/blog/micron-falls-5-on-softer-memory-price-outlook-as-pentagon-delists-china-rival?tlnk=yf-261229-7rh7jr52"
   },
   {
-   "title": "Investing.com via Yahoo: Gold (29.12.)",
-   "url": "https://finance.yahoo.com/markets/commodities/articles/gold-edges-higher-amid-geopolitical-021935503.html"
+   "title": "AP via US News: Asien (30.12.)",
+   "url": "https://www.usnews.com/news/business/articles/2026-12-30/asian-shares-are-mixed-after-a-pullback-in-major-tech-stocks-drags-wall-st-lower"
   },
   {
-   "title": "Free Press Journal: Ölpreise (29.12.)",
-   "url": "https://freepressjournal.in/business/crude-oil-prices-rise-over-1-as-hormuz-shipping-attacks-us-iran-tensions-fuel-supply-disruption-concerns"
+   "title": "investingLive: Asien (30.12.)",
+   "url": "https://investinglive.com/news/investinglive-asia-pacific-market-news-chip-shares-sink-seoul"
   },
   {
-   "title": "Garowe Online: Brent über 91 $ (29.12.)",
-   "url": "https://www.garoweonline.com/en/business/markets/brent-climbs-above-91-as-hormuz-vessel-attacks-keep-supply-fears-alive"
+   "title": "Reuters via The Standard: Chinas Kaufprämien 2027",
+   "url": "https://www.thestandard.com.hk/finance/article/352615/China-renews-consumer-goods-trade-in-scheme-but-leaves-out-smartphones-and-petrol-cars"
+  },
+  {
+   "title": "investingLive: Prämien für E-Autos statt Smartphones",
+   "url": "https://investinglive.com/stocks/china-s-2027-subsidies-favour-evs-over-fridges-phones-and-petrol-cars/"
+  },
+  {
+   "title": "Gasgoo: Xiaomi YU7 GT wird teurer",
+   "url": "https://autonews.gasgoo.com/articles/news/xiaomi-yu7-gt-price-up-20000-yuan-order-by-year-end-to-lock-current-price-2128750386911313920"
+  },
+  {
+   "title": "CNBC: Ölpreise (29.12.)",
+   "url": "https://www.cnbc.com/2026/12/29/oil-price-today-wti-brent-hormuz.html"
+  },
+  {
+   "title": "Business Recorder: Gold (30.12.)",
+   "url": "https://www.brecorder.com/news/40455983/gold-hovers-near-more-than-one-month-low-ahead-of-fed-minutes"
+  },
+  {
+   "title": "Investing.com: Gold und Fed-Protokoll",
+   "url": "https://uk.investing.com/news/commodities-news/gold-holds-losses-as-investors-await-fed-minutes-amid-ratehike-concerns-5054734"
+  },
+  {
+   "title": "CBS News: Kuba (29.12.)",
+   "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/"
+  },
+  {
+   "title": "UPI: Rubio und Kuba (30.12.)",
+   "url": "https://www.upi.com/Top_News/US/2026/12/30/latam-us-Rubio-delivering-terms-Cuba/1101798606295"
+  },
+  {
+   "title": "NewsNation: Rubio und Kuba",
+   "url": "https://www.newsnationnow.com/politics/rubio-and-cuban-government-talking-trump/"
+  },
+  {
+   "title": "FTC: Anfragen zu personalisierten Preisen (Oktober)",
+   "url": "https://www.ftc.gov/news-events/news/press-releases/2026/10/ftc-launches-personalized-pricing-compensation-inquiry"
+  },
+  {
+   "title": "Motley Fool: Rigetti, IonQ, D-Wave (29.12.)",
+   "url": "https://fool.com/coverage/stock-market-today/2026/12/29/stock-market-today-dec-29-rigetti-rises-on-deployment-of-india-s-largest-working-quantum-system"
+  },
+  {
+   "title": "Washington Post: Chip-Gesetz ohne Unterschrift (27.12.)",
+   "url": "https://www.washingtonpost.com/politics/2026/12/27/trump-china-chips-nvidia-controls/357a5556-0240-11f2-8f0a-79edf4db0f21_story.html"
   },
   {
    "title": "24/7 Wall St.: Kupferzoll offen (28.12.)",
    "url": "https://247wallst.com/investing/2026/12/28/freeport-stock-is-36-off-its-high-with-a-15-copper-tariff-hanging-over-new-years"
   },
   {
-   "title": "24/7 Wall St.: Quantenaktien (28.12.)",
-   "url": "https://247wallst.com/investing/2026/12/28/rigetti-is-down-10-in-a-week-and-sliding-6-today-as-quantum-stocks-sell-off-what-will-it-take-to-get-rgti-stock-back-to-11/"
+   "title": "Kitco: Kupfer-Ausblick 2027 (29.12.)",
+   "url": "http://www.kitco.com/news/article/2026-12-29/2027-copper-market-outlook"
   },
   {
-   "title": "The Filing Fool: AMD, Verkauf Lisa Su (Form 4)",
-   "url": "https://www.thefilingfool.com/filing/0000002488-26-000231"
+   "title": "AMD: CES 2027",
+   "url": "https://www.amd.com/en/corporate/events/ces.html"
   },
   {
-   "title": "Reuters via HuffPost: China und Seltene Erden",
-   "url": "https://www.huffpost.com/entry/china-weighs-rare-earth-export-curbs_n_6b2ba68be4b02ac3e347a48a"
+   "title": "Admiral Markets: Woche 4.–8.1.2027",
+   "url": "https://admiralmarkets.com/analytics/traders-blog/week-ahead-4-january-2027"
   },
   {
-   "title": "dpa-AFX: Tagesvorschau 29.12.",
-   "url": "https://www.ariva.de/news/tagesvorschau-termine-am-29-dezember-2026-12253236"
-  },
-  {
-   "title": "CNBC: Trump lässt Chip-Gesetz in Kraft treten (27.12.)",
-   "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html"
-  },
-  {
-   "title": "CNBC: Ausblick 28.12.–1.1.",
-   "url": "https://www.cnbc.com/2026/12/24/stock-market-next-week-outlook-for-dec-28-2026-jan-1-2027.html"
-  },
-  {
-   "title": "Walmart: Zahlentermin 18.2.2027",
-   "url": "https://corporate.walmart.com/news/events/fy2027-q4-earnings-release"
-  },
-  {
-   "title": "Federal Register: US-Kupferzölle",
-   "url": "https://www.federalregister.gov/documents/2025/08/05/2025-14893/adjusting-imports-of-copper-into-the-united-states"
-  },
-  {
-   "title": "Investing.com: US-Rendite 10 Jahre",
-   "url": "https://www.investing.com/rates-bonds/u.s.-10-year-bond-yield-historical-data"
-  },
-  {
-   "title": "GlobeNewswire: Kaplan Fox zur Caterpillar-Klage",
-   "url": "https://www.globenewswire.com/news-release/2026/12/24/3427359/1020/en/kaplan-fox-encourages-investors-of-caterpillar-inc-nyse-cat-who-suffered-losses-to-contact-the-firm-before-february-19-2027.html"
-  },
-  {
-   "title": "Investrade: Wochenkalender 27.–31.12.",
-   "url": "https://investrade.com/weekly-event-calendar-12-27-2026-12-31-2026/"
-  },
-  {
-   "title": "Justia: Hutto v. Caterpillar (Klageregister)",
-   "url": "https://dockets.justia.com/docket/texas/txndce/3:2026cv04474/432790"
-  },
-  {
-   "title": "Federal Reserve: Kalender Dezember 2026",
-   "url": "https://www.federalreserve.gov/newsevents/2026-december.htm"
+   "title": "LiteFinance: Wochenkalender 4.–10.1.2027",
+   "url": "https://www.litefinance.org/blog/analysts-opinions/weekly-economic-calendar-for-04012027-10012027/"
   },
   {
    "title": "Deutsche Börse: Handelszeiten Jahresende",
    "url": "https://live.deutsche-boerse.com/en/know-how/handeln/trading-hours-and-trading-calendar"
   },
   {
-   "title": "LiteFinance: Wochenkalender 28.12.–3.1.",
-   "url": "https://www.litefinance.org/blog/analysts-opinions/weekly-economic-calendar-for-28122026-03012027/"
+   "title": "Walmart: Zahlentermin 18.2.2027",
+   "url": "https://corporate.walmart.com/news/events/fy2027-q4-earnings-release"
+  },
+  {
+   "title": "Justia: Hutto v. Caterpillar (Klageregister)",
+   "url": "https://dockets.justia.com/docket/texas/txndce/3:2026cv04474/432790"
   },
   {
    "title": "Investing.com: AbbVie Dividende",
@@ -476,48 +513,20 @@
    "url": "https://stockanalysis.com/stocks/amd/history/"
   },
   {
-   "title": "stockanalysis: CSPX (London)",
+   "title": "stockanalysis: CSPX (London; Muster für alle London-ETFs)",
    "url": "https://stockanalysis.com/quote/lon/CSPX/history/"
-  },
-  {
-   "title": "stockanalysis: COPX (London)",
-   "url": "https://stockanalysis.com/quote/lon/COPX/history/"
-  },
-  {
-   "title": "stockanalysis: NUCL (London)",
-   "url": "https://stockanalysis.com/quote/lon/NUCL/history/"
-  },
-  {
-   "title": "stockanalysis: WQTM (London)",
-   "url": "https://stockanalysis.com/quote/lon/WQTM/history/"
   },
   {
    "title": "stockanalysis: Xiaomi",
    "url": "https://stockanalysis.com/quote/hkg/1810/history/"
   },
   {
-   "title": "London Stock Exchange: Business days",
-   "url": "https://www.londonstockexchange.com/equities-trading/business-days"
-  },
-  {
-   "title": "NYSE: Holidays & Trading Hours",
-   "url": "https://www.nyse.com/trade/hours-calendars"
-  },
-  {
    "title": "Yahoo Finance: Kurse und Analystendaten (Depot)",
    "url": "https://finance.yahoo.com/"
   },
   {
-   "title": "6ix: Meldung zu Lin Bin (Xiaomi, 4.12.)",
-   "url": "https://6ix.com/filings/xiaomi-corporation-class-b-hkex-disclosure-of-interests-notice-lin-bin-2026-12-04/f-58e7b7691006"
-  },
-  {
-   "title": "Sina: Lin Bin verkauft Xiaomi-Aktien",
-   "url": "https://www.sina.cn/news/detail/5371754208037098.html"
-  },
-  {
-   "title": "Fortune: Handelspause bis Juli 2027 verlängert",
-   "url": "https://fortune.com/2026/12/24/us-china-trade-truce-extended-july-2027-congress-chip-bills/"
+   "title": "Times of Israel: Kuba bestreitet Gespräche",
+   "url": "https://timesofisrael.com/liveblog_entry/cuban-foreign-minister-denies-any-talks-with-washington"
   }
  ]
 }

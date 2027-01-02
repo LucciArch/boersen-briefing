@@ -153,12 +153,12 @@
    "entry_date": "2026-12-21",
    "entry": 1446.6,
    "bench_entry": 731.34,
-   "last_date": "2026-12-30",
-   "last": 1496.6,
-   "ret": 0.0346,
+   "last_date": "2026-12-31",
+   "last": 1478.0,
+   "ret": 0.0217,
    "bench_ret": -0.0108,
-   "excess": 0.0454,
-   "days": 5
+   "excess": 0.0325,
+   "days": 6
   },
   {
    "id": "KW 52 (21.–24.12.2026)|NUE",
@@ -903,7 +903,7 @@
    }
   }
  ],
- "updated": "2027-01-01T07:22+01:00",
+ "updated": "2027-01-02T07:22+01:00",
  "benchmark": "S&P 500 (SPY)",
  "method": "Einstieg zum Eröffnungskurs des ersten Handelstags ab Veröffentlichung; Vergleich mit dem S&P-500-ETF SPY über denselben Zeitraum; Kursentwicklung in Handelswährung, ohne Dividenden und Gebühren.",
  "stats": {
@@ -912,9 +912,9 @@
    "beat": 27,
    "positive": 26,
    "hit_rate": 0.675,
-   "avg_ret": 0.0472,
+   "avg_ret": 0.0468,
    "avg_bench": -0.0069,
-   "avg_excess": 0.0541
+   "avg_excess": 0.0538
   },
   "4w": {
    "n": 17,
